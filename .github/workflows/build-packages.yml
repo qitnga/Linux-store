@@ -20,7 +20,9 @@ jobs:
         run: |
           chmod +x linux-store build-deb.sh
           ./build-deb.sh
-          dpkg-deb --info dist/linux-store_1.1.0_all.deb
+          mkdir -p apps
+          cp dist/linux-store_1.1.0_all.deb apps/linux-store_1.1.0_all.deb
+          dpkg-deb --info apps/linux-store_1.1.0_all.deb
 
       - name: Build and validate Arch package
         run: |
@@ -32,11 +34,13 @@ jobs:
             archlinux:base-devel \
             bash -euc '
               pacman -Syu --noconfirm --needed base-devel shadow
+              cat /etc/makepkg.conf > /tmp/makepkg.conf
+              printf "\nPKGDEST=\"/workspace/apps\"\nPKGEXT=\".pkg.tar.gz\"\n" >> /tmp/makepkg.conf
               groupadd --gid "$HOST_GID" builder
               useradd --uid "$HOST_UID" --gid "$HOST_GID" --create-home --shell /bin/bash builder
-              runuser -u builder -- env HOME=/home/builder makepkg --cleanbuild --noconfirm --nodeps
-              pacman -Qip linux-store-1.1.0-1-any.pkg.tar.zst
-              test "$(stat -c%s linux-store-1.1.0-1-any.pkg.tar.zst)" -le "$((20 * 1024 * 1024))"
+              runuser -u builder -- env HOME=/home/builder makepkg --config /tmp/makepkg.conf --cleanbuild --force --noconfirm --nodeps
+              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz
+              test "$(stat -c%s apps/linux-store-1.1.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
             '
 
       - name: Upload packages
@@ -44,7 +48,7 @@ jobs:
         with:
           name: linux-store-packages
           path: |
-            dist/linux-store_1.1.0_all.deb
-            linux-store-1.1.0-1-any.pkg.tar.zst
+            apps/linux-store_1.1.0_all.deb
+            apps/linux-store-1.1.0-1-any.pkg.tar.gz
           if-no-files-found: error
           retention-days: 30
