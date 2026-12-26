@@ -53,7 +53,7 @@ control = (
     "Depends: bash, apt, python3, python3-gi, gir1.2-gtk-3.0\n"
     "Maintainer: Linux Store\n"
     "Description: Linux desktop app store\n"
-    " Native GTK interface that opens a Linux terminal to install applications with apt.\n"
+    " Native GTK interface for installing applications from system repositories and Flathub.\n"
 ).encode("utf-8")
 
 postinst = (

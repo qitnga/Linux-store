@@ -29,7 +29,7 @@ Architecture: all
 Depends: bash, apt, python3, python3-gi, gir1.2-gtk-3.0
 Maintainer: Linux Store
 Description: Linux desktop app store
- Native GTK interface that opens a Linux terminal to install applications with apt.
+ Native GTK interface for installing applications from system repositories and Flathub.
 EOF
 
 cat > "$root/DEBIAN/postinst" <<'EOF'

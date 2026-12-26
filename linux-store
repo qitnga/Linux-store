@@ -29,10 +29,25 @@ CATEGORIES = [
 
 CATEGORY_LABELS = dict(CATEGORIES)
 SOURCE_LABELS = {
-    "apt": "APT",
+    "apt": "系统软件源",
     "flatpak": "Flathub",
     "snap": "Snap",
     "ubuntu-drivers": "Ubuntu 驱动",
+}
+ARCH_PACKAGES = {
+    "thunderbird": "thunderbird",
+    "p7zip-full": "7zip",
+    "linux-firmware": "linux-firmware",
+    "intel-microcode": "intel-ucode",
+    "amd64-microcode": "amd-ucode",
+    "mesa-va-drivers": "libva-mesa-driver",
+    "intel-media-va-driver": "intel-media-driver",
+    "i965-va-driver": "libva-intel-driver",
+    "xserver-xorg-video-amdgpu": "xf86-video-amdgpu",
+    "xserver-xorg-video-intel": "xf86-video-intel",
+    "xserver-xorg-video-nouveau": "xf86-video-nouveau",
+    "firmware-sof-signed": "sof-firmware",
+    "fwupd": "fwupd",
 }
 
 ICON_ROOT = Path("/usr/share/linux-store/icons")
@@ -263,8 +278,8 @@ class LinuxStore(Gtk.Window):
 
         note = Gtk.Label()
         note.set_markup(
-            "<b>Ubuntu 一键安装</b>\n"
-            "点击后会打开终端，通过 APT 或 Flathub 安装。"
+            "<b>Linux 一键安装</b>\n"
+            "点击后会打开终端，通过系统软件源或 Flathub 安装。"
         )
         note.set_line_wrap(True)
         note.set_xalign(0)
@@ -341,7 +356,7 @@ class LinuxStore(Gtk.Window):
             if app.get("verified")
             else "开发者未验证"
             if app["source"] == "flatpak"
-            else "Ubuntu 软件源"
+            else "系统软件源"
         )
         card.set_tooltip_text(
             f"{name}\n安装包：{package}\n来源：{SOURCE_LABELS[app['source']]}"
@@ -477,15 +492,45 @@ class LinuxStore(Gtk.Window):
         name = app["name"]
         package = app["package"]
         source = app["source"]
+        package_manager = self._package_manager()
         if source == "apt":
-            install_command = (
-                f"sudo apt update && sudo apt install -y -- {shlex.quote(package)}"
-            )
-            manual_command = f"sudo apt install {shlex.quote(package)}"
+            if package_manager == "apt":
+                install_command = (
+                    f"sudo apt update && sudo apt install -y -- {shlex.quote(package)}"
+                )
+                manual_command = f"sudo apt install {shlex.quote(package)}"
+            elif package_manager == "pacman" and package in ARCH_PACKAGES:
+                arch_package = ARCH_PACKAGES[package]
+                install_command = (
+                    f"sudo pacman -S --needed --noconfirm {shlex.quote(arch_package)}"
+                )
+                manual_command = f"sudo pacman -S {shlex.quote(arch_package)}"
+            else:
+                self._show_error(
+                    "此应用暂不支持当前发行版。",
+                    f"{name} 使用 Ubuntu 软件包，当前系统没有可用的对应软件包。",
+                )
+                return
         elif source == "flatpak":
+            if package_manager == "apt":
+                flatpak_install = (
+                    "sudo apt update && sudo apt install -y flatpak"
+                )
+            elif package_manager == "pacman":
+                flatpak_install = "sudo pacman -S --needed --noconfirm flatpak"
+            else:
+                flatpak_install = None
+            if flatpak_install is None and not shutil.which("flatpak"):
+                self._show_error(
+                    "无法安装 Flathub 应用。",
+                    "请先安装 Flatpak，再重新尝试。",
+                )
+                return
+            if flatpak_install is None:
+                flatpak_install = ":"
             install_command = (
                 "if ! command -v flatpak >/dev/null 2>&1; then "
-                "sudo apt update && sudo apt install -y flatpak; fi && "
+                f"{flatpak_install}; fi && "
                 "flatpak remote-add --user --if-not-exists flathub "
                 "https://dl.flathub.org/repo/flathub.flatpakrepo && "
                 f"flatpak install --user -y flathub {shlex.quote(package)}"
@@ -504,6 +549,12 @@ class LinuxStore(Gtk.Window):
             )
             manual_command = f"sudo snap install{classic} {shlex.quote(package)}"
         elif source == "ubuntu-drivers":
+            if package_manager != "apt":
+                self._show_error(
+                    "此驱动安装项仅支持 Ubuntu。",
+                    "Manjaro 等发行版请使用发行版提供的硬件驱动管理工具。",
+                )
+                return
             install_command = (
                 "sudo apt update && "
                 "sudo apt install -y ubuntu-drivers-common && "
@@ -534,6 +585,14 @@ class LinuxStore(Gtk.Window):
                 "无法打开 Linux 终端。",
                 f"{error}\n\n请手动运行：{manual_command}",
             )
+
+    @staticmethod
+    def _package_manager():
+        if shutil.which("pacman"):
+            return "pacman"
+        if shutil.which("apt"):
+            return "apt"
+        return None
 
     @staticmethod
     def _terminal_command(command):

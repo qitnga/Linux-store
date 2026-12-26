@@ -1,0 +1,50 @@
+name: Build packages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Build and validate Debian package
+        run: |
+          chmod +x linux-store build-deb.sh
+          ./build-deb.sh
+          dpkg-deb --info dist/linux-store_1.1.0_all.deb
+
+      - name: Build and validate Arch package
+        run: |
+          docker run --rm \
+            --env HOST_UID="$(id -u)" \
+            --env HOST_GID="$(id -g)" \
+            --volume "$GITHUB_WORKSPACE:/workspace" \
+            --workdir /workspace \
+            archlinux:base-devel \
+            bash -euc '
+              pacman -Syu --noconfirm --needed base-devel shadow
+              groupadd --gid "$HOST_GID" builder
+              useradd --uid "$HOST_UID" --gid "$HOST_GID" --create-home --shell /bin/bash builder
+              runuser -u builder -- env HOME=/home/builder makepkg --cleanbuild --noconfirm --nodeps
+              pacman -Qip linux-store-1.1.0-1-any.pkg.tar.zst
+              test "$(stat -c%s linux-store-1.1.0-1-any.pkg.tar.zst)" -le "$((20 * 1024 * 1024))"
+            '
+
+      - name: Upload packages
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-store-packages
+          path: |
+            dist/linux-store_1.1.0_all.deb
+            linux-store-1.1.0-1-any.pkg.tar.zst
+          if-no-files-found: error
+          retention-days: 30

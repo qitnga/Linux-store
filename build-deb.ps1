@@ -1,7 +1,8 @@
 $ErrorActionPreference = "Stop"
 $sourceDir = $PSScriptRoot
-$outputDir = Join-Path $sourceDir "dist"
+$outputDir = Join-Path $sourceDir "apps"
 $outputFile = Join-Path $outputDir "linux-store_1.1.0_all.deb"
+$archOutputFile = Join-Path $outputDir "linux-store-1.1.0-1-any.pkg.tar.gz"
 
 function Set-TarField {
     param(
@@ -104,7 +105,7 @@ Architecture: all
 Depends: bash, apt, python3, python3-gi, gir1.2-gtk-3.0
 Maintainer: Linux Store
 Description: Linux desktop app store
- Native GTK interface that opens a Linux terminal to install applications with apt.
+ Native GTK interface for installing applications from system repositories and Flathub.
 "@
 )
 
@@ -163,6 +164,32 @@ foreach ($appIcon in $appIcons) { $installedBytes += $appIcon.Length }
 if ($packageBytes -gt (20 * 1024 * 1024)) { throw "安装包超过 20 MB" }
 if ($installedBytes -gt (200 * 1024 * 1024)) { throw "本地占用超过 200 MB" }
 
+$packageInfoText = @"
+pkgname = linux-store
+pkgbase = linux-store
+pkgver = 1.1.0-1
+pkgdesc = Linux desktop app store
+url = https://github.com/qitnga/Linux-store
+builddate = $([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())
+packager = Linux Store
+size = $installedBytes
+arch = any
+license = custom
+depend = bash
+depend = python
+depend = python-gobject
+depend = gtk3
+"@
+$packageInfo = [System.Text.Encoding]::UTF8.GetBytes($packageInfoText + "`n")
+$archEntries = New-Object System.Collections.Generic.List[object]
+$archEntries.Add(@{ Name = ".PKGINFO"; Mode = 420; Data = $packageInfo })
+foreach ($entry in $dataEntries) { $archEntries.Add($entry) }
+$archPackage = New-TarGz $archEntries
+if ($archPackage.Length -gt (20 * 1024 * 1024)) { throw "Manjaro 安装包超过 20 MB" }
+[System.IO.File]::WriteAllBytes($archOutputFile, $archPackage)
+
 Write-Output "Package: $outputFile"
 Write-Output ("Package size: {0:N1} KB" -f ($packageBytes / 1024))
 Write-Output ("Installed size: {0:N1} KB" -f ($installedBytes / 1024))
+Write-Output "Manjaro package: $archOutputFile"
+Write-Output ("Manjaro package size: {0:N1} KB" -f ($archPackage.Length / 1024))
