@@ -43,12 +43,18 @@ jobs:
               test "$(stat -c%s apps/linux-store-1.1.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
             '
 
-      - name: Upload packages
+      - name: Upload Debian package
         uses: actions/upload-artifact@v4
         with:
-          name: linux-store-packages
-          path: |
-            apps/linux-store_1.1.0_all.deb
-            apps/linux-store-1.1.0-1-any.pkg.tar.gz
+          name: linux-store-deb
+          path: apps/linux-store_1.1.0_all.deb
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload Arch package
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-store-pkg
+          path: apps/linux-store-1.1.0-1-any.pkg.tar.gz
           if-no-files-found: error
           retention-days: 30
