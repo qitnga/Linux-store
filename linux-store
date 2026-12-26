@@ -1,0 +1,575 @@
+#!/usr/bin/python3
+
+import json
+import re
+import shlex
+import shutil
+import subprocess
+from pathlib import Path
+
+import gi
+
+gi.require_version("Gtk", "3.0")
+from gi.repository import Gdk, GdkPixbuf, GLib, Gtk
+
+
+CATEGORIES = [
+    ("all", "全部应用"),
+    ("browsers", "浏览器与网络"),
+    ("ai_chat", "AI 与聊天"),
+    ("office", "办公与协作"),
+    ("development", "开发工具"),
+    ("media", "影音娱乐"),
+    ("graphics", "图形创作"),
+    ("education", "教育与科学"),
+    ("games", "游戏"),
+    ("system", "系统工具"),
+    ("drivers", "驱动与硬件"),
+]
+
+CATEGORY_LABELS = dict(CATEGORIES)
+SOURCE_LABELS = {
+    "apt": "APT",
+    "flatpak": "Flathub",
+    "snap": "Snap",
+    "ubuntu-drivers": "Ubuntu 驱动",
+}
+
+ICON_ROOT = Path("/usr/share/linux-store/icons")
+if not ICON_ROOT.is_dir():
+    ICON_ROOT = Path(__file__).resolve().parent / "assets" / "icons"
+
+APP_DATA_PATH = Path("/usr/share/linux-store/apps.json")
+if not APP_DATA_PATH.is_file():
+    APP_DATA_PATH = Path(__file__).resolve().parent / "assets" / "apps.json"
+
+
+def _load_apps():
+    with APP_DATA_PATH.open(encoding="utf-8") as app_file:
+        data = json.load(app_file)
+    apps = data if isinstance(data, list) else data.get("apps")
+    if not isinstance(apps, list):
+        raise ValueError(f"应用清单格式错误：{APP_DATA_PATH}")
+
+    keys = set()
+    for app in apps:
+        for field in ("name", "description", "package", "source", "category", "icon"):
+            if not isinstance(app.get(field), str) or not app[field]:
+                raise ValueError(f"应用清单字段 {field} 无效：{app}")
+        if app["category"] not in CATEGORY_LABELS:
+            raise ValueError(f"未知应用分类：{app['category']}")
+        if app["source"] not in SOURCE_LABELS:
+            raise ValueError(f"未知安装来源：{app['source']}")
+        if not (ICON_ROOT / app["icon"]).is_file():
+            raise FileNotFoundError(f"应用图标不存在：{ICON_ROOT / app['icon']}")
+        key = f"{app['source']}:{app['package']}"
+        if key in keys:
+            raise ValueError(f"应用包标识重复：{key}")
+        keys.add(key)
+        app["key"] = key
+    return apps
+
+
+APPS = _load_apps()
+
+STYLE = """
+window {
+  background-color: #f5f7fb;
+  color: #202b3d;
+}
+headerbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e6eaf0;
+  box-shadow: none;
+}
+.sidebar {
+  background-color: #ffffff;
+  border-right: 1px solid #e6eaf0;
+}
+.brand-mark {
+  background-color: #263d75;
+  color: #ffffff;
+  border-radius: 12px;
+  font-size: 22px;
+  font-weight: bold;
+}
+.muted { color: #78859a; }
+.nav-button {
+  border-radius: 8px;
+  padding: 8px 10px;
+  text-align: left;
+}
+.nav-button.active {
+  background-color: #e9effb;
+  color: #214f9d;
+  font-weight: bold;
+}
+entry {
+  min-height: 38px;
+  border-radius: 8px;
+}
+flowbox, flowbox > flowboxchild { background-color: transparent; }
+.app-card {
+  background-color: #ffffff;
+  border: 1px solid #e4e9f1;
+  border-radius: 12px;
+}
+.app-card:hover {
+  border-color: #9bbbf1;
+  box-shadow: 0 8px 22px rgba(37, 84, 150, 0.15);
+}
+.app-icon {
+  border-radius: 10px;
+  padding: 9px;
+}
+.install-button {
+  border-radius: 7px;
+  color: #244f96;
+}
+window.dark {
+  background-color: #08111f;
+  color: #e5ecf8;
+}
+window.dark headerbar,
+window.dark .sidebar {
+  background-color: #0c1728;
+  border-color: #1c2b43;
+}
+window.dark .brand-mark {
+  background-color: #183966;
+  color: #e6efff;
+}
+window.dark .muted { color: #93a4bd; }
+window.dark .nav-button { color: #bdc9dc; }
+window.dark .nav-button:hover { background-color: #14243b; }
+window.dark .nav-button.active {
+  background-color: #142d50;
+  color: #8db8ff;
+}
+window.dark entry {
+  background-color: #0d1a2c;
+  border-color: #263955;
+  color: #e5ecf8;
+  caret-color: #73a7ff;
+}
+window.dark entry selection { background-color: #2459a0; }
+window.dark .app-card {
+  background-color: #0e1a2c;
+  border-color: #20324b;
+}
+window.dark .app-card:hover {
+  background-color: #10203a;
+  border-color: #4385ed;
+  box-shadow: 0 0 0 1px rgba(52, 126, 255, 0.65),
+              0 0 24px rgba(25, 99, 255, 0.48);
+}
+window.dark .install-button {
+  background-color: #142d50;
+  border-color: #2c4d78;
+  color: #a7c7ff;
+}
+window.dark .install-button:hover {
+  background-color: #1a3b67;
+  border-color: #5594ff;
+}
+"""
+
+
+class LinuxStore(Gtk.Window):
+    def __init__(self):
+        Gtk.Window.__init__(self, title="Linux Store")
+        self.set_default_size(1100, 760)
+        self.set_position(Gtk.WindowPosition.CENTER)
+        self.active_category = "all"
+        self.search_text = ""
+        self.dark_mode = False
+        self.app_by_key = {app["key"]: app for app in APPS}
+
+        icon_path = Path(__file__).resolve().parent / "linux-store.svg"
+        if not icon_path.is_file():
+            icon_path = Path("/usr/share/icons/hicolor/scalable/apps/linux-store.svg")
+        if icon_path.is_file():
+            self.set_icon_from_file(str(icon_path))
+
+        provider = Gtk.CssProvider()
+        provider.load_from_data(STYLE.encode("utf-8"))
+        Gtk.StyleContext.add_provider_for_screen(
+            Gdk.Screen.get_default(),
+            provider,
+            Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION,
+        )
+
+        header = Gtk.HeaderBar()
+        header.set_show_close_button(True)
+        header.set_title("Linux Store")
+        header.set_subtitle("Linux 桌面应用中心")
+        self.set_titlebar(header)
+
+        self.theme_button = Gtk.ToggleButton(label="☾  暗黑模式")
+        self.theme_button.set_tooltip_text("切换浅色或深色主题")
+        self.theme_button.connect("toggled", self._toggle_theme)
+        header.pack_end(self.theme_button)
+
+        outer = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=0)
+        self.add(outer)
+        outer.pack_start(self._build_sidebar(), False, False, 0)
+        outer.pack_start(self._build_content(), True, True, 0)
+
+        self.show_all()
+
+    def _build_sidebar(self):
+        sidebar = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=8)
+        sidebar.set_name("sidebar")
+        sidebar.get_style_context().add_class("sidebar")
+        sidebar.set_size_request(220, -1)
+        sidebar.set_margin_top(24)
+        sidebar.set_margin_bottom(20)
+        sidebar.set_margin_start(14)
+        sidebar.set_margin_end(14)
+
+        brand = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=11)
+        mark = Gtk.Label(label="L")
+        mark.set_size_request(40, 40)
+        mark.get_style_context().add_class("brand-mark")
+        brand.pack_start(mark, False, False, 0)
+        brand_text = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=2)
+        name = Gtk.Label(label="<b>Linux Store</b>")
+        name.set_use_markup(True)
+        name.set_xalign(0)
+        sub = Gtk.Label(label="Linux 桌面应用中心")
+        sub.set_xalign(0)
+        sub.get_style_context().add_class("muted")
+        brand_text.pack_start(name, False, False, 0)
+        brand_text.pack_start(sub, False, False, 0)
+        brand.pack_start(brand_text, True, True, 0)
+        sidebar.pack_start(brand, False, False, 0)
+
+        section = Gtk.Label(label="应用分类")
+        section.set_xalign(0)
+        section.set_margin_top(24)
+        section.get_style_context().add_class("muted")
+        sidebar.pack_start(section, False, False, 0)
+
+        self.category_buttons = {}
+        for category, label in CATEGORIES:
+            button = Gtk.Button(label=label)
+            button.set_relief(Gtk.ReliefStyle.NONE)
+            button.set_halign(Gtk.Align.FILL)
+            button.get_style_context().add_class("nav-button")
+            button.connect("clicked", self._select_category, category)
+            sidebar.pack_start(button, False, False, 0)
+            self.category_buttons[category] = button
+        self.category_buttons["all"].get_style_context().add_class("active")
+
+        note = Gtk.Label()
+        note.set_markup(
+            "<b>Ubuntu 一键安装</b>\n"
+            "点击后会打开终端，通过 APT 或 Flathub 安装。"
+        )
+        note.set_line_wrap(True)
+        note.set_xalign(0)
+        note.set_margin_top(24)
+        note.get_style_context().add_class("muted")
+        sidebar.pack_start(note, False, False, 6)
+        return sidebar
+
+    def _build_content(self):
+        content = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=14)
+        content.set_margin_top(28)
+        content.set_margin_bottom(18)
+        content.set_margin_start(30)
+        content.set_margin_end(30)
+
+        title = Gtk.Label(label="<span size='xx-large' weight='bold'>探索应用</span>")
+        title.set_use_markup(True)
+        title.set_xalign(0)
+        content.pack_start(title, False, False, 0)
+
+        subtitle = Gtk.Label(label="为你的 Linux 桌面挑选常用软件")
+        subtitle.set_xalign(0)
+        subtitle.get_style_context().add_class("muted")
+        content.pack_start(subtitle, False, False, 0)
+
+        self.search_entry = Gtk.SearchEntry()
+        self.search_entry.set_placeholder_text("搜索应用名称或描述…")
+        self.search_entry.connect("search-changed", self._on_search_changed)
+        content.pack_start(self.search_entry, False, False, 8)
+
+        heading = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        section_title = Gtk.Label(label="<b>精选应用</b>")
+        section_title.set_use_markup(True)
+        section_title.set_xalign(0)
+        heading.pack_start(section_title, True, True, 0)
+        self.result_count = Gtk.Label()
+        self.result_count.get_style_context().add_class("muted")
+        heading.pack_end(self.result_count, False, False, 0)
+        content.pack_start(heading, False, False, 0)
+
+        self.app_grid = Gtk.FlowBox()
+        self.app_grid.set_selection_mode(Gtk.SelectionMode.NONE)
+        self.app_grid.set_homogeneous(True)
+        self.app_grid.set_min_children_per_line(1)
+        self.app_grid.set_max_children_per_line(3)
+        self.app_grid.set_row_spacing(12)
+        self.app_grid.set_column_spacing(12)
+        self.app_grid.set_filter_func(self._filter_app)
+
+        for app in APPS:
+            self.app_grid.add(self._build_app_card(app))
+
+        scroller = Gtk.ScrolledWindow()
+        scroller.set_policy(Gtk.PolicyType.NEVER, Gtk.PolicyType.AUTOMATIC)
+        scroller.set_shadow_type(Gtk.ShadowType.NONE)
+        scroller.add(self.app_grid)
+        content.pack_start(scroller, True, True, 0)
+        self._update_count()
+        return content
+
+    def _build_app_card(self, app):
+        name = app["name"]
+        description = app["description"]
+        package = app["package"]
+        category_label = CATEGORY_LABELS[app["category"]]
+        icon_file = app["icon"]
+        card = Gtk.EventBox()
+        card.set_visible_window(True)
+        card.set_name(app["key"])
+        card.set_size_request(220, 168)
+        developer = app.get("developer", "")
+        verification = (
+            "Flathub 官方验证"
+            if app.get("verified")
+            else "开发者未验证"
+            if app["source"] == "flatpak"
+            else "Ubuntu 软件源"
+        )
+        card.set_tooltip_text(
+            f"{name}\n安装包：{package}\n来源：{SOURCE_LABELS[app['source']]}"
+            + (f"\n开发者：{developer}" if developer else "")
+            + f"\n{verification}"
+        )
+        card.get_style_context().add_class("app-card")
+
+        body = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=10)
+        body.set_margin_top(14)
+        body.set_margin_bottom(13)
+        body.set_margin_start(14)
+        body.set_margin_end(14)
+        card.add(body)
+
+        top = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=11)
+        icon_tile = Gtk.EventBox()
+        icon_tile.set_visible_window(True)
+        icon_tile.set_size_request(48, 48)
+        icon_tile.get_style_context().add_class("app-icon")
+        if app.get("icon_background"):
+            icon_color = Gdk.RGBA()
+            icon_color.parse(app["icon_background"])
+            icon_tile.override_background_color(
+                Gtk.StateFlags.NORMAL,
+                icon_color,
+            )
+        icon_path = ICON_ROOT / icon_file
+        icon_size = 34 if app.get("icon_background") else 40
+        pixbuf = GdkPixbuf.Pixbuf.new_from_file_at_scale(
+            str(icon_path),
+            icon_size,
+            icon_size,
+            True,
+        )
+        icon_tile.add(Gtk.Image.new_from_pixbuf(pixbuf))
+        top.pack_start(icon_tile, False, False, 0)
+
+        name_box = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=4)
+        app_name = Gtk.Label(label=f"<b>{GLib.markup_escape_text(name)}</b>")
+        app_name.set_use_markup(True)
+        app_name.set_xalign(0)
+        app_name.set_line_wrap(True)
+        app_name.set_max_width_chars(23)
+        category_text = Gtk.Label(
+            label=f"{category_label} · {verification}"
+        )
+        category_text.set_xalign(0)
+        category_text.get_style_context().add_class("muted")
+        name_box.pack_start(app_name, False, False, 0)
+        name_box.pack_start(category_text, False, False, 0)
+        top.pack_start(name_box, True, True, 0)
+        body.pack_start(top, False, False, 0)
+
+        summary = Gtk.Label(label=description)
+        summary.set_xalign(0)
+        summary.set_line_wrap(True)
+        summary.set_max_width_chars(42)
+        summary.get_style_context().add_class("muted")
+        body.pack_start(summary, True, True, 0)
+
+        bottom = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=8)
+        package_label = Gtk.Label(
+            label=f"{SOURCE_LABELS[app['source']]} · {package}"
+        )
+        package_label.set_xalign(0)
+        package_label.set_max_width_chars(28)
+        package_label.get_style_context().add_class("muted")
+        bottom.pack_start(package_label, True, True, 0)
+        install = Gtk.Button(label="安装")
+        install.get_style_context().add_class("install-button")
+        install.connect("clicked", self._install_app, app)
+        bottom.pack_end(install, False, False, 0)
+        body.pack_start(bottom, False, False, 0)
+        return card
+
+    def _select_category(self, _button, category):
+        active = self.category_buttons[self.active_category]
+        active.get_style_context().remove_class("active")
+        self.active_category = category
+        self.category_buttons[category].get_style_context().add_class("active")
+        self.app_grid.invalidate_filter()
+        self._update_count()
+
+    def _on_search_changed(self, entry):
+        self.search_text = entry.get_text().strip().casefold()
+        self.app_grid.invalidate_filter()
+        self._update_count()
+
+    def _filter_app(self, child, _user_data=None):
+        app = self.app_by_key[child.get_child().get_name()]
+        searchable = " ".join(
+            (
+                app["name"],
+                app["description"],
+                app["package"],
+                CATEGORY_LABELS[app["category"]],
+                SOURCE_LABELS[app["source"]],
+            )
+        ).casefold()
+        return (
+            (self.active_category == "all" or app["category"] == self.active_category)
+            and self.search_text in searchable
+        )
+
+    def _update_count(self):
+        visible = sum(
+            1 for app in APPS
+            if (self.active_category == "all" or app["category"] == self.active_category)
+            and self.search_text in " ".join(
+                (
+                    app["name"],
+                    app["description"],
+                    app["package"],
+                    CATEGORY_LABELS[app["category"]],
+                    SOURCE_LABELS[app["source"]],
+                )
+            ).casefold()
+        )
+        self.result_count.set_text(f"{visible} 款应用")
+
+    def _toggle_theme(self, button):
+        self.dark_mode = button.get_active()
+        style = self.get_style_context()
+        if self.dark_mode:
+            style.add_class("dark")
+            button.set_label("☀  浅色模式")
+        else:
+            style.remove_class("dark")
+            button.set_label("☾  暗黑模式")
+
+    def _install_app(self, _button, app):
+        name = app["name"]
+        package = app["package"]
+        source = app["source"]
+        if source == "apt":
+            install_command = (
+                f"sudo apt update && sudo apt install -y -- {shlex.quote(package)}"
+            )
+            manual_command = f"sudo apt install {shlex.quote(package)}"
+        elif source == "flatpak":
+            install_command = (
+                "if ! command -v flatpak >/dev/null 2>&1; then "
+                "sudo apt update && sudo apt install -y flatpak; fi && "
+                "flatpak remote-add --user --if-not-exists flathub "
+                "https://dl.flathub.org/repo/flathub.flatpakrepo && "
+                f"flatpak install --user -y flathub {shlex.quote(package)}"
+            )
+            manual_command = (
+                f"flatpak install --user flathub {shlex.quote(package)}"
+            )
+        elif source == "snap":
+            if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", package):
+                raise ValueError(f"无效的 Snap 包名：{package}")
+            classic = " --classic" if app.get("classic") else ""
+            install_command = (
+                "if ! command -v snap >/dev/null 2>&1; then "
+                "sudo apt update && sudo apt install -y snapd; fi && "
+                f"sudo snap install{classic} {shlex.quote(package)}"
+            )
+            manual_command = f"sudo snap install{classic} {shlex.quote(package)}"
+        elif source == "ubuntu-drivers":
+            install_command = (
+                "sudo apt update && "
+                "sudo apt install -y ubuntu-drivers-common && "
+                "sudo ubuntu-drivers install"
+            )
+            manual_command = "sudo ubuntu-drivers install"
+        else:
+            raise ValueError(f"不支持的安装来源：{source}")
+
+        command = (
+            f"{install_command}; "
+            "status=$?; printf '\\n'; "
+            f"if [ \"$status\" -eq 0 ]; then echo {shlex.quote(name + ' 安装完成。')}; "
+            f"else echo {shlex.quote(name + ' 安装失败，请检查上方错误信息。')}; fi; "
+            "printf '\\n'; read -n 1 -s -r -p '按任意键关闭终端...'"
+        )
+        terminal = self._terminal_command(command)
+        if terminal is None:
+            self._show_error(
+                "没有找到可用的 Linux 终端。",
+                f"请安装终端后手动运行：{manual_command}",
+            )
+            return
+        try:
+            subprocess.Popen(terminal)
+        except OSError as error:
+            self._show_error(
+                "无法打开 Linux 终端。",
+                f"{error}\n\n请手动运行：{manual_command}",
+            )
+
+    @staticmethod
+    def _terminal_command(command):
+        shell = ["bash", "-lc", command]
+        for terminal in (
+            ("gnome-terminal", ["--", *shell]),
+            ("ptyxis", ["--", *shell]),
+            ("kgx", ["--", *shell]),
+            ("konsole", ["-e", *shell]),
+            ("mate-terminal", ["--", *shell]),
+            ("tilix", ["-e", "bash -lc " + shlex.quote(command)]),
+            ("xfce4-terminal", ["--hold", "--command", "bash -lc " + shlex.quote(command)]),
+            ("x-terminal-emulator", ["-e", *shell]),
+            ("xterm", ["-e", *shell]),
+        ):
+            executable = shutil.which(terminal[0])
+            if executable:
+                return [executable, *terminal[1]]
+        return None
+
+    def _show_error(self, message, details):
+        dialog = Gtk.MessageDialog(
+            transient_for=self,
+            flags=Gtk.DialogFlags.MODAL,
+            message_type=Gtk.MessageType.ERROR,
+            buttons=Gtk.ButtonsType.CLOSE,
+            text=message,
+        )
+        dialog.format_secondary_text(details)
+        dialog.run()
+        dialog.destroy()
+def main():
+    window = LinuxStore()
+    window.connect("destroy", Gtk.main_quit)
+    Gtk.main()
+
+
+if __name__ == "__main__":
+    main()

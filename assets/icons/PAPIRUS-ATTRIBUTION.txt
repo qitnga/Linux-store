@@ -1,0 +1,7 @@
+Some application icons in this directory are from Papirus Icon Theme.
+
+Upstream: https://github.com/PapirusDevelopmentTeam/papirus-icon-theme
+Revision: e37bfc3183379430e26bf46769c7e8cd715a8c10
+License: GNU General Public License version 3; see PAPIRUS-LICENSE.
+
+The SVG artwork is unmodified. Local filenames may differ from upstream filenames.

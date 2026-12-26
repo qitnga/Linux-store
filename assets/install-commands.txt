@@ -1,0 +1,947 @@
+Linux Store - Ubuntu 安装命令
+应用按钮会在终端中执行对应命令。首次安装 Flathub 应用时会自动安装 Flatpak 并添加用户级 Flathub 源。
+
+Firefox [flatpak] org.mozilla.firefox
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.mozilla.firefox
+
+VLC [flatpak] org.videolan.VLC
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.videolan.VLC
+
+GIMP [flatpak] org.gimp.GIMP
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gimp.GIMP
+
+LibreOffice [flatpak] org.libreoffice.LibreOffice
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.libreoffice.LibreOffice
+
+Inkscape [flatpak] org.inkscape.Inkscape
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.inkscape.Inkscape
+
+Blender [flatpak] org.blender.Blender
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.blender.Blender
+
+Audacity [flatpak] org.audacityteam.Audacity
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.audacityteam.Audacity
+
+Kdenlive [flatpak] org.kde.kdenlive
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.kdenlive
+
+OBS Studio [flatpak] com.obsproject.Studio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.obsproject.Studio
+
+Steam [flatpak] com.valvesoftware.Steam
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.valvesoftware.Steam
+
+Visual Studio Code [flatpak] com.visualstudio.code
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.visualstudio.code
+
+Telegram Desktop [flatpak] org.telegram.desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.telegram.desktop
+
+Thunderbird [apt] thunderbird
+  sudo apt update && sudo apt install -y -- thunderbird
+
+Remmina [flatpak] org.remmina.Remmina
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.remmina.Remmina
+
+7-Zip [apt] p7zip-full
+  sudo apt update && sudo apt install -y -- p7zip-full
+
+Google Chrome [flatpak] com.google.Chrome
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.google.Chrome
+
+Discord [flatpak] com.discordapp.Discord
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.discordapp.Discord
+
+Brave [flatpak] com.brave.Browser
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.brave.Browser
+
+LocalSend [flatpak] org.localsend.localsend_app
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.localsend.localsend_app
+
+qBittorrent [flatpak] org.qbittorrent.qBittorrent
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.qbittorrent.qBittorrent
+
+LibreWolf [flatpak] io.gitlab.librewolf-community
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gitlab.librewolf-community
+
+Zen [flatpak] app.zen_browser.zen
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.zen_browser.zen
+
+Proton VPN [flatpak] com.protonvpn.www
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.protonvpn.www
+
+Chromium Web Browser [flatpak] org.chromium.Chromium
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.chromium.Chromium
+
+Whatsie [flatpak] com.ktechpit.whatsie
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.ktechpit.whatsie
+
+Vesktop [flatpak] dev.vencord.Vesktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub dev.vencord.Vesktop
+
+Tor Browser Launcher [flatpak] org.torproject.torbrowser-launcher
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.torproject.torbrowser-launcher
+
+Thunderbird [flatpak] org.mozilla.thunderbird
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.mozilla.thunderbird
+
+Microsoft Edge [flatpak] com.microsoft.Edge
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.microsoft.Edge
+
+Video Downloader [flatpak] com.github.unrud.VideoDownloader
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.unrud.VideoDownloader
+
+ZapZap [flatpak] com.rtosta.zapzap
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.rtosta.zapzap
+
+Signal Desktop [flatpak] org.signal.Signal
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.signal.Signal
+
+Zoom [flatpak] us.zoom.Zoom
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub us.zoom.Zoom
+
+Thunderbird ESR [flatpak] org.mozilla.thunderbird_esr
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.mozilla.thunderbird_esr
+
+Sunshine [flatpak] dev.lizardbyte.app.Sunshine
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub dev.lizardbyte.app.Sunshine
+
+Ungoogled Chromium [flatpak] io.github.ungoogled_software.ungoogled_chromium
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.ungoogled_software.ungoogled_chromium
+
+JDownloader [flatpak] org.jdownloader.JDownloader
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.jdownloader.JDownloader
+
+Vivaldi [flatpak] com.vivaldi.Vivaldi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.vivaldi.Vivaldi
+
+Opera GX [flatpak] com.opera.opera-gx
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.opera.opera-gx
+
+Portal for Teams [flatpak] com.github.IsmaelMartinez.teams_for_linux
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.IsmaelMartinez.teams_for_linux
+
+AnyDesk [flatpak] com.anydesk.Anydesk
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.anydesk.Anydesk
+
+Opera [flatpak] com.opera.Opera
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.opera.Opera
+
+Waterfox [flatpak] net.waterfox.waterfox
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.waterfox.waterfox
+
+Proton Mail [flatpak] me.proton.Mail
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub me.proton.Mail
+
+Free Download Manager [flatpak] org.freedownloadmanager.Manager
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.freedownloadmanager.Manager
+
+Krita [flatpak] org.kde.krita
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.krita
+
+Disk Usage Analyzer [flatpak] org.gnome.baobab
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.baobab
+
+Pinta [flatpak] com.github.PintaProject.Pinta
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.PintaProject.Pinta
+
+Kodi [flatpak] tv.kodi.Kodi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub tv.kodi.Kodi
+
+DistroShelf [flatpak] com.ranfdev.DistroShelf
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.ranfdev.DistroShelf
+
+Planify [flatpak] io.github.alainm23.planify
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.alainm23.planify
+
+Alpaca [flatpak] com.jeffser.Alpaca
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jeffser.Alpaca
+
+LM Studio [flatpak] ai.lmstudio.lm-studio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ai.lmstudio.lm-studio
+
+Logs [flatpak] org.gnome.Logs
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Logs
+
+Mocktail [flatpak] space.bigrat.mocktail
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub space.bigrat.mocktail
+
+OpenCode [flatpak] ai.opencode.opencode
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ai.opencode.opencode
+
+Betterbird [flatpak] eu.betterbird.Betterbird
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub eu.betterbird.Betterbird
+
+Podman Desktop [flatpak] io.podman_desktop.PodmanDesktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.podman_desktop.PodmanDesktop
+
+Jan [flatpak] ai.jan.Jan
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ai.jan.Jan
+
+Slack [flatpak] com.slack.Slack
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.slack.Slack
+
+Upscayl [flatpak] org.upscayl.Upscayl
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.upscayl.Upscayl
+
+Railway [flatpak] de.schmidhuberj.DieBahn
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub de.schmidhuberj.DieBahn
+
+Fluxer [flatpak] app.fluxer.Fluxer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.fluxer.Fluxer
+
+Trayscale [flatpak] dev.deedles.Trayscale
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub dev.deedles.Trayscale
+
+Element [flatpak] im.riot.Riot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub im.riot.Riot
+
+Blanket [flatpak] com.rafaelmardojai.Blanket
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.rafaelmardojai.Blanket
+
+KolourPaint [flatpak] org.kde.kolourpaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.kolourpaint
+
+Threema Beta [flatpak] ch.threema.threema-desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ch.threema.threema-desktop
+
+BleachBit [flatpak] org.bleachbit.BleachBit
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.bleachbit.BleachBit
+
+Viber [flatpak] com.viber.Viber
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.viber.Viber
+
+Karere [flatpak] io.github.tobagin.karere
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.tobagin.karere
+
+KPatience [flatpak] org.kde.kpat
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.kpat
+
+PyCharm OSS [flatpak] com.jetbrains.PyCharm-Community
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jetbrains.PyCharm-Community
+
+Notepad Next [flatpak] com.github.dail8859.NotepadNext
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.dail8859.NotepadNext
+
+KTailctl [flatpak] org.fkoehler.KTailctl
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.fkoehler.KTailctl
+
+Lumo [flatpak] me.proton.Lumo
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub me.proton.Lumo
+
+Evolution [flatpak] org.gnome.Evolution
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Evolution
+
+MusicBrainz Picard [flatpak] org.musicbrainz.Picard
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.musicbrainz.Picard
+
+Tauon [flatpak] com.github.taiko2k.tauonmb
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.taiko2k.tauonmb
+
+Aisleriot Solitaire [flatpak] org.gnome.Aisleriot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Aisleriot
+
+ONLYOFFICE Desktop Editors [flatpak] org.onlyoffice.desktopeditors
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.onlyoffice.desktopeditors
+
+Obsidian [flatpak] md.obsidian.Obsidian
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub md.obsidian.Obsidian
+
+Document Viewer [flatpak] org.gnome.Papers
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Papers
+
+PDF Arranger [flatpak] com.github.jeromerobert.pdfarranger
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.jeromerobert.pdfarranger
+
+WPS Office [flatpak] com.wps.Office
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.wps.Office
+
+Logseq [flatpak] com.logseq.Logseq
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.logseq.Logseq
+
+Foliate [flatpak] com.github.johnfactotum.Foliate
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.johnfactotum.Foliate
+
+Calendar [flatpak] org.gnome.Calendar
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Calendar
+
+calibre [flatpak] com.calibre_ebook.calibre
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.calibre_ebook.calibre
+
+Xournal++ [flatpak] com.github.xournalpp.xournalpp
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.xournalpp.xournalpp
+
+Contacts [flatpak] org.gnome.Contacts
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Contacts
+
+Joplin [flatpak] net.cozic.joplin_desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.cozic.joplin_desktop
+
+Adobe Reader [flatpak] com.adobe.Reader
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.adobe.Reader
+
+Apostrophe [flatpak] org.gnome.gitlab.somas.Apostrophe
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.gitlab.somas.Apostrophe
+
+Zotero [flatpak] org.zotero.Zotero
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.zotero.Zotero
+
+Cryptomator [flatpak] org.cryptomator.Cryptomator
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.cryptomator.Cryptomator
+
+Readest [flatpak] com.bilingify.readest
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.bilingify.readest
+
+Collabora Office [flatpak] com.collaboraoffice.Office
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.collaboraoffice.Office
+
+Master PDF Editor [flatpak] net.code_industry.MasterPDFEditor
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.code_industry.MasterPDFEditor
+
+Super Productivity [flatpak] com.super_productivity.SuperProductivity
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.super_productivity.SuperProductivity
+
+Euro-Office [flatpak] nl.euro_office.desktopeditors
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub nl.euro_office.desktopeditors
+
+PDF 30-in-1 [flatpak] com.warlordsoftwares.pdf-30-in-1
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.warlordsoftwares.pdf-30-in-1
+
+indiPDF [flatpak] com.indomitusgroup.indipdf
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.indomitusgroup.indipdf
+
+MarkText [flatpak] com.github.marktext.marktext
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.marktext.marktext
+
+HomeBank [flatpak] fr.free.Homebank
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub fr.free.Homebank
+
+Notion [flatpak] com.notion.app.desktop.notion
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.notion.app.desktop.notion
+
+Trilium Notes [flatpak] org.triliumnotes.Trilium
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.triliumnotes.Trilium
+
+Marknote [flatpak] org.kde.marknote
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.marknote
+
+PDF4QT [flatpak] io.github.JakubMelka.Pdf4qt
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.JakubMelka.Pdf4qt
+
+Document Viewer [flatpak] org.gnome.Evince
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Evince
+
+Proton Mail Bridge [flatpak] ch.protonmail.protonmail-bridge
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ch.protonmail.protonmail-bridge
+
+Valot [flatpak] com.odnoyko.valot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.odnoyko.valot
+
+BlueMail [flatpak] net.blix.BlueMail
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.blix.BlueMail
+
+Fastmail [flatpak] com.fastmail.Fastmail
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.fastmail.Fastmail
+
+KOReader [flatpak] rocks.koreader.KOReader
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub rocks.koreader.KOReader
+
+VSCodium [flatpak] com.vscodium.codium
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.vscodium.codium
+
+Android Studio [flatpak] com.google.AndroidStudio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.google.AndroidStudio
+
+DBeaver Community [flatpak] io.dbeaver.DBeaverCommunity
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.dbeaver.DBeaverCommunity
+
+Arduino IDE v2 [flatpak] cc.arduino.IDE2
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub cc.arduino.IDE2
+
+Zed [flatpak] dev.zed.Zed
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub dev.zed.Zed
+
+Godot Engine [flatpak] org.godotengine.Godot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.godotengine.Godot
+
+Kate [flatpak] org.kde.kate
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.kate
+
+Resonance [flatpak] io.github.db_mobile.resonance
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.db_mobile.resonance
+
+Postman [flatpak] com.getpostman.Postman
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.getpostman.Postman
+
+Desktop Plus [flatpak] org.desktop_plus.desktop-plus
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.desktop_plus.desktop-plus
+
+TurboWarp [flatpak] org.turbowarp.TurboWarp
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.turbowarp.TurboWarp
+
+GDevelop [flatpak] io.gdevelop.ide
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gdevelop.ide
+
+Unity Hub [flatpak] com.unity.UnityHub
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.unity.UnityHub
+
+PyCharm [flatpak] com.jetbrains.PyCharm-Professional
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jetbrains.PyCharm-Professional
+
+Bruno [flatpak] com.usebruno.Bruno
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.usebruno.Bruno
+
+Thonny [flatpak] org.thonny.Thonny
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.thonny.Thonny
+
+Sublime Text [flatpak] com.sublimehq.SublimeText
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.sublimehq.SublimeText
+
+Eclipse IDE for Java Developers [flatpak] org.eclipse.Java
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.eclipse.Java
+
+IntelliJ IDEA [flatpak] com.jetbrains.IntelliJ-IDEA-Ultimate
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jetbrains.IntelliJ-IDEA-Ultimate
+
+pgAdmin 4 [flatpak] org.pgadmin.pgadmin4
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.pgadmin.pgadmin4
+
+IntelliJ IDEA OSS [flatpak] com.jetbrains.IntelliJ-IDEA-Community
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jetbrains.IntelliJ-IDEA-Community
+
+Scratch [flatpak] edu.mit.Scratch
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub edu.mit.Scratch
+
+Eyedropper [flatpak] com.github.finefindus.eyedropper
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.finefindus.eyedropper
+
+DB Browser for SQLite [flatpak] org.sqlitebrowser.sqlitebrowser
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.sqlitebrowser.sqlitebrowser
+
+Pods [flatpak] com.github.marhkb.Pods
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.marhkb.Pods
+
+Dev Toolbox [flatpak] me.iepure.devtoolbox
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub me.iepure.devtoolbox
+
+Meld [flatpak] org.gnome.meld
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.meld
+
+Apache NetBeans [flatpak] org.apache.netbeans
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.apache.netbeans
+
+Ghidra [flatpak] org.ghidra_sre.Ghidra
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.ghidra_sre.Ghidra
+
+Arduino IDE [flatpak] cc.arduino.arduinoide
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub cc.arduino.arduinoide
+
+Whaler [flatpak] com.github.sdv43.whaler
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.sdv43.whaler
+
+Builder [flatpak] org.gnome.Builder
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Builder
+
+Code - OSS [flatpak] com.visualstudio.code-oss
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.visualstudio.code-oss
+
+Notepadqq [flatpak] com.notepadqq.Notepadqq
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.notepadqq.Notepadqq
+
+ImHex [flatpak] net.werwolv.ImHex
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.werwolv.ImHex
+
+CLion [flatpak] com.jetbrains.CLion
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jetbrains.CLion
+
+Code::Blocks [flatpak] org.codeblocks.codeblocks
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.codeblocks.codeblocks
+
+Beekeeper Studio [flatpak] io.beekeeperstudio.Studio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.beekeeperstudio.Studio
+
+Gaphor [flatpak] org.gaphor.Gaphor
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gaphor.Gaphor
+
+Rider [flatpak] com.jetbrains.Rider
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jetbrains.Rider
+
+Spotify [flatpak] com.spotify.Client
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.spotify.Client
+
+FreeTube [flatpak] io.freetubeapp.FreeTube
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.freetubeapp.FreeTube
+
+Easy Effects [flatpak] com.github.wwmm.easyeffects
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.wwmm.easyeffects
+
+HandBrake [flatpak] fr.handbrake.ghb
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub fr.handbrake.ghb
+
+Camera [flatpak] org.gnome.Snapshot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Snapshot
+
+Jellyfin Desktop [flatpak] org.jellyfin.JellyfinDesktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.jellyfin.JellyfinDesktop
+
+Video Player [flatpak] org.gnome.Showtime
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Showtime
+
+Shortwave [flatpak] de.haeckerfelix.Shortwave
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub de.haeckerfelix.Shortwave
+
+GPU Screen Recorder [flatpak] com.dec05eba.gpu_screen_recorder
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.dec05eba.gpu_screen_recorder
+
+Parabolic [flatpak] org.nickvision.tubeconverter
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.nickvision.tubeconverter
+
+Shotcut [flatpak] org.shotcut.Shotcut
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.shotcut.Shotcut
+
+VacuumTube [flatpak] rocks.shy.VacuumTube
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub rocks.shy.VacuumTube
+
+Rufin [flatpak] app.rufin.rufin
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.rufin.rufin
+
+GNOME Network Displays [flatpak] org.gnome.NetworkDisplays
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.NetworkDisplays
+
+mpv [flatpak] io.mpv.Mpv
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.mpv.Mpv
+
+Camera [flatpak] io.github.cosmic_utils.camera
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.cosmic_utils.camera
+
+ytDownloader [flatpak] io.github.aandrew_me.ytdn
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.aandrew_me.ytdn
+
+Audio Player [flatpak] org.gnome.Decibels
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Decibels
+
+MakeMKV [flatpak] com.makemkv.MakeMKV
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.makemkv.MakeMKV
+
+Haruna [flatpak] org.kde.haruna
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.haruna
+
+Strawberry Music Player [flatpak] org.strawberrymusicplayer.strawberry
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.strawberrymusicplayer.strawberry
+
+Speech Note [flatpak] net.mkiol.SpeechNote
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.mkiol.SpeechNote
+
+Plex [flatpak] tv.plex.PlexDesktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub tv.plex.PlexDesktop
+
+Jellyfin Server [flatpak] org.jellyfin.JellyfinServer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.jellyfin.JellyfinServer
+
+Celluloid [flatpak] io.github.celluloid_player.Celluloid
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.celluloid_player.Celluloid
+
+LosslessCut [flatpak] no.mifi.losslesscut
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub no.mifi.losslesscut
+
+Red [flatpak] com.ktechpit.red
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.ktechpit.red
+
+Cine [flatpak] io.github.diegopvlk.Cine
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.diegopvlk.Cine
+
+JamesDSP [flatpak] me.timschneeberger.jdsp4linux
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub me.timschneeberger.jdsp4linux
+
+OpenShot Video Editor [flatpak] org.openshot.OpenShot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.openshot.OpenShot
+
+fre:ac [flatpak] org.freac.freac
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.freac.freac
+
+Cameractrls [flatpak] hu.irl.cameractrls
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub hu.irl.cameractrls
+
+Fred TV [flatpak] dev.fredol.open-tv
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub dev.fredol.open-tv
+
+Video Trimmer [flatpak] org.gnome.gitlab.YaLTeR.VideoTrimmer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.gitlab.YaLTeR.VideoTrimmer
+
+Amberol [flatpak] io.bassi.Amberol
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.bassi.Amberol
+
+Bambu Studio [flatpak] com.bambulab.BambuStudio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.bambulab.BambuStudio
+
+FreeCAD [flatpak] org.freecad.FreeCAD
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.freecad.FreeCAD
+
+OrcaSlicer [flatpak] com.orcaslicer.OrcaSlicer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.orcaslicer.OrcaSlicer
+
+Image Viewer [flatpak] org.gnome.Loupe
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Loupe
+
+Okular [flatpak] org.kde.okular
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.okular
+
+PrusaSlicer [flatpak] com.prusa3d.PrusaSlicer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.prusa3d.PrusaSlicer
+
+Gradia [flatpak] be.alexandervanhee.gradia
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub be.alexandervanhee.gradia
+
+Document Scanner [flatpak] org.gnome.SimpleScan
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.SimpleScan
+
+Gwenview [flatpak] org.kde.gwenview
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.gwenview
+
+XnView MP [flatpak] com.xnview.XnViewMP
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.xnview.XnViewMP
+
+darktable [flatpak] org.darktable.Darktable
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.darktable.Darktable
+
+waywallen [flatpak] org.waywallen.waywallen
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.waywallen.waywallen
+
+draw.io [flatpak] com.jgraph.drawio.desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.jgraph.drawio.desktop
+
+NAPS2 [flatpak] com.naps2.Naps2
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.naps2.Naps2
+
+Drawing [flatpak] com.github.maoschanz.drawing
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.maoschanz.drawing
+
+Upscaler [flatpak] io.gitlab.theevilskeleton.Upscaler
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gitlab.theevilskeleton.Upscaler
+
+digiKam [flatpak] org.kde.digikam
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.digikam
+
+Rnote [flatpak] com.github.flxzt.rnote
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.flxzt.rnote
+
+Epson Scan 2 [flatpak] net.epson.epsonscan2
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.epson.epsonscan2
+
+Blockbench [flatpak] net.blockbench.Blockbench
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.blockbench.Blockbench
+
+Shotwell [flatpak] org.gnome.Shotwell
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Shotwell
+
+4KWALL [flatpak] com.warlordsoftwares.wallpaper-app-4kwall
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.warlordsoftwares.wallpaper-app-4kwall
+
+Scribus [flatpak] net.scribus.Scribus
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.scribus.Scribus
+
+Komikku [flatpak] info.febvre.Komikku
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub info.febvre.Komikku
+
+RapidRAW [flatpak] io.github.CyberTimon.RapidRAW
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.CyberTimon.RapidRAW
+
+OpenSCAD [flatpak] org.openscad.OpenSCAD
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.openscad.OpenSCAD
+
+OpenCPN [flatpak] org.opencpn.OpenCPN
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.opencpn.OpenCPN
+
+OpenToonz [flatpak] io.github.OpenToonz
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.OpenToonz
+
+LibreCAD [flatpak] org.librecad.librecad
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.librecad.librecad
+
+Skanpage [flatpak] org.kde.skanpage
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.skanpage
+
+Anki [flatpak] net.ankiweb.Anki
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.ankiweb.Anki
+
+GeoGebra [flatpak] org.geogebra.GeoGebra
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.geogebra.GeoGebra
+
+GCompris [flatpak] org.kde.gcompris
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.gcompris
+
+QGIS Desktop [flatpak] org.qgis.qgis
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.qgis.qgis
+
+Minuet [flatpak] org.kde.minuet
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.minuet
+
+OpenBoard [flatpak] ch.openboard.OpenBoard
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ch.openboard.OpenBoard
+
+Organic Maps [flatpak] app.organicmaps.desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.organicmaps.desktop
+
+Kolibri [flatpak] org.learningequality.Kolibri
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.learningequality.Kolibri
+
+Stellarium [flatpak] org.stellarium.Stellarium
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.stellarium.Stellarium
+
+Notesnook [flatpak] com.notesnook.Notesnook
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.notesnook.Notesnook
+
+Keypunch [flatpak] no.bragefuglseth.Keypunch
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub no.bragefuglseth.Keypunch
+
+Kiwix [flatpak] org.kiwix.desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kiwix.desktop
+
+JASP [flatpak] org.jaspstats.JASP
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.jaspstats.JASP
+
+jamovi [flatpak] org.jamovi.jamovi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.jamovi.jamovi
+
+Gaia Sky [flatpak] space.gaiasky.GaiaSky
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub space.gaiasky.GaiaSky
+
+CoMaps [flatpak] app.comaps.comaps
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.comaps.comaps
+
+Tux Paint [flatpak] org.tuxpaint.Tuxpaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.tuxpaint.Tuxpaint
+
+Weasis [flatpak] io.github.nroduit.Weasis
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.nroduit.Weasis
+
+KStars [flatpak] org.kde.kstars
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.kde.kstars
+
+Paint [flatpak] org.sugarlabs.Paint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.sugarlabs.Paint
+
+Sober [flatpak] org.vinegarhq.Sober
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.vinegarhq.Sober
+
+Heroic [flatpak] com.heroicgameslauncher.hgl
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.heroicgameslauncher.hgl
+
+Prism Launcher [flatpak] org.prismlauncher.PrismLauncher
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.prismlauncher.PrismLauncher
+
+PPSSPP [flatpak] org.ppsspp.PPSSPP
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.ppsspp.PPSSPP
+
+ProtonUp-Qt [flatpak] net.davidotek.pupgui2
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.davidotek.pupgui2
+
+RetroArch [flatpak] org.libretro.RetroArch
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.libretro.RetroArch
+
+Lutris [flatpak] net.lutris.Lutris
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.lutris.Lutris
+
+Dolphin Emulator [flatpak] org.DolphinEmu.dolphin-emu
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.DolphinEmu.dolphin-emu
+
+ProtonPlus [flatpak] com.vysp3r.ProtonPlus
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.vysp3r.ProtonPlus
+
+melonDS [flatpak] net.kuribo64.melonDS
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.kuribo64.melonDS
+
+Epic Games Launcher [flatpak] com.epicgames.launcher
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.epicgames.launcher
+
+xemu [flatpak] app.xemu.xemu
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.xemu.xemu
+
+Moonlight [flatpak] com.moonlight_stream.Moonlight
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.moonlight_stream.Moonlight
+
+Vinegar [flatpak] org.vinegarhq.Vinegar
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.vinegarhq.Vinegar
+
+ScummVM [flatpak] org.scummvm.ScummVM
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.scummvm.ScummVM
+
+PrimeHack [flatpak] io.github.shiiion.primehack
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.shiiion.primehack
+
+Supermodel [flatpak] com.supermodel3.Supermodel
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.supermodel3.Supermodel
+
+Minecraft Bedrock Launcher [flatpak] io.mrarm.mcpelauncher
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.mrarm.mcpelauncher
+
+Ryujinx (Ryubing) [flatpak] app.ryujinx.Ryujinx
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.ryujinx.Ryujinx
+
+PCSX2 [flatpak] net.pcsx2.PCSX2
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.pcsx2.PCSX2
+
+Fightcade [flatpak] com.fightcade.Fightcade
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.fightcade.Fightcade
+
+chiaki-ng [flatpak] io.github.streetpea.Chiaki4deck
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.streetpea.Chiaki4deck
+
+Minecraft Launcher [flatpak] com.mojang.Minecraft
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.mojang.Minecraft
+
+PortProton [flatpak] ru.linux_gaming.PortProton
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ru.linux_gaming.PortProton
+
+Faugus [flatpak] io.github.Faugus.faugus-launcher
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.Faugus.faugus-launcher
+
+Modrinth App [flatpak] com.modrinth.ModrinthApp
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.modrinth.ModrinthApp
+
+CurseForge [flatpak] com.overwolf.curseforge
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.overwolf.curseforge
+
+RetroDECK [flatpak] net.retrodeck.retrodeck
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.retrodeck.retrodeck
+
+Azahar [flatpak] org.azahar_emu.Azahar
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.azahar_emu.Azahar
+
+DuckStation [flatpak] org.duckstation.DuckStation
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.duckstation.DuckStation
+
+Quadra [flatpak] org.quadrahq.Quadra
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.quadrahq.Quadra
+
+Steam Link [flatpak] com.valvesoftware.SteamLink
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.valvesoftware.SteamLink
+
+RPCS3 [flatpak] net.rpcs3.RPCS3
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.rpcs3.RPCS3
+
+Space Cadet Pinball [flatpak] com.github.k4zmu2a.spacecadetpinball
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.k4zmu2a.spacecadetpinball
+
+SuperTuxKart [flatpak] net.supertuxkart.SuperTuxKart
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.supertuxkart.SuperTuxKart
+
+Bottles [flatpak] com.usebottles.bottles
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.usebottles.bottles
+
+Bazaar [flatpak] io.github.kolunmi.Bazaar
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.kolunmi.Bazaar
+
+Flatseal [flatpak] com.github.tchx84.Flatseal
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.tchx84.Flatseal
+
+Gear Lever [flatpak] it.mijorus.gearlever
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub it.mijorus.gearlever
+
+Extension Manager [flatpak] com.mattjakeman.ExtensionManager
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.mattjakeman.ExtensionManager
+
+Minder [flatpak] io.github.phase1geo.minder
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.phase1geo.minder
+
+Bitwarden Password Manager [flatpak] com.bitwarden.desktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.bitwarden.desktop
+
+Mission Center [flatpak] io.missioncenter.MissionCenter
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.missioncenter.MissionCenter
+
+Protontricks [flatpak] com.github.Matoking.protontricks
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.Matoking.protontricks
+
+Stremio [flatpak] com.stremio.Stremio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.stremio.Stremio
+
+Fedora Media Writer [flatpak] org.fedoraproject.MediaWriter
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.fedoraproject.MediaWriter
+
+RustDesk [flatpak] com.rustdesk.RustDesk
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.rustdesk.RustDesk
+
+PeaZip [flatpak] io.github.peazip.PeaZip
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.peazip.PeaZip
+
+KeePassXC [flatpak] org.keepassxc.KeePassXC
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.keepassxc.KeePassXC
+
+Fcitx 5 [flatpak] org.fcitx.Fcitx5
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.fcitx.Fcitx5
+
+Calculator [flatpak] org.gnome.Calculator
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Calculator
+
+Resources [flatpak] net.nokyan.Resources
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub net.nokyan.Resources
+
+Impression [flatpak] io.gitlab.adhami3310.Impression
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gitlab.adhami3310.Impression
+
+ClamUI [flatpak] io.github.linx_systems.ClamUI
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.linx_systems.ClamUI
+
+Warehouse [flatpak] io.github.flattool.Warehouse
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.flattool.Warehouse
+
+LACT [flatpak] io.github.ilya_zlobintsev.LACT
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.ilya_zlobintsev.LACT
+
+Hidamari [flatpak] io.github.jeffshee.Hidamari
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.jeffshee.Hidamari
+
+Text Editor [flatpak] org.gnome.TextEditor
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.TextEditor
+
+Boxes [flatpak] org.gnome.Boxes
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Boxes
+
+Firmware [flatpak] org.gnome.Firmware
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.gnome.Firmware
+
+Ubuntu 自动推荐驱动 [ubuntu-drivers] ubuntu-drivers-common
+  sudo apt update && sudo apt install -y ubuntu-drivers-common && sudo ubuntu-drivers install
+
+Linux 固件合集 [apt] linux-firmware
+  sudo apt update && sudo apt install -y -- linux-firmware
+
+Intel 微码 [apt] intel-microcode
+  sudo apt update && sudo apt install -y -- intel-microcode
+
+AMD 微码 [apt] amd64-microcode
+  sudo apt update && sudo apt install -y -- amd64-microcode
+
+Mesa Vulkan 图形驱动 [apt] mesa-vulkan-drivers
+  sudo apt update && sudo apt install -y -- mesa-vulkan-drivers
+
+Mesa VA-API 视频驱动 [apt] mesa-va-drivers
+  sudo apt update && sudo apt install -y -- mesa-va-drivers
+
+Intel 媒体驱动 [apt] intel-media-va-driver
+  sudo apt update && sudo apt install -y -- intel-media-va-driver
+
+Intel i965 视频驱动 [apt] i965-va-driver
+  sudo apt update && sudo apt install -y -- i965-va-driver
+
+AMD 显卡驱动 [apt] xserver-xorg-video-amdgpu
+  sudo apt update && sudo apt install -y -- xserver-xorg-video-amdgpu
+
+Intel 显卡驱动 [apt] xserver-xorg-video-intel
+  sudo apt update && sudo apt install -y -- xserver-xorg-video-intel
+
+Nouveau 开源显卡驱动 [apt] xserver-xorg-video-nouveau
+  sudo apt update && sudo apt install -y -- xserver-xorg-video-nouveau
+
+Broadcom 无线网卡驱动 [apt] broadcom-sta-dkms
+  sudo apt update && sudo apt install -y -- broadcom-sta-dkms
+
+Intel SOF 音频固件 [apt] firmware-sof-signed
+  sudo apt update && sudo apt install -y -- firmware-sof-signed
+
+打印机驱动合集 [apt] printer-driver-all
+  sudo apt update && sudo apt install -y -- printer-driver-all
+
+固件更新工具 [apt] fwupd
+  sudo apt update && sudo apt install -y -- fwupd

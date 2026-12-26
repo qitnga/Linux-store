@@ -1,0 +1,3125 @@
+{
+    "apps":  [
+                 {
+                     "name":  "Firefox",
+                     "source":  "flatpak",
+                     "description":  "快速、注重隐私的网页浏览器。",
+                     "icon":  "firefox.svg",
+                     "package":  "org.mozilla.firefox",
+                     "category":  "browsers"
+                 },
+                 {
+                     "name":  "VLC",
+                     "source":  "flatpak",
+                     "description":  "支持多种格式的影音播放器。",
+                     "icon":  "vlc.svg",
+                     "package":  "org.videolan.VLC",
+                     "category":  "media"
+                 },
+                 {
+                     "name":  "GIMP",
+                     "source":  "flatpak",
+                     "description":  "功能丰富的图像编辑与绘图工具。",
+                     "icon":  "gimp.svg",
+                     "package":  "org.gimp.GIMP",
+                     "category":  "graphics"
+                 },
+                 {
+                     "name":  "LibreOffice",
+                     "source":  "flatpak",
+                     "description":  "开源办公套件，处理文档、表格和演示。",
+                     "icon":  "libreoffice.svg",
+                     "package":  "org.libreoffice.LibreOffice",
+                     "category":  "office"
+                 },
+                 {
+                     "name":  "Inkscape",
+                     "source":  "flatpak",
+                     "description":  "专业的矢量图形编辑器。",
+                     "icon":  "inkscape.svg",
+                     "package":  "org.inkscape.Inkscape",
+                     "category":  "graphics"
+                 },
+                 {
+                     "name":  "Blender",
+                     "source":  "flatpak",
+                     "description":  "用于建模、动画和渲染的 3D 创作套件。",
+                     "icon":  "blender.svg",
+                     "package":  "org.blender.Blender",
+                     "category":  "graphics"
+                 },
+                 {
+                     "name":  "Audacity",
+                     "source":  "flatpak",
+                     "description":  "录制和编辑多轨音频。",
+                     "icon":  "audacity.svg",
+                     "package":  "org.audacityteam.Audacity",
+                     "category":  "media"
+                 },
+                 {
+                     "name":  "Kdenlive",
+                     "source":  "flatpak",
+                     "description":  "功能强大的非线性视频编辑器。",
+                     "icon":  "kdenlive.svg",
+                     "package":  "org.kde.kdenlive",
+                     "category":  "media"
+                 },
+                 {
+                     "name":  "OBS Studio",
+                     "source":  "flatpak",
+                     "description":  "录屏、直播和视频制作工具。",
+                     "icon":  "obsstudio.svg",
+                     "package":  "com.obsproject.Studio",
+                     "category":  "media"
+                 },
+                 {
+                     "name":  "Steam",
+                     "source":  "flatpak",
+                     "description":  "探索并管理你的 PC 游戏库。",
+                     "icon":  "steam.svg",
+                     "package":  "com.valvesoftware.Steam",
+                     "category":  "games"
+                 },
+                 {
+                     "name":  "Visual Studio Code",
+                     "source":  "flatpak",
+                     "description":  "轻巧而强大的源代码编辑器。",
+                     "icon":  "vscode.svg",
+                     "package":  "com.visualstudio.code",
+                     "category":  "development"
+                 },
+                 {
+                     "name":  "Telegram Desktop",
+                     "source":  "flatpak",
+                     "description":  "快速、安全的即时通讯应用。",
+                     "icon":  "telegram.svg",
+                     "package":  "org.telegram.desktop",
+                     "category":  "ai_chat"
+                 },
+                 {
+                     "name":  "Thunderbird",
+                     "source":  "apt",
+                     "description":  "电子邮件、日历和通讯录。",
+                     "icon":  "thunderbird.svg",
+                     "package":  "thunderbird",
+                     "category":  "office"
+                 },
+                 {
+                     "name":  "Remmina",
+                     "source":  "flatpak",
+                     "description":  "连接远程桌面和服务器。",
+                     "icon":  "remmina.svg",
+                     "package":  "org.remmina.Remmina",
+                     "category":  "system"
+                 },
+                 {
+                     "name":  "7-Zip",
+                     "source":  "apt",
+                     "description":  "支持多种格式的压缩与解压工具。",
+                     "icon":  "7zip.svg",
+                     "package":  "p7zip-full",
+                     "category":  "system",
+                     "icon_background":  "#3681a9"
+                 },
+                 {
+                     "name":  "Google Chrome",
+                     "description":  "The browser built to be yours",
+                     "package":  "com.google.Chrome",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.google.Chrome.png",
+                     "developer":  "Google",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Discord",
+                     "description":  "Talk, play, hang out",
+                     "package":  "com.discordapp.Discord",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.discordapp.Discord.png",
+                     "developer":  "Discord Inc.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Brave",
+                     "description":  "Fast Internet, AI, Adblock",
+                     "package":  "com.brave.Browser",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.brave.Browser.png",
+                     "developer":  "Brave Software",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "LocalSend",
+                     "description":  "Share files to nearby devices",
+                     "package":  "org.localsend.localsend_app",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.localsend.localsend_app.png",
+                     "developer":  "Tien Do Nam",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "qBittorrent",
+                     "description":  "An open-source Bittorrent client",
+                     "package":  "org.qbittorrent.qBittorrent",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.qbittorrent.qBittorrent.png",
+                     "developer":  "The qBittorrent Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "LibreWolf",
+                     "description":  "LibreWolf Web Browser",
+                     "package":  "io.gitlab.librewolf-community",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-io.gitlab.librewolf-community.png",
+                     "developer":  "LibreWolf Community",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Zen",
+                     "description":  "Stay focused, browse faster",
+                     "package":  "app.zen_browser.zen",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-app.zen_browser.zen.png",
+                     "developer":  "Zen Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Proton VPN",
+                     "description":  "Secures your internet and protects your online privacy",
+                     "package":  "com.protonvpn.www",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.protonvpn.www.png",
+                     "developer":  "Proton AG",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Chromium Web Browser",
+                     "description":  "The web browser from Chromium project",
+                     "package":  "org.chromium.Chromium",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.chromium.Chromium.png",
+                     "developer":  "The Chromium Authors",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Whatsie",
+                     "description":  "Feature-rich WhatsApp Web client for the Linux desktop",
+                     "package":  "com.ktechpit.whatsie",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.ktechpit.whatsie.png",
+                     "developer":  "Keshav Bhatt",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Vesktop",
+                     "description":  "Customizable Discord client",
+                     "package":  "dev.vencord.Vesktop",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-dev.vencord.Vesktop.png",
+                     "developer":  "Vencord Contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Tor Browser Launcher",
+                     "description":  "A program to help you download, keep updated, and run Tor Browser",
+                     "package":  "org.torproject.torbrowser-launcher",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.torproject.torbrowser-launcher.png",
+                     "developer":  "Tor Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Thunderbird",
+                     "description":  "Thunderbird is a free and open source email, newsfeed, chat, and calendaring client",
+                     "package":  "org.mozilla.thunderbird",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.mozilla.thunderbird.png",
+                     "developer":  "MZLA Technologies, part of the Mozilla Foundation",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Microsoft Edge",
+                     "description":  "Introducing the new Microsoft Edge web browser. Itâs time to expect more. More privacy. More control. More productivity. More value.",
+                     "package":  "com.microsoft.Edge",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.microsoft.Edge.png",
+                     "developer":  "Microsoft Corporation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Video Downloader",
+                     "description":  "Download web videos",
+                     "package":  "com.github.unrud.VideoDownloader",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.github.unrud.VideoDownloader.png",
+                     "developer":  "Unrud",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "ZapZap",
+                     "description":  "Desktop client for web messaging",
+                     "package":  "com.rtosta.zapzap",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.rtosta.zapzap.png",
+                     "developer":  "Rafael Tosta",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Signal Desktop",
+                     "description":  "Private messenger",
+                     "package":  "org.signal.Signal",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.signal.Signal.png",
+                     "developer":  "Signal Foundation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Zoom",
+                     "description":  "Video Conferencing, Web Conferencing, Webinars, Screen Sharing",
+                     "package":  "us.zoom.Zoom",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-us.zoom.Zoom.png",
+                     "developer":  "zoom.us",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Thunderbird ESR",
+                     "description":  "Thunderbird is a free and open source email, newsfeed, chat, and calendaring client",
+                     "package":  "org.mozilla.thunderbird_esr",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.mozilla.thunderbird_esr.png",
+                     "developer":  "MZLA Technologies, part of the Mozilla Foundation",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Sunshine",
+                     "description":  "GameStream host for Moonlight",
+                     "package":  "dev.lizardbyte.app.Sunshine",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-dev.lizardbyte.app.Sunshine.png",
+                     "developer":  "LizardByte",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Ungoogled Chromium",
+                     "description":  "Chromium without Google",
+                     "package":  "io.github.ungoogled_software.ungoogled_chromium",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-io.github.ungoogled_software.ungoogled_chromium.png",
+                     "developer":  "Ungoogled Software",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "JDownloader",
+                     "description":  "Download management tool",
+                     "package":  "org.jdownloader.JDownloader",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.jdownloader.JDownloader.png",
+                     "developer":  "Appwork GmbH",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Vivaldi",
+                     "description":  "Feature-packed web browser",
+                     "package":  "com.vivaldi.Vivaldi",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.vivaldi.Vivaldi.png",
+                     "developer":  "Vivaldi Technologies",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Opera GX",
+                     "description":  "Opera GX: THE gaming browser",
+                     "package":  "com.opera.opera-gx",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.opera.opera-gx.png",
+                     "developer":  "Opera",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Portal for Teams",
+                     "description":  "Unofficial Microsoft Teams client for Linux",
+                     "package":  "com.github.IsmaelMartinez.teams_for_linux",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.github.IsmaelMartinez.teams_for_linux.png",
+                     "developer":  "Ismael Martinez",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "AnyDesk",
+                     "description":  "Connect to a computer remotely",
+                     "package":  "com.anydesk.Anydesk",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.anydesk.Anydesk.png",
+                     "developer":  "AnyDesk Software GmbH",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Opera",
+                     "description":  "Your personal browser",
+                     "package":  "com.opera.Opera",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.opera.Opera.png",
+                     "developer":  "Opera",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Waterfox",
+                     "description":  "Private web browser",
+                     "package":  "net.waterfox.waterfox",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-net.waterfox.waterfox.png",
+                     "developer":  "BrowserWorks",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Proton Mail",
+                     "description":  "Secure email that protects your privacy",
+                     "package":  "me.proton.Mail",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-me.proton.Mail.png",
+                     "developer":  "Proton AG",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Free Download Manager",
+                     "description":  "FDM is a powerful modern download accelerator and organizer.",
+                     "package":  "org.freedownloadmanager.Manager",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-org.freedownloadmanager.Manager.png",
+                     "developer":  "FreeDownloadManager Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Krita",
+                     "description":  "Digital Painting, Creative Freedom",
+                     "package":  "org.kde.krita",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.kde.krita.png",
+                     "developer":  "Krita Foundation",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Disk Usage Analyzer",
+                     "description":  "Check folder sizes and available disk space",
+                     "package":  "org.gnome.baobab",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.gnome.baobab.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Pinta",
+                     "description":  "Edit images and paint digitally",
+                     "package":  "com.github.PintaProject.Pinta",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.github.PintaProject.Pinta.png",
+                     "developer":  "Jonathan Pobst",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Kodi",
+                     "description":  "Ultimate entertainment center",
+                     "package":  "tv.kodi.Kodi",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-tv.kodi.Kodi.png",
+                     "developer":  "Team Kodi",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "DistroShelf",
+                     "description":  "Graphical interface for managing Distrobox containers",
+                     "package":  "com.ranfdev.DistroShelf",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.ranfdev.DistroShelf.png",
+                     "developer":  "Lorenzo Miglietta",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Planify",
+                     "description":  "Forget about forgetting things",
+                     "package":  "io.github.alainm23.planify",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-io.github.alainm23.planify.png",
+                     "developer":  "Alain",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Alpaca",
+                     "description":  "Chat with AI models",
+                     "package":  "com.jeffser.Alpaca",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.jeffser.Alpaca.png",
+                     "developer":  "Jeffry Samuel Eduarte Rojas",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "LM Studio",
+                     "description":  "Run AI models, locally and privately",
+                     "package":  "ai.lmstudio.lm-studio",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-ai.lmstudio.lm-studio.png",
+                     "developer":  "Element Labs, Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Logs",
+                     "description":  "View detailed event logs for the system",
+                     "package":  "org.gnome.Logs",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.gnome.Logs.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Mocktail",
+                     "description":  "Play Roblox on Linux",
+                     "package":  "space.bigrat.mocktail",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-space.bigrat.mocktail.png",
+                     "developer":  "Mocktail Project Authors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "OpenCode",
+                     "description":  "Open source AI coding agent",
+                     "package":  "ai.opencode.opencode",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-ai.opencode.opencode.png",
+                     "developer":  "Anomaly Innovations Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Betterbird",
+                     "description":  "A better version of Thunderbird",
+                     "package":  "eu.betterbird.Betterbird",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-eu.betterbird.Betterbird.png",
+                     "developer":  "Betterbird Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Podman Desktop",
+                     "description":  "Manage Podman and other container engines from a single UI",
+                     "package":  "io.podman_desktop.PodmanDesktop",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-io.podman_desktop.PodmanDesktop.png",
+                     "developer":  "Red Hat, Inc.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Jan",
+                     "description":  "Private offline AI assistant",
+                     "package":  "ai.jan.Jan",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-ai.jan.Jan.png",
+                     "developer":  "Menlo Research Pte. Ltd.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Slack",
+                     "description":  "Business communication",
+                     "package":  "com.slack.Slack",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.slack.Slack.png",
+                     "developer":  "Slack Technologies Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Upscayl",
+                     "description":  "Free and Open Source AI Image Upscaler",
+                     "package":  "org.upscayl.Upscayl",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.upscayl.Upscayl.png",
+                     "developer":  "Upscayl",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Railway",
+                     "description":  "Find all your travel information",
+                     "package":  "de.schmidhuberj.DieBahn",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-de.schmidhuberj.DieBahn.png",
+                     "developer":  "Julian Schmidhuber",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Fluxer",
+                     "description":  "A chat app that puts you first",
+                     "package":  "app.fluxer.Fluxer",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-app.fluxer.Fluxer.png",
+                     "developer":  "Fluxer",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Trayscale",
+                     "description":  "Unofficial GUI for Tailscale",
+                     "package":  "dev.deedles.Trayscale",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-dev.deedles.Trayscale.png",
+                     "developer":  "DeedleFake",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Element",
+                     "description":  "Secure communications platform built around you",
+                     "package":  "im.riot.Riot",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-im.riot.Riot.png",
+                     "developer":  "Element Creations Ltd",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Blanket",
+                     "description":  "Listen to ambient sounds",
+                     "package":  "com.rafaelmardojai.Blanket",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.rafaelmardojai.Blanket.png",
+                     "developer":  "Rafael Mardojai CM",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "KolourPaint",
+                     "description":  "Paint Program",
+                     "package":  "org.kde.kolourpaint",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.kde.kolourpaint.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Threema Beta",
+                     "description":  "Private and secure messenger",
+                     "package":  "ch.threema.threema-desktop",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-ch.threema.threema-desktop.png",
+                     "developer":  "Threema AG",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "BleachBit",
+                     "description":  "Free space and maintain privacy",
+                     "package":  "org.bleachbit.BleachBit",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.bleachbit.BleachBit.png",
+                     "developer":  "Andrew Ziem and contributors",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Viber",
+                     "description":  "Free and secure calls and messages",
+                     "package":  "com.viber.Viber",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.viber.Viber.png",
+                     "developer":  "Viber Media S.Ã  r.l.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Karere",
+                     "description":  "Chat on WhatsApp",
+                     "package":  "io.github.tobagin.karere",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-io.github.tobagin.karere.png",
+                     "developer":  "Thiago Fernandes",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "KPatience",
+                     "description":  "Solitaire card game",
+                     "package":  "org.kde.kpat",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.kde.kpat.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PyCharm OSS",
+                     "description":  "Python IDE",
+                     "package":  "com.jetbrains.PyCharm-Community",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.jetbrains.PyCharm-Community.png",
+                     "developer":  "JetBrains s.r.o.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Notepad Next",
+                     "description":  "A cross-platform, reimplementation of Notepad++",
+                     "package":  "com.github.dail8859.NotepadNext",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.github.dail8859.NotepadNext.png",
+                     "developer":  "Justin Dailey",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "KTailctl",
+                     "description":  "Manage and monitor Tailscale",
+                     "package":  "org.fkoehler.KTailctl",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.fkoehler.KTailctl.png",
+                     "developer":  "Fabian Koehler",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Lumo",
+                     "description":  "Confidential AI chat assistant",
+                     "package":  "me.proton.Lumo",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-me.proton.Lumo.png",
+                     "developer":  "Proton AG",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Evolution",
+                     "description":  "Manage your email, contacts and schedule",
+                     "package":  "org.gnome.Evolution",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.gnome.Evolution.png",
+                     "developer":  "The Evolution Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "MusicBrainz Picard",
+                     "description":  "Picard is a cross-platform music tagger powered by the MusicBrainz database",
+                     "package":  "org.musicbrainz.Picard",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.musicbrainz.Picard.png",
+                     "developer":  "MetaBrainz Foundation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Tauon",
+                     "description":  "Play your music with style",
+                     "package":  "com.github.taiko2k.tauonmb",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.github.taiko2k.tauonmb.png",
+                     "developer":  "Taiko2k",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Aisleriot Solitaire",
+                     "description":  "Play many different solitaire games",
+                     "package":  "org.gnome.Aisleriot",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-org.gnome.Aisleriot.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "ONLYOFFICE Desktop Editors",
+                     "description":  "Office productivity suite",
+                     "package":  "org.onlyoffice.desktopeditors",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.onlyoffice.desktopeditors.png",
+                     "developer":  "ONLYOFFICE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Obsidian",
+                     "description":  "Markdown-based knowledge base",
+                     "package":  "md.obsidian.Obsidian",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-md.obsidian.Obsidian.png",
+                     "developer":  "Obsidian",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Document Viewer",
+                     "description":  "Read documents",
+                     "package":  "org.gnome.Papers",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.gnome.Papers.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PDF Arranger",
+                     "description":  "Merge, shuffle, and crop PDFs",
+                     "package":  "com.github.jeromerobert.pdfarranger",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.github.jeromerobert.pdfarranger.png",
+                     "developer":  "The PDF Arranger team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "WPS Office",
+                     "description":  "WPS Office Suite",
+                     "package":  "com.wps.Office",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.wps.Office.png",
+                     "developer":  "Kingsoft Office Corporation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Logseq",
+                     "description":  "Connect your notes and knowledge",
+                     "package":  "com.logseq.Logseq",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.logseq.Logseq.png",
+                     "developer":  "Logseq, Inc.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Foliate",
+                     "description":  "Read e-books in style",
+                     "package":  "com.github.johnfactotum.Foliate",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.github.johnfactotum.Foliate.png",
+                     "developer":  "John Factotum",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Calendar",
+                     "description":  "Manage your schedule",
+                     "package":  "org.gnome.Calendar",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.gnome.Calendar.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "calibre",
+                     "description":  "The one stop solution to all your e-book needs",
+                     "package":  "com.calibre_ebook.calibre",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.calibre_ebook.calibre.png",
+                     "developer":  "Kovid Goyal",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Xournal++",
+                     "description":  "Take handwritten notes",
+                     "package":  "com.github.xournalpp.xournalpp",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.github.xournalpp.xournalpp.png",
+                     "developer":  "Xournalpp Developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Contacts",
+                     "description":  "Manage your contacts",
+                     "package":  "org.gnome.Contacts",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.gnome.Contacts.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Joplin",
+                     "description":  "open source note taking and to-do application",
+                     "package":  "net.cozic.joplin_desktop",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-net.cozic.joplin_desktop.png",
+                     "developer":  "laurent22",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Adobe Reader",
+                     "description":  "PDF viewer",
+                     "package":  "com.adobe.Reader",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.adobe.Reader.png",
+                     "developer":  "Adobe Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Apostrophe",
+                     "description":  "Edit Markdown in style",
+                     "package":  "org.gnome.gitlab.somas.Apostrophe",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.gnome.gitlab.somas.Apostrophe.png",
+                     "developer":  "Manuel GenovÃ©s",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Zotero",
+                     "description":  "Collect, organize and cite research",
+                     "package":  "org.zotero.Zotero",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.zotero.Zotero.png",
+                     "developer":  "Corporation for Digital Scholarship",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Cryptomator",
+                     "description":  "Encryption for your cloud made easy",
+                     "package":  "org.cryptomator.Cryptomator",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.cryptomator.Cryptomator.png",
+                     "developer":  "Skymatic GmbH",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Readest",
+                     "description":  "Modern, feature-rich ebook reader",
+                     "package":  "com.bilingify.readest",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.bilingify.readest.png",
+                     "developer":  "Readest Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Collabora Office",
+                     "description":  "The Collabora Office productivity suite",
+                     "package":  "com.collaboraoffice.Office",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.collaboraoffice.Office.png",
+                     "developer":  "Collabora Productivity Limited",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Master PDF Editor",
+                     "description":  "Master PDF Editor is a full solution for work with PDF documents",
+                     "package":  "net.code_industry.MasterPDFEditor",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-net.code_industry.MasterPDFEditor.png",
+                     "developer":  "Code Industry",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Super Productivity",
+                     "description":  "To-do list and time tracker",
+                     "package":  "com.super_productivity.SuperProductivity",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.super_productivity.SuperProductivity.png",
+                     "developer":  "Johannes Millan",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Euro-Office",
+                     "description":  "Edit documents, spreadsheets, presentations and PDFs",
+                     "package":  "nl.euro_office.desktopeditors",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-nl.euro_office.desktopeditors.png",
+                     "developer":  "Euro-Office",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "PDF 30-in-1",
+                     "description":  "30+ PDF tools that work offline",
+                     "package":  "com.warlordsoftwares.pdf-30-in-1",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.warlordsoftwares.pdf-30-in-1.png",
+                     "developer":  "Warlord Softwares",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "indiPDF",
+                     "description":  "A powerful PDF editor for Linux",
+                     "package":  "com.indomitusgroup.indipdf",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.indomitusgroup.indipdf.png",
+                     "developer":  "Indomitus Group",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "MarkText",
+                     "description":  "Next generation markdown editor",
+                     "package":  "com.github.marktext.marktext",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.github.marktext.marktext.png",
+                     "developer":  "MarkText",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "HomeBank",
+                     "description":  "Personal accounting for everyone",
+                     "package":  "fr.free.Homebank",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-fr.free.Homebank.png",
+                     "developer":  "Maxime Doyen",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Notion",
+                     "description":  "Your connected workspace for notes, docs, projects, and collaboration",
+                     "package":  "com.notion.app.desktop.notion",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.notion.app.desktop.notion.png",
+                     "developer":  "Notion Labs, Inc.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Trilium Notes",
+                     "description":  "Grow your knowledge base",
+                     "package":  "org.triliumnotes.Trilium",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.triliumnotes.Trilium.png",
+                     "developer":  "Trilium Notes Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Marknote",
+                     "description":  "Write down your thoughts",
+                     "package":  "org.kde.marknote",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.kde.marknote.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PDF4QT",
+                     "description":  "Open Source PDF Editor",
+                     "package":  "io.github.JakubMelka.Pdf4qt",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-io.github.JakubMelka.Pdf4qt.png",
+                     "developer":  "Jakub Melka",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Document Viewer",
+                     "description":  "Document viewer for popular document formats",
+                     "package":  "org.gnome.Evince",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-org.gnome.Evince.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Proton Mail Bridge",
+                     "description":  "Seamlessly encrypts and decrypts your mail as it enters and leaves your computer",
+                     "package":  "ch.protonmail.protonmail-bridge",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-ch.protonmail.protonmail-bridge.png",
+                     "developer":  "Proton AG",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Valot",
+                     "description":  "Time tracking without the hassle",
+                     "package":  "com.odnoyko.valot",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.odnoyko.valot.png",
+                     "developer":  "Odnoyko",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "BlueMail",
+                     "description":  "BlueMail is a free, secure, universal email app, capable of managing an unlimited number of mail accounts",
+                     "package":  "net.blix.BlueMail",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-net.blix.BlueMail.png",
+                     "developer":  "Blix Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Fastmail",
+                     "description":  "Email made better",
+                     "package":  "com.fastmail.Fastmail",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.fastmail.Fastmail.png",
+                     "developer":  "Fastmail",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "KOReader",
+                     "description":  "Ebook reader",
+                     "package":  "rocks.koreader.KOReader",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-rocks.koreader.KOReader.png",
+                     "developer":  "KOReader Community",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "VSCodium",
+                     "description":  "Telemetry-less code editing",
+                     "package":  "com.vscodium.codium",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.vscodium.codium.png",
+                     "developer":  "The VSCodium team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Android Studio",
+                     "description":  "IDE for Android app development",
+                     "package":  "com.google.AndroidStudio",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.google.AndroidStudio.png",
+                     "developer":  "Android Open Source Project",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "DBeaver Community",
+                     "description":  "Free Universal Database Tool",
+                     "package":  "io.dbeaver.DBeaverCommunity",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-io.dbeaver.DBeaverCommunity.png",
+                     "developer":  "DBeaver Corporation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Arduino IDE v2",
+                     "description":  "Open-source electronics prototyping platform",
+                     "package":  "cc.arduino.IDE2",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-cc.arduino.IDE2.png",
+                     "developer":  "Arduino SA",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Zed",
+                     "description":  "High-performance code editor",
+                     "package":  "dev.zed.Zed",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-dev.zed.Zed.png",
+                     "developer":  "Zed Industries, Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Godot Engine",
+                     "description":  "Easily create 2D and 3D games",
+                     "package":  "org.godotengine.Godot",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.godotengine.Godot.png",
+                     "developer":  "The Godot Engine Community",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Kate",
+                     "description":  "Advanced text editor",
+                     "package":  "org.kde.kate",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.kde.kate.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Resonance",
+                     "description":  "Test and explore web services",
+                     "package":  "io.github.db_mobile.resonance",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-io.github.db_mobile.resonance.png",
+                     "developer":  "Dennis BlÃ¼mer",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Postman",
+                     "description":  "API Development Environment",
+                     "package":  "com.getpostman.Postman",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.getpostman.Postman.png",
+                     "developer":  "Postman Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Desktop Plus",
+                     "description":  "Git client for power users",
+                     "package":  "org.desktop_plus.desktop-plus",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.desktop_plus.desktop-plus.png",
+                     "developer":  "Pol Rivero",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "TurboWarp",
+                     "description":  "Make games, animations, and stories",
+                     "package":  "org.turbowarp.TurboWarp",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.turbowarp.TurboWarp.png",
+                     "developer":  "Thomas Weber",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "GDevelop",
+                     "description":  "Fast and Easy Game-Making",
+                     "package":  "io.gdevelop.ide",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-io.gdevelop.ide.png",
+                     "developer":  "GDevelop Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Unity Hub",
+                     "description":  "Manage game engine installations",
+                     "package":  "com.unity.UnityHub",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.unity.UnityHub.png",
+                     "developer":  "Unity Technologies",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "PyCharm",
+                     "description":  "Python IDE with agents",
+                     "package":  "com.jetbrains.PyCharm-Professional",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.jetbrains.PyCharm-Professional.png",
+                     "developer":  "JetBrains s.r.o.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Bruno",
+                     "description":  "Fast and Git-Friendly API Client",
+                     "package":  "com.usebruno.Bruno",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.usebruno.Bruno.png",
+                     "developer":  "Bruno",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Thonny",
+                     "description":  "Python IDE for beginners",
+                     "package":  "org.thonny.Thonny",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.thonny.Thonny.png",
+                     "developer":  "Aivar Annamaa",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Sublime Text",
+                     "description":  "Text Editing, Done Right",
+                     "package":  "com.sublimehq.SublimeText",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.sublimehq.SublimeText.png",
+                     "developer":  "Sublime HQ Pty Ltd",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Eclipse IDE for Java Developers",
+                     "description":  "The essential tools for any Java developer, including a Java IDE, a Git client, XML Editor, Maven and Gradle integration",
+                     "package":  "org.eclipse.Java",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.eclipse.Java.png",
+                     "developer":  "Eclipse Foundation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "IntelliJ IDEA",
+                     "description":  "Java and Kotlin IDE with agents",
+                     "package":  "com.jetbrains.IntelliJ-IDEA-Ultimate",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.jetbrains.IntelliJ-IDEA-Ultimate.png",
+                     "developer":  "JetBrains s.r.o.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "pgAdmin 4",
+                     "description":  "Admin and development platform for PostgreSQL",
+                     "package":  "org.pgadmin.pgadmin4",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.pgadmin.pgadmin4.png",
+                     "developer":  "pgAdmin Development Team",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "IntelliJ IDEA OSS",
+                     "description":  "Java and Kotlin IDE",
+                     "package":  "com.jetbrains.IntelliJ-IDEA-Community",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.jetbrains.IntelliJ-IDEA-Community.png",
+                     "developer":  "JetBrains s.r.o.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Scratch",
+                     "description":  "Create stories, games, and animations, share with others around the world",
+                     "package":  "edu.mit.Scratch",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-edu.mit.Scratch.png",
+                     "developer":  "Lifelong Kindergarten Group at the MIT Media Lab",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Eyedropper",
+                     "description":  "Pick and format colors",
+                     "package":  "com.github.finefindus.eyedropper",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.github.finefindus.eyedropper.png",
+                     "developer":  "FineFindus",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "DB Browser for SQLite",
+                     "description":  "light GUI editor for SQLite databases",
+                     "package":  "org.sqlitebrowser.sqlitebrowser",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.sqlitebrowser.sqlitebrowser.png",
+                     "developer":  "DB Browser for SQLite developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Pods",
+                     "description":  "Manage your containers",
+                     "package":  "com.github.marhkb.Pods",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.github.marhkb.Pods.png",
+                     "developer":  "Marcus Behrendt",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Dev Toolbox",
+                     "description":  "Dev tools at your fingertips",
+                     "package":  "me.iepure.devtoolbox",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-me.iepure.devtoolbox.png",
+                     "developer":  "Alessandro Iepure",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Meld",
+                     "description":  "Compare and merge your files",
+                     "package":  "org.gnome.meld",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.gnome.meld.png",
+                     "developer":  "Kai Willadsen",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Apache NetBeans",
+                     "description":  "IDE for Java, PHP, HTML5, JavaScript and more",
+                     "package":  "org.apache.netbeans",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.apache.netbeans.png",
+                     "developer":  "Apache Software Foundation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Ghidra",
+                     "description":  "Ghidra Reverse Engineering Suite",
+                     "package":  "org.ghidra_sre.Ghidra",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.ghidra_sre.Ghidra.png",
+                     "developer":  "National Security Agency",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Arduino IDE",
+                     "description":  "Open-source electronics prototyping platform",
+                     "package":  "cc.arduino.arduinoide",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-cc.arduino.arduinoide.png",
+                     "developer":  "Arduino LLC",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Whaler",
+                     "description":  "Docker Container Management",
+                     "package":  "com.github.sdv43.whaler",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.github.sdv43.whaler.png",
+                     "developer":  "Selivestrov Dmitriy",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Builder",
+                     "description":  "Create applications for GNOME",
+                     "package":  "org.gnome.Builder",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.gnome.Builder.png",
+                     "developer":  "Christian Hergert",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Code - OSS",
+                     "description":  "Visual Studio Code. Code editing. Redefined.",
+                     "package":  "com.visualstudio.code-oss",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.visualstudio.code-oss.png",
+                     "developer":  "Microsoft Corporation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Notepadqq",
+                     "description":  "An advanced text editor",
+                     "package":  "com.notepadqq.Notepadqq",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.notepadqq.Notepadqq.png",
+                     "developer":  "The Notepadqq Team",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "ImHex",
+                     "description":  "Modern REing Hex Editor",
+                     "package":  "net.werwolv.ImHex",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-net.werwolv.ImHex.png",
+                     "developer":  "WerWolv",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "CLion",
+                     "description":  "A cross-platform IDE for C and C++",
+                     "package":  "com.jetbrains.CLion",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.jetbrains.CLion.png",
+                     "developer":  "JetBrains s.r.o.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Code::Blocks",
+                     "description":  "IDE for C, C++ and Fortran",
+                     "package":  "org.codeblocks.codeblocks",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.codeblocks.codeblocks.png",
+                     "developer":  "The Code::Blocks team",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Beekeeper Studio",
+                     "description":  "The SQL Editor and Database Manager Of Your Dreams",
+                     "package":  "io.beekeeperstudio.Studio",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-io.beekeeperstudio.Studio.png",
+                     "developer":  "Beekeeper Studio, Inc",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Gaphor",
+                     "description":  "Simple UML and SysML modeling tool",
+                     "package":  "org.gaphor.Gaphor",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-org.gaphor.Gaphor.png",
+                     "developer":  "Arjan J. Molenaar",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Rider",
+                     "description":  "Fast \u0026 powerful cross-platform .NET IDE",
+                     "package":  "com.jetbrains.Rider",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-com.jetbrains.Rider.png",
+                     "developer":  "JetBrains s.r.o.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Spotify",
+                     "description":  "Online music streaming service",
+                     "package":  "com.spotify.Client",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.spotify.Client.png",
+                     "developer":  "Spotify",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "FreeTube",
+                     "description":  "Watch YouTube privately",
+                     "package":  "io.freetubeapp.FreeTube",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.freetubeapp.FreeTube.png",
+                     "developer":  "FreeTube Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Easy Effects",
+                     "description":  "Simple audio effects",
+                     "package":  "com.github.wwmm.easyeffects",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.github.wwmm.easyeffects.png",
+                     "developer":  "Wellington Wallace",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "HandBrake",
+                     "description":  "Video Transcoder",
+                     "package":  "fr.handbrake.ghb",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-fr.handbrake.ghb.png",
+                     "developer":  "HandBrake Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Camera",
+                     "description":  "Take pictures and videos",
+                     "package":  "org.gnome.Snapshot",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.gnome.Snapshot.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Jellyfin Desktop",
+                     "description":  "Jellyfin desktop client",
+                     "package":  "org.jellyfin.JellyfinDesktop",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.jellyfin.JellyfinDesktop.png",
+                     "developer":  "Jellyfin",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Video Player",
+                     "description":  "Watch without distraction",
+                     "package":  "org.gnome.Showtime",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.gnome.Showtime.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Shortwave",
+                     "description":  "Listen to internet radio",
+                     "package":  "de.haeckerfelix.Shortwave",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-de.haeckerfelix.Shortwave.png",
+                     "developer":  "Felix HÃ¤cker",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "GPU Screen Recorder",
+                     "description":  "A shadowplay-like screen recorder for Linux. The fastest screen recorder for Linux",
+                     "package":  "com.dec05eba.gpu_screen_recorder",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.dec05eba.gpu_screen_recorder.png",
+                     "developer":  "dec05eba",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Parabolic",
+                     "description":  "Download web video and audio",
+                     "package":  "org.nickvision.tubeconverter",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.nickvision.tubeconverter.png",
+                     "developer":  "Nickvision",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Shotcut",
+                     "description":  "Video editor",
+                     "package":  "org.shotcut.Shotcut",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.shotcut.Shotcut.png",
+                     "developer":  "Meltytech, LLC",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "VacuumTube",
+                     "description":  "YouTube for TV, on your PC",
+                     "package":  "rocks.shy.VacuumTube",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-rocks.shy.VacuumTube.png",
+                     "developer":  "shy",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Rufin",
+                     "description":  "All-in-one music player",
+                     "package":  "app.rufin.rufin",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-app.rufin.rufin.png",
+                     "developer":  "screwy",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "GNOME Network Displays",
+                     "description":  "Screencasting for GNOME",
+                     "package":  "org.gnome.NetworkDisplays",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.gnome.NetworkDisplays.png",
+                     "developer":  "Benjamin Berg, Christian Glombek",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "mpv",
+                     "description":  "A free, open source, and cross-platform media player",
+                     "package":  "io.mpv.Mpv",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.mpv.Mpv.png",
+                     "developer":  "The mpv player contributors",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Camera",
+                     "description":  "Camera for photos, videos and QR codes",
+                     "package":  "io.github.cosmic_utils.camera",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.github.cosmic_utils.camera.png",
+                     "developer":  "Frederic Laing",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "ytDownloader",
+                     "description":  "Save videos and audio",
+                     "package":  "io.github.aandrew_me.ytdn",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.github.aandrew_me.ytdn.png",
+                     "developer":  "Andrew",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Audio Player",
+                     "description":  "Play audio files",
+                     "package":  "org.gnome.Decibels",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.gnome.Decibels.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "MakeMKV",
+                     "description":  "DVD and Blu-ray to MKV converter and network streamer",
+                     "package":  "com.makemkv.MakeMKV",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.makemkv.MakeMKV.png",
+                     "developer":  "GuinpinSoft inc",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Haruna",
+                     "description":  "Media player",
+                     "package":  "org.kde.haruna",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.kde.haruna.png",
+                     "developer":  "George Florea BÄnuÈ",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Strawberry Music Player",
+                     "description":  "A music player and collection organizer",
+                     "package":  "org.strawberrymusicplayer.strawberry",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.strawberrymusicplayer.strawberry.png",
+                     "developer":  "Jonas Kvinge",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Speech Note",
+                     "description":  "Notes with offline Speech to Text, Text to Speech and Machine Translation",
+                     "package":  "net.mkiol.SpeechNote",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-net.mkiol.SpeechNote.png",
+                     "developer":  "Michal Kosciesza",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Plex",
+                     "description":  "Plex client for desktop computers",
+                     "package":  "tv.plex.PlexDesktop",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-tv.plex.PlexDesktop.png",
+                     "developer":  "Plex",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Jellyfin Server",
+                     "description":  "Media Streaming System",
+                     "package":  "org.jellyfin.JellyfinServer",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.jellyfin.JellyfinServer.png",
+                     "developer":  "Jellyfin",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Celluloid",
+                     "description":  "Plays videos",
+                     "package":  "io.github.celluloid_player.Celluloid",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.github.celluloid_player.Celluloid.png",
+                     "developer":  "The Celluloid Developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "LosslessCut",
+                     "description":  "Losslessly trim audio and video",
+                     "package":  "no.mifi.losslesscut",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-no.mifi.losslesscut.png",
+                     "developer":  "Mikael Finstad",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Red",
+                     "description":  "YouTube client with TV mode, no ads",
+                     "package":  "com.ktechpit.red",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.ktechpit.red.png",
+                     "developer":  "Keshav Bhatt",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Cine",
+                     "description":  "Play your videos",
+                     "package":  "io.github.diegopvlk.Cine",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.github.diegopvlk.Cine.png",
+                     "developer":  "Diego Povliuk",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "JamesDSP",
+                     "description":  "Open-source audio effect processor for Pipewire",
+                     "package":  "me.timschneeberger.jdsp4linux",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-me.timschneeberger.jdsp4linux.png",
+                     "developer":  "Tim Schneeberger",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "OpenShot Video Editor",
+                     "description":  "An easy to use, quick to learn, and surprisingly powerful video editor",
+                     "package":  "org.openshot.OpenShot",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.openshot.OpenShot.png",
+                     "developer":  "OpenShot Studios, LLC",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "fre:ac",
+                     "description":  "Audio converter and CD ripper",
+                     "package":  "org.freac.freac",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.freac.freac.png",
+                     "developer":  "enzo1982",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Cameractrls",
+                     "description":  "Camera controls for Linux",
+                     "package":  "hu.irl.cameractrls",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-hu.irl.cameractrls.png",
+                     "developer":  "Gergo Koteles",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Fred TV",
+                     "description":  "Fast And Powerful IPTV App",
+                     "package":  "dev.fredol.open-tv",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-dev.fredol.open-tv.png",
+                     "developer":  "FrÃ©dÃ©ric Lachapelle",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Video Trimmer",
+                     "description":  "Trim videos quickly",
+                     "package":  "org.gnome.gitlab.YaLTeR.VideoTrimmer",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-org.gnome.gitlab.YaLTeR.VideoTrimmer.png",
+                     "developer":  "Ivan Molodetskikh",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Amberol",
+                     "description":  "Plays music, and nothing else",
+                     "package":  "io.bassi.Amberol",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.bassi.Amberol.png",
+                     "developer":  "Emmanuele Bassi",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Bambu Studio",
+                     "description":  "Get perfect 3D prints!",
+                     "package":  "com.bambulab.BambuStudio",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.bambulab.BambuStudio.png",
+                     "developer":  "Bambu Lab",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "FreeCAD",
+                     "description":  "An open source parametric 3D CAD modeler",
+                     "package":  "org.freecad.FreeCAD",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.freecad.FreeCAD.png",
+                     "developer":  "The FreeCAD Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "OrcaSlicer",
+                     "description":  "Get even more perfect prints!",
+                     "package":  "com.orcaslicer.OrcaSlicer",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.orcaslicer.OrcaSlicer.png",
+                     "developer":  "SoftFever",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Image Viewer",
+                     "description":  "View and edit images",
+                     "package":  "org.gnome.Loupe",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.gnome.Loupe.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Okular",
+                     "description":  "View and annotate documents",
+                     "package":  "org.kde.okular",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.kde.okular.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PrusaSlicer",
+                     "description":  "The Slicer for Every Maker",
+                     "package":  "com.prusa3d.PrusaSlicer",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.prusa3d.PrusaSlicer.png",
+                     "developer":  "Prusa Research a.s",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Gradia",
+                     "description":  "Annotate your screenshots",
+                     "package":  "be.alexandervanhee.gradia",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-be.alexandervanhee.gradia.png",
+                     "developer":  "Alexander Vanhee",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Document Scanner",
+                     "description":  "Make a digital copy of your photos and documents",
+                     "package":  "org.gnome.SimpleScan",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.gnome.SimpleScan.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Gwenview",
+                     "description":  "Image Viewer",
+                     "package":  "org.kde.gwenview",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.kde.gwenview.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "XnView MP",
+                     "description":  "View, convert and organize your images",
+                     "package":  "com.xnview.XnViewMP",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.xnview.XnViewMP.png",
+                     "developer":  "Pierre-e Gougelet",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "darktable",
+                     "description":  "Organize and develop images from digital cameras",
+                     "package":  "org.darktable.Darktable",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.darktable.Darktable.png",
+                     "developer":  "darktable developers",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "waywallen",
+                     "description":  "Wallpaper Manager for Linux",
+                     "package":  "org.waywallen.waywallen",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.waywallen.waywallen.png",
+                     "developer":  "hypengw",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "draw.io",
+                     "description":  "Create and share diagrams",
+                     "package":  "com.jgraph.drawio.desktop",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.jgraph.drawio.desktop.png",
+                     "developer":  "JGraph",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "NAPS2",
+                     "description":  "Scan documents to PDF and more",
+                     "package":  "com.naps2.Naps2",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.naps2.Naps2.png",
+                     "developer":  "Ben Olden-Cooligan",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Drawing",
+                     "description":  "Edit screenshots or memes",
+                     "package":  "com.github.maoschanz.drawing",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.github.maoschanz.drawing.png",
+                     "developer":  "Romain F. T.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Upscaler",
+                     "description":  "Upscale and enhance images",
+                     "package":  "io.gitlab.theevilskeleton.Upscaler",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-io.gitlab.theevilskeleton.Upscaler.png",
+                     "developer":  "The Upscaler Contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "digiKam",
+                     "description":  "Photo Management Program",
+                     "package":  "org.kde.digikam",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.kde.digikam.png",
+                     "developer":  "digiKam Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Rnote",
+                     "description":  "Sketch and take handwritten notes",
+                     "package":  "com.github.flxzt.rnote",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.github.flxzt.rnote.png",
+                     "developer":  "Felix Zwettler",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Epson Scan 2",
+                     "description":  "Software for Epson scanners \u0026 multifunction printer",
+                     "package":  "net.epson.epsonscan2",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-net.epson.epsonscan2.png",
+                     "developer":  "Seiko Epson Corporation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Blockbench",
+                     "description":  "Blockbench - A boxy 3D model editor",
+                     "package":  "net.blockbench.Blockbench",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-net.blockbench.Blockbench.png",
+                     "developer":  "JannisX11",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Shotwell",
+                     "description":  "Digital photo organizer",
+                     "package":  "org.gnome.Shotwell",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.gnome.Shotwell.png",
+                     "developer":  "The Shotwell developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "4KWALL",
+                     "description":  "Set 4K, HD and live wallpapers for your desktop background",
+                     "package":  "com.warlordsoftwares.wallpaper-app-4kwall",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-com.warlordsoftwares.wallpaper-app-4kwall.png",
+                     "developer":  "Warlord Softwares",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Scribus",
+                     "description":  "Open Source Page Layout and Desktop Publishing (DTP)",
+                     "package":  "net.scribus.Scribus",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-net.scribus.Scribus.png",
+                     "developer":  "Scribus developers",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Komikku",
+                     "description":  "Discover and read manga \u0026 comics",
+                     "package":  "info.febvre.Komikku",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-info.febvre.Komikku.png",
+                     "developer":  "ValÃ©ry Febvre",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "RapidRAW",
+                     "description":  "A non-destructive, and GPU-accelerated RAW image editor built with performance in mind",
+                     "package":  "io.github.CyberTimon.RapidRAW",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-io.github.CyberTimon.RapidRAW.png",
+                     "developer":  "Timon KÃ¤ch",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "OpenSCAD",
+                     "description":  "The Programmers Solid 3D CAD Modeller",
+                     "package":  "org.openscad.OpenSCAD",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.openscad.OpenSCAD.png",
+                     "developer":  "The OpenSCAD Developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "OpenCPN",
+                     "description":  "Chartplotter and Navigation tool",
+                     "package":  "org.opencpn.OpenCPN",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.opencpn.OpenCPN.png",
+                     "developer":  "The OpenCPN Community",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "OpenToonz",
+                     "description":  "2D animation",
+                     "package":  "io.github.OpenToonz",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-io.github.OpenToonz.png",
+                     "developer":  "DWANGO Co., Ltd.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "LibreCAD",
+                     "description":  "2D Computer Aided Design (CAD)",
+                     "package":  "org.librecad.librecad",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.librecad.librecad.png",
+                     "developer":  "LibreCAD Developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Skanpage",
+                     "description":  "Scan multi-page documents and images",
+                     "package":  "org.kde.skanpage",
+                     "source":  "flatpak",
+                     "category":  "graphics",
+                     "icon":  "flathub-org.kde.skanpage.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Anki",
+                     "description":  "Powerful, intelligent flash cards",
+                     "package":  "net.ankiweb.Anki",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-net.ankiweb.Anki.png",
+                     "developer":  "Damien Elmes",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "GeoGebra",
+                     "description":  "Dynamic mathematics software",
+                     "package":  "org.geogebra.GeoGebra",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.geogebra.GeoGebra.png",
+                     "developer":  "GeoGebra Institute",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "GCompris",
+                     "description":  "Educational game for children",
+                     "package":  "org.kde.gcompris",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.kde.gcompris.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "QGIS Desktop",
+                     "description":  "A Geographic Information System",
+                     "package":  "org.qgis.qgis",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.qgis.qgis.png",
+                     "developer":  "QGIS Development Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Minuet",
+                     "description":  "Music education software",
+                     "package":  "org.kde.minuet",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.kde.minuet.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "OpenBoard",
+                     "description":  "Interactive whiteboard for schools and universities",
+                     "package":  "ch.openboard.OpenBoard",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-ch.openboard.OpenBoard.png",
+                     "developer":  "DÃ©partement de l\u0027Instruction Publique (DIP-SEM)",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Organic Maps",
+                     "description":  "Free offline maps for everyone",
+                     "package":  "app.organicmaps.desktop",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-app.organicmaps.desktop.png",
+                     "developer":  "The Organic Maps Community",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Kolibri",
+                     "description":  "Offline learning platform",
+                     "package":  "org.learningequality.Kolibri",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.learningequality.Kolibri.png",
+                     "developer":  "Learning Equality",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Stellarium",
+                     "description":  "Desktop Planetarium",
+                     "package":  "org.stellarium.Stellarium",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.stellarium.Stellarium.png",
+                     "developer":  "Stellarium team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Notesnook",
+                     "description":  "A fully open source \u0026 end-to-end encrypted note taking alternative to Evernote",
+                     "package":  "com.notesnook.Notesnook",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-com.notesnook.Notesnook.png",
+                     "developer":  "Streetwriters",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Keypunch",
+                     "description":  "Practice your typing skills",
+                     "package":  "no.bragefuglseth.Keypunch",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-no.bragefuglseth.Keypunch.png",
+                     "developer":  "Brage Fuglseth",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Kiwix",
+                     "description":  "View offline content",
+                     "package":  "org.kiwix.desktop",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.kiwix.desktop.png",
+                     "developer":  "The Kiwix Foundation",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "JASP",
+                     "description":  "Classical and Bayesian Statistics",
+                     "package":  "org.jaspstats.JASP",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.jaspstats.JASP.png",
+                     "developer":  "University of Amsterdam",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "jamovi",
+                     "description":  "Real-time statistical spreadsheet",
+                     "package":  "org.jamovi.jamovi",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.jamovi.jamovi.png",
+                     "developer":  "the jamovi team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Gaia Sky",
+                     "description":  "Explore the universe in 3D",
+                     "package":  "space.gaiasky.GaiaSky",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-space.gaiasky.GaiaSky.png",
+                     "developer":  "T. SagristÃ  (ARI/ZAH, UniversitÃ¤t Heidelberg)",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "CoMaps",
+                     "description":  "Free offline maps for everyone",
+                     "package":  "app.comaps.comaps",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-app.comaps.comaps.png",
+                     "developer":  "CoMaps Community",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Tux Paint",
+                     "description":  "A drawing program for children",
+                     "package":  "org.tuxpaint.Tuxpaint",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.tuxpaint.Tuxpaint.png",
+                     "developer":  "Bill Kendrick, et al.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Weasis",
+                     "description":  "Free medical DICOM viewer",
+                     "package":  "io.github.nroduit.Weasis",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-io.github.nroduit.Weasis.png",
+                     "developer":  "Nicolas Roduit",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "KStars",
+                     "description":  "Desktop Planetarium",
+                     "package":  "org.kde.kstars",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.kde.kstars.png",
+                     "developer":  "KDE",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Paint",
+                     "description":  "A sweet painting tool",
+                     "package":  "org.sugarlabs.Paint",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-org.sugarlabs.Paint.png",
+                     "developer":  "Sugar Labs Community",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Sober",
+                     "description":  "Play, chat \u0026 explore on Roblox",
+                     "package":  "org.vinegarhq.Sober",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.vinegarhq.Sober.png",
+                     "developer":  "VinegarHQ \u0026 Sober contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Heroic",
+                     "description":  "Play Epic, GOG and Amazon Games",
+                     "package":  "com.heroicgameslauncher.hgl",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.heroicgameslauncher.hgl.png",
+                     "developer":  "Heroic Games Launcher",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Prism Launcher",
+                     "description":  "Custom Minecraft Launcher to easily manage multiple Minecraft installations at once",
+                     "package":  "org.prismlauncher.PrismLauncher",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.prismlauncher.PrismLauncher.png",
+                     "developer":  "Prism Launcher Contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PPSSPP",
+                     "description":  "A PlayStation Portable emulator",
+                     "package":  "org.ppsspp.PPSSPP",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.ppsspp.PPSSPP.png",
+                     "developer":  "Henrik RydgÃ¥rd",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "ProtonUp-Qt",
+                     "description":  "Install Wine- and Proton-based compatibility tools",
+                     "package":  "net.davidotek.pupgui2",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.davidotek.pupgui2.png",
+                     "developer":  "DavidoTek",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "RetroArch",
+                     "description":  "Frontend for emulators, game engines and media players",
+                     "package":  "org.libretro.RetroArch",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.libretro.RetroArch.png",
+                     "developer":  "libretro",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Lutris",
+                     "description":  "Video game preservation platform",
+                     "package":  "net.lutris.Lutris",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.lutris.Lutris.png",
+                     "developer":  "Lutris Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Dolphin Emulator",
+                     "description":  "GameCube / Wii / Triforce Emulator",
+                     "package":  "org.DolphinEmu.dolphin-emu",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.DolphinEmu.dolphin-emu.png",
+                     "developer":  "Dolphin Emulator Project",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "ProtonPlus",
+                     "description":  "Manage compatibility tools",
+                     "package":  "com.vysp3r.ProtonPlus",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.vysp3r.ProtonPlus.png",
+                     "developer":  "Vysp3r",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "melonDS",
+                     "description":  "Nintendo DS and DSi emulator",
+                     "package":  "net.kuribo64.melonDS",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.kuribo64.melonDS.png",
+                     "developer":  "Arisotura",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Epic Games Launcher",
+                     "description":  "Download, install, and play games from the Epic Games Store",
+                     "package":  "com.epicgames.launcher",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.epicgames.launcher.png",
+                     "developer":  "Epic Games, Inc.",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "xemu",
+                     "description":  "Original Xbox Emulator",
+                     "package":  "app.xemu.xemu",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-app.xemu.xemu.png",
+                     "developer":  "xemu project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Moonlight",
+                     "description":  "Stream games and other applications from another PC running Sunshine or GeForce Experience",
+                     "package":  "com.moonlight_stream.Moonlight",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.moonlight_stream.Moonlight.png",
+                     "developer":  "Moonlight Game Streaming Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Vinegar",
+                     "description":  "Run Roblox Studio on Linux",
+                     "package":  "org.vinegarhq.Vinegar",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.vinegarhq.Vinegar.png",
+                     "developer":  "VinegarHQ",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "ScummVM",
+                     "description":  "Interpreter for numerous adventure games and role-playing games",
+                     "package":  "org.scummvm.ScummVM",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.scummvm.ScummVM.png",
+                     "developer":  "The ScummVM Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PrimeHack",
+                     "description":  "Dolphin Emu fork for various Metroid Prime mods",
+                     "package":  "io.github.shiiion.primehack",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-io.github.shiiion.primehack.png",
+                     "developer":  "Shiiion, SirMangler",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Supermodel",
+                     "description":  "A Sega Model 3 Arcade Emulator",
+                     "package":  "com.supermodel3.Supermodel",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.supermodel3.Supermodel.png",
+                     "developer":  "The Supermodel Team",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Minecraft Bedrock Launcher",
+                     "description":  "Download and play Minecraft Bedrock Edition on GNU/Linux",
+                     "package":  "io.mrarm.mcpelauncher",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-io.mrarm.mcpelauncher.png",
+                     "developer":  "minecraft-linux",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Ryujinx (Ryubing)",
+                     "description":  "A Nintendo Switch Emulator",
+                     "package":  "app.ryujinx.Ryujinx",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-app.ryujinx.Ryujinx.png",
+                     "developer":  "Ryujinx team",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "PCSX2",
+                     "description":  "PlayStation 2 emulator",
+                     "package":  "net.pcsx2.PCSX2",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.pcsx2.PCSX2.png",
+                     "developer":  "PCSX2 Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Fightcade",
+                     "description":  "Play arcade games online",
+                     "package":  "com.fightcade.Fightcade",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.fightcade.Fightcade.png",
+                     "developer":  "Fightcade",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "chiaki-ng",
+                     "description":  "Free and Open Source Client for PlayStation Remote Play",
+                     "package":  "io.github.streetpea.Chiaki4deck",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-io.github.streetpea.Chiaki4deck.png",
+                     "developer":  "Street Pea",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Minecraft Launcher",
+                     "description":  "Create your own world in one of the most popular video games",
+                     "package":  "com.mojang.Minecraft",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.mojang.Minecraft.png",
+                     "developer":  "Mojang AB",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "PortProton",
+                     "description":  "Run Windows games on Linux easily",
+                     "package":  "ru.linux_gaming.PortProton",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-ru.linux_gaming.PortProton.png",
+                     "developer":  "Mikhail Tergoev",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Faugus",
+                     "description":  "A lightweight and minimalist game launcher",
+                     "package":  "io.github.Faugus.faugus-launcher",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-io.github.Faugus.faugus-launcher.png",
+                     "developer":  "Faugus",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Modrinth App",
+                     "description":  "Play modded Minecraft with ease",
+                     "package":  "com.modrinth.ModrinthApp",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.modrinth.ModrinthApp.png",
+                     "developer":  "Rinth, Inc",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "CurseForge",
+                     "description":  "Mod your favorite games",
+                     "package":  "com.overwolf.curseforge",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.overwolf.curseforge.png",
+                     "developer":  "Overwolf",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "RetroDECK",
+                     "description":  "All-in-one Retro Gaming Platform",
+                     "package":  "net.retrodeck.retrodeck",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.retrodeck.retrodeck.png",
+                     "developer":  "RetroDECK Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Azahar",
+                     "description":  "Open-source 3DS emulator project based on Citra.",
+                     "package":  "org.azahar_emu.Azahar",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.azahar_emu.Azahar.png",
+                     "developer":  "Azahar Emulator Developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "DuckStation",
+                     "description":  "PlayStation Emulator",
+                     "package":  "org.duckstation.DuckStation",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.duckstation.DuckStation.png",
+                     "developer":  "Stenzek",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Quadra",
+                     "description":  "Build and play in Roblox worlds",
+                     "package":  "org.quadrahq.Quadra",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-org.quadrahq.Quadra.png",
+                     "developer":  "aubree.wtf",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Steam Link",
+                     "description":  "Stream games from another computer with Steam",
+                     "package":  "com.valvesoftware.SteamLink",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.valvesoftware.SteamLink.png",
+                     "developer":  "Valve Corporation",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "RPCS3",
+                     "description":  "Open-source Sony PlayStation 3 Emulator",
+                     "package":  "net.rpcs3.RPCS3",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.rpcs3.RPCS3.png",
+                     "developer":  "RPCS3 Developers",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "Space Cadet Pinball",
+                     "description":  "Game engine for Space Cadet Pinball",
+                     "package":  "com.github.k4zmu2a.spacecadetpinball",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-com.github.k4zmu2a.spacecadetpinball.png",
+                     "developer":  "Andrey Muzychenko",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "SuperTuxKart",
+                     "description":  "A 3D open-source kart racing game",
+                     "package":  "net.supertuxkart.SuperTuxKart",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-net.supertuxkart.SuperTuxKart.png",
+                     "developer":  "SuperTuxKart Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Bottles",
+                     "description":  "Run Windows software",
+                     "package":  "com.usebottles.bottles",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.usebottles.bottles.png",
+                     "developer":  "The Bottles Contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Bazaar",
+                     "description":  "Discover and install apps",
+                     "package":  "io.github.kolunmi.Bazaar",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.kolunmi.Bazaar.png",
+                     "developer":  "The Bazaar Contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Flatseal",
+                     "description":  "Manage Flatpak permissions",
+                     "package":  "com.github.tchx84.Flatseal",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.github.tchx84.Flatseal.png",
+                     "developer":  "Martin Abente Lahaye",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Gear Lever",
+                     "description":  "Manage AppImages",
+                     "package":  "it.mijorus.gearlever",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-it.mijorus.gearlever.png",
+                     "developer":  "Lorenzo Paderi",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Extension Manager",
+                     "description":  "Install GNOME Extensions",
+                     "package":  "com.mattjakeman.ExtensionManager",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.mattjakeman.ExtensionManager.png",
+                     "developer":  "Matthew Jakeman",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Minder",
+                     "description":  "Create, develop and visualize your ideas",
+                     "package":  "io.github.phase1geo.minder",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.phase1geo.minder.png",
+                     "developer":  "Trevor Williams",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Bitwarden Password Manager",
+                     "description":  "Secure your digital life",
+                     "package":  "com.bitwarden.desktop",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.bitwarden.desktop.png",
+                     "developer":  "Bitwarden Inc.",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Mission Center",
+                     "description":  "Monitor system resource usage",
+                     "package":  "io.missioncenter.MissionCenter",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.missioncenter.MissionCenter.png",
+                     "developer":  "Mission Center Developers",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Protontricks",
+                     "description":  "Apps and fixes for Proton games",
+                     "package":  "com.github.Matoking.protontricks",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.github.Matoking.protontricks.png",
+                     "developer":  "Janne Pulkkinen",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Stremio",
+                     "description":  "Freedom to Stream",
+                     "package":  "com.stremio.Stremio",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.stremio.Stremio.png",
+                     "developer":  "Stremio",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Fedora Media Writer",
+                     "description":  "Create a Fedora live USB drive",
+                     "package":  "org.fedoraproject.MediaWriter",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.fedoraproject.MediaWriter.png",
+                     "developer":  "Jan Grulich",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "RustDesk",
+                     "description":  "Secure remote desktop access",
+                     "package":  "com.rustdesk.RustDesk",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-com.rustdesk.RustDesk.png",
+                     "developer":  "RustDesk",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "PeaZip",
+                     "description":  "Free file archiver utility",
+                     "package":  "io.github.peazip.PeaZip",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.peazip.PeaZip.png",
+                     "developer":  "Giorgio Tani",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "KeePassXC",
+                     "description":  "Secure and Full-featured Password Manager",
+                     "package":  "org.keepassxc.KeePassXC",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.keepassxc.KeePassXC.png",
+                     "developer":  "KeePassXC Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Fcitx 5",
+                     "description":  "Input Method",
+                     "package":  "org.fcitx.Fcitx5",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.fcitx.Fcitx5.png",
+                     "developer":  "The Fcitx Team",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Calculator",
+                     "description":  "Perform arithmetic, scientific or financial calculations",
+                     "package":  "org.gnome.Calculator",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.gnome.Calculator.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Resources",
+                     "description":  "Keep an eye on system resources",
+                     "package":  "net.nokyan.Resources",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-net.nokyan.Resources.png",
+                     "developer":  "nokyan",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Impression",
+                     "description":  "Create bootable drives",
+                     "package":  "io.gitlab.adhami3310.Impression",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.gitlab.adhami3310.Impression.png",
+                     "developer":  "Khaleel Al-Adhami",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "ClamUI",
+                     "description":  "GUI for ClamAV",
+                     "package":  "io.github.linx_systems.ClamUI",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.linx_systems.ClamUI.png",
+                     "developer":  "ClamUI Contributors",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Warehouse",
+                     "description":  "Manage all things Flatpak",
+                     "package":  "io.github.flattool.Warehouse",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.flattool.Warehouse.png",
+                     "developer":  "Heliguy",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "LACT",
+                     "description":  "Control your graphics cards",
+                     "package":  "io.github.ilya_zlobintsev.LACT",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.ilya_zlobintsev.LACT.png",
+                     "developer":  "Ilya Zlobintsev",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Hidamari",
+                     "description":  "Video wallpaper for Linux",
+                     "package":  "io.github.jeffshee.Hidamari",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-io.github.jeffshee.Hidamari.png",
+                     "developer":  "Jeff Shee",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Text Editor",
+                     "description":  "Edit text files",
+                     "package":  "org.gnome.TextEditor",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.gnome.TextEditor.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Boxes",
+                     "description":  "Virtualization made simple",
+                     "package":  "org.gnome.Boxes",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.gnome.Boxes.png",
+                     "developer":  "The GNOME Project",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Firmware",
+                     "description":  "Install firmware on devices",
+                     "package":  "org.gnome.Firmware",
+                     "source":  "flatpak",
+                     "category":  "system",
+                     "icon":  "flathub-org.gnome.Firmware.png",
+                     "developer":  "Richard Hughes",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Ubuntu 自动推荐驱动",
+                     "description":  "检测硬件并安装 Ubuntu 推荐的图形驱动。",
+                     "package":  "ubuntu-drivers-common",
+                     "source":  "ubuntu-drivers",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Linux 固件合集",
+                     "description":  "Linux 内核常用设备固件。",
+                     "package":  "linux-firmware",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-disk.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Intel 微码",
+                     "description":  "Intel CPU 微码更新。",
+                     "package":  "intel-microcode",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "AMD 微码",
+                     "description":  "AMD CPU 微码更新。",
+                     "package":  "amd64-microcode",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Mesa Vulkan 图形驱动",
+                     "description":  "Mesa 开源 Vulkan 图形驱动。",
+                     "package":  "mesa-vulkan-drivers",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Mesa VA-API 视频驱动",
+                     "description":  "Mesa VA-API 视频硬件加速支持。",
+                     "package":  "mesa-va-drivers",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Intel 媒体驱动",
+                     "description":  "Intel 显卡视频编解码加速驱动。",
+                     "package":  "intel-media-va-driver",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Intel i965 视频驱动",
+                     "description":  "旧款 Intel 显卡 VA-API 支持。",
+                     "package":  "i965-va-driver",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "AMD 显卡驱动",
+                     "description":  "AMD Radeon 的 X.Org 显示驱动。",
+                     "package":  "xserver-xorg-video-amdgpu",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Intel 显卡驱动",
+                     "description":  "Intel 显卡的 X.Org 显示驱动。",
+                     "package":  "xserver-xorg-video-intel",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Nouveau 开源显卡驱动",
+                     "description":  "NVIDIA 显卡的 Nouveau 开源 X.Org 驱动。",
+                     "package":  "xserver-xorg-video-nouveau",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Broadcom 无线网卡驱动",
+                     "description":  "Broadcom 无线网卡 DKMS 驱动。",
+                     "package":  "broadcom-sta-dkms",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "Intel SOF 音频固件",
+                     "description":  "Intel Sound Open Firmware 音频设备固件。",
+                     "package":  "firmware-sof-signed",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-cpu.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "打印机驱动合集",
+                     "description":  "Ubuntu 常用打印机驱动合集。",
+                     "package":  "printer-driver-all",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-disk.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 },
+                 {
+                     "name":  "固件更新工具",
+                     "description":  "管理受支持设备的 Linux 固件更新。",
+                     "package":  "fwupd",
+                     "source":  "apt",
+                     "category":  "drivers",
+                     "icon":  "driver-disk.svg",
+                     "developer":  "Ubuntu",
+                     "verified":  true
+                 }
+             ]
+}

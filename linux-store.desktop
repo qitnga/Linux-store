@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Linux Store
+Comment=轻量 Linux 应用商店
+Exec=/usr/bin/linux-store
+Icon=linux-store
+Terminal=false
+Type=Application
+Categories=Utility;System;
+Keywords=app;store;linux;软件;商店;
