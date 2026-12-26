@@ -2,10 +2,6 @@
 
 Ubuntu 原生 GTK 桌面应用商店。安装后从应用菜单启动真实的 GTK 界面，支持应用搜索、分类筛选和深色主题；点击“安装”会打开终端，通过 APT 或 Flathub 执行对应安装命令。首次安装 Flathub 应用时，会在终端自动安装 Flatpak 并添加 Flathub 用户源。
 
-## 界面预览
-
-在浏览器中打开 [linux-store-preview.html](./linux-store-preview.html) 查看界面稿。支持浅色/深色主题切换，暗色下卡片会显示深蓝色鼠标光效。该文件仅用于预览，不执行应用安装。
-
 ## 功能
 
 - 使用原生 GTK 桌面界面和应用菜单启动。
