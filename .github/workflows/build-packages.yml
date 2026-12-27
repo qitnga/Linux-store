@@ -16,13 +16,23 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Build and validate Debian package
+      - name: Build and validate Debian 13 GTK package
         run: |
-          chmod +x linux-store build-deb.sh
-          ./build-deb.sh
-          mkdir -p apps
-          cp dist/linux-store_1.1.0_all.deb apps/linux-store_1.1.0_all.deb
-          dpkg-deb --info apps/linux-store_1.1.0_all.deb
+          docker run --rm \
+            --volume "$GITHUB_WORKSPACE:/workspace" \
+            --workdir /workspace \
+            debian:13-slim \
+            bash -euc '
+              apt-get update
+              apt-get install -y --no-install-recommends coreutils mawk dpkg-dev python3-gi gir1.2-gtk-3.0
+              chmod +x linux-store build-deb.sh
+              ./build-deb.sh
+              mkdir -p apps
+              cp dist/linux-store_1.1.0_all.deb apps/linux-store_1.1.0_all.deb
+              dpkg-deb --info apps/linux-store_1.1.0_all.deb
+              apt-get install -y --no-install-recommends ./apps/linux-store_1.1.0_all.deb
+              python3 -c "import gi; gi.require_version(\"Gtk\", \"3.0\"); from gi.repository import Gtk; print(\"GTK\", Gtk.MAJOR_VERSION, Gtk.MINOR_VERSION)"
+            '
 
       - name: Build and validate Arch package
         run: |

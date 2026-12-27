@@ -43,7 +43,7 @@ sudo pacman -U ./apps/linux-store-1.1.0-1-any.pkg.tar.gz
 powershell -ExecutionPolicy Bypass -File .\build-deb.ps1
 ```
 
-也可以通过 GitHub Actions 自动构建 `.deb` 和 `.pkg.tar.gz`：推送到 `main` 分支后会自动运行；也可在仓库的 **Actions → Build packages → Run workflow** 手动运行。完成后打开对应的工作流记录，在 **Artifacts** 分别下载 `linux-store-deb` 和 `linux-store-pkg`。GitHub 会将每个下载项包装成 ZIP，解压后就是对应的安装包。
+也可以通过 GitHub Actions 自动构建 `.deb` 和 `.pkg.tar.gz`：`.deb` 在 Debian 13 环境构建并验证 GTK 3 依赖；推送到 `main` 分支后会自动运行，也可在仓库的 **Actions → Build packages → Run workflow** 手动运行。完成后打开对应的工作流记录，在 **Artifacts** 分别下载 `linux-store-deb` 和 `linux-store-pkg`。GitHub 会将每个下载项包装成 ZIP，解压后就是对应的安装包。
 
 ## 大小限制
 
