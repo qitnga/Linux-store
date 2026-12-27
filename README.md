@@ -9,6 +9,7 @@
 - 收录 300 款 Linux 应用，涵盖 AI 与聊天、浏览器、办公、开发、影音、游戏、系统工具和驱动；应用清单与图标取自 [Flathub](https://flathub.org/) 目录并包含各应用的真实 Flatpak ID。
 - 支持浅色/深色主题，深色模式下卡片悬停有深蓝色光效。
 - 点击“安装”后在终端运行该应用对应的系统软件源或 Flatpak 命令；终端会显示结果并等待按键后关闭。
+- 安装包会安装终端模拟器依赖，点击“安装”即可打开终端并自动下载、安装对应应用。
 - Flathub 应用显示包 ID 和开发者验证状态；Ubuntu 驱动项会执行 Ubuntu 推荐驱动安装命令或安装对应硬件支持包。
 - Ubuntu 版应用安装命令参考列在 `assets/install-commands.txt`，安装后位于 `/usr/share/linux-store/install-commands.txt`。
 - 安装包包含应用清单和图标，不捆绑第三方应用本体。

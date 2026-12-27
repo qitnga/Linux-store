@@ -5,7 +5,7 @@ pkgdesc="Linux desktop app store"
 arch=('any')
 url="https://github.com/qitnga/Linux-store"
 license=('custom')
-depends=('bash' 'python' 'python-gobject' 'gtk3')
+depends=('bash' 'python' 'python-gobject' 'gtk3' 'xterm')
 
 package() {
   cd "$startdir"

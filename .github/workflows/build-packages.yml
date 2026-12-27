@@ -24,13 +24,14 @@ jobs:
             debian:13-slim \
             bash -euc '
               apt-get update
-              apt-get install -y --no-install-recommends coreutils mawk dpkg-dev python3-gi gir1.2-gtk-3.0
+              apt-get install -y --no-install-recommends coreutils mawk dpkg-dev python3-gi gir1.2-gtk-3.0 xterm
               chmod +x linux-store build-deb.sh
               G_DEBUG=fatal-warnings python3 -c "namespace = {\"__name__\": \"css_check\", \"__file__\": \"linux-store\"}; exec(compile(open(\"linux-store\", encoding=\"utf-8\").read(), \"linux-store\", \"exec\"), namespace); namespace[\"Gtk\"].CssProvider().load_from_data(namespace[\"STYLE\"].encode(\"utf-8\"))"
               ./build-deb.sh
               mkdir -p apps
               cp dist/linux-store_1.1.0_all.deb apps/linux-store_1.1.0_all.deb
               dpkg-deb --info apps/linux-store_1.1.0_all.deb
+              dpkg-deb -f apps/linux-store_1.1.0_all.deb Depends | grep -q x-terminal-emulator
               apt-get install -y --no-install-recommends ./apps/linux-store_1.1.0_all.deb
               python3 -c "import gi; gi.require_version(\"Gtk\", \"3.0\"); from gi.repository import Gtk; print(\"GTK\", Gtk.MAJOR_VERSION, Gtk.MINOR_VERSION)"
             '
@@ -51,6 +52,7 @@ jobs:
               useradd --uid "$HOST_UID" --gid "$HOST_GID" --create-home --shell /bin/bash builder
               runuser -u builder -- env HOME=/home/builder makepkg --config /tmp/makepkg.conf --cleanbuild --force --noconfirm --nodeps
               pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz
+              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q xterm
               test "$(stat -c%s apps/linux-store-1.1.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
             '
 
