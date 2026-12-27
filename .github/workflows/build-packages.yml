@@ -26,7 +26,7 @@ jobs:
               apt-get update
               apt-get install -y --no-install-recommends coreutils mawk dpkg-dev python3-gi gir1.2-gtk-3.0
               chmod +x linux-store build-deb.sh
-              G_DEBUG=fatal-warnings python3 -c "namespace = {'__name__': 'css_check'}; exec(compile(open('linux-store', encoding='utf-8').read(), 'linux-store', 'exec'), namespace); namespace['Gtk'].CssProvider().load_from_data(namespace['STYLE'].encode('utf-8'))"
+              G_DEBUG=fatal-warnings python3 -c "namespace = {\"__name__\": \"css_check\"}; exec(compile(open(\"linux-store\", encoding=\"utf-8\").read(), \"linux-store\", \"exec\"), namespace); namespace[\"Gtk\"].CssProvider().load_from_data(namespace[\"STYLE\"].encode(\"utf-8\"))"
               ./build-deb.sh
               mkdir -p apps
               cp dist/linux-store_1.1.0_all.deb apps/linux-store_1.1.0_all.deb
