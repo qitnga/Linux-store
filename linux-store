@@ -112,7 +112,6 @@ headerbar {
 .nav-button {
   border-radius: 8px;
   padding: 8px 10px;
-  text-align: left;
 }
 .nav-button.active {
   background-color: #e9effb;
@@ -270,6 +269,7 @@ class LinuxStore(Gtk.Window):
             button = Gtk.Button(label=label)
             button.set_relief(Gtk.ReliefStyle.NONE)
             button.set_halign(Gtk.Align.FILL)
+            button.set_alignment(0.0, 0.5)
             button.get_style_context().add_class("nav-button")
             button.connect("clicked", self._select_category, category)
             sidebar.pack_start(button, False, False, 0)
