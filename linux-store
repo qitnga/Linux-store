@@ -165,7 +165,6 @@ window.dark entry {
   background-color: #0d1a2c;
   border-color: #263955;
   color: #e5ecf8;
-  caret-color: #73a7ff;
 }
 window.dark entry selection { background-color: #2459a0; }
 window.dark .app-card {
@@ -193,7 +192,13 @@ window.dark .install-button:hover {
 class LinuxStore(Gtk.Window):
     def __init__(self):
         Gtk.Window.__init__(self, title="Linux Store")
-        self.set_default_size(1100, 760)
+        screen = Gdk.Screen.get_default()
+        if screen:
+            width = max(600, min(1100, screen.get_width() - 40))
+            height = max(440, min(760, screen.get_height() - 80))
+            self.set_default_size(width, height)
+        else:
+            self.set_default_size(1100, 760)
         self.set_position(Gtk.WindowPosition.CENTER)
         self.active_category = "all"
         self.search_text = ""

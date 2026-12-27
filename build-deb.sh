@@ -26,7 +26,7 @@ Version: 1.1.0
 Section: utils
 Priority: optional
 Architecture: all
-Depends: bash, apt, x-terminal-emulator, python3, python3-gi, gir1.2-gtk-3.0
+Depends: bash, apt, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12)
 Maintainer: Linux Store
 Description: Linux desktop app store
  Native GTK interface for installing applications from system repositories and Flathub.
