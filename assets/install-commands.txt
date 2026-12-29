@@ -945,3 +945,18 @@ Intel SOF 音频固件 [apt] firmware-sof-signed
 
 固件更新工具 [apt] fwupd
   sudo apt update && sudo apt install -y -- fwupd
+
+QQ [flatpak] com.qq.QQ
+  flatpak install --user flathub com.qq.QQ
+
+微信 [flatpak] com.tencent.WeChat
+  flatpak install --user flathub com.tencent.WeChat
+
+WPS Office [flatpak] com.wps.Office
+  flatpak install --user flathub com.wps.Office
+
+钉钉 [flatpak] com.dingtalk.DingTalk
+  flatpak install --user flathub com.dingtalk.DingTalk
+
+百度网盘 [flatpak] com.baidu.NetDisk
+  flatpak install --user flathub com.baidu.NetDisk

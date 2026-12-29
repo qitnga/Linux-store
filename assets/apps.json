@@ -97,6 +97,26 @@
                      "category":  "ai_chat"
                  },
                  {
+                     "name":  "QQ",
+                     "description":  "腾讯 QQ 即时通讯客户端（Flathub 社区打包，非腾讯官方认证）。",
+                     "package":  "com.qq.QQ",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.qq.QQ.png",
+                     "developer":  "Tencent",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "微信",
+                     "description":  "微信桌面客户端（Flathub 社区打包，非腾讯官方认证）。",
+                     "package":  "com.tencent.WeChat",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.tencent.WeChat.png",
+                     "developer":  "Tencent",
+                     "verified":  false
+                 },
+                 {
                      "name":  "Thunderbird",
                      "source":  "apt",
                      "description":  "电子邮件、日历和通讯录。",
@@ -819,6 +839,26 @@
                      "category":  "office",
                      "icon":  "flathub-com.wps.Office.png",
                      "developer":  "Kingsoft Office Corporation",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "钉钉",
+                     "description":  "钉钉办公与沟通客户端（Flathub 社区打包，非阿里官方认证）。",
+                     "package":  "com.dingtalk.DingTalk",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-com.dingtalk.DingTalk.png",
+                     "developer":  "DingTalk Alibaba Inc",
+                     "verified":  false
+                 },
+                 {
+                     "name":  "百度网盘",
+                     "description":  "百度网盘桌面客户端（Flathub 社区打包，当前仅提供 x86_64 版本）。",
+                     "package":  "com.baidu.NetDisk",
+                     "source":  "flatpak",
+                     "category":  "browsers",
+                     "icon":  "flathub-com.baidu.NetDisk.png",
+                     "developer":  "Baidu, Inc",
                      "verified":  false
                  },
                  {
