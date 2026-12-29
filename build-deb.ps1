@@ -102,7 +102,7 @@ Version: 1.1.0
 Section: utils
 Priority: optional
 Architecture: all
-Depends: bash, apt, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12)
+Depends: bash, apt, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12), librsvg2-common
 Maintainer: Linux Store
 Description: Linux desktop app store
  Native GTK interface for installing applications from system repositories and Flathub.
@@ -179,6 +179,7 @@ depend = bash
 depend = python
 depend = python-gobject
 depend = gtk3>=3.12
+depend = librsvg
 depend = xterm
 "@
 $packageInfo = [System.Text.Encoding]::UTF8.GetBytes($packageInfoText + "`n")

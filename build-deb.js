@@ -64,7 +64,7 @@ const control = Buffer.from(
   "Section: utils\n" +
   "Priority: optional\n" +
   "Architecture: all\n" +
-  "Depends: bash, apt, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12)\n" +
+  "Depends: bash, apt, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12), librsvg2-common\n" +
   "Maintainer: Linux Store\n" +
   "Description: Linux desktop app store\n" +
   " Native GTK interface for installing applications from system repositories and Flathub.\n",
