@@ -26,16 +26,17 @@ jobs:
               apt-get update
               apt-get install -y --no-install-recommends coreutils mawk dpkg-dev python3-gi gir1.2-gtk-3.0 xterm xvfb xauth
               chmod +x linux-store build-deb.sh
-              G_DEBUG=fatal-warnings python3 -c "namespace = {\"__name__\": \"css_check\", \"__file__\": \"linux-store\"}; exec(compile(open(\"linux-store\", encoding=\"utf-8\").read(), \"linux-store\", \"exec\"), namespace); namespace[\"Gtk\"].CssProvider().load_from_data(namespace[\"STYLE\"].encode(\"utf-8\"))"
+              G_DEBUG=fatal-warnings python3 -c "namespace = {\"__name__\": \"css_check\", \"__file__\": \"linux-store\"}; exec(compile(open(\"linux-store\", encoding=\"utf-8\").read(), \"linux-store\", \"exec\"), namespace); pinned = [app.get(\"pinned\", False) for app in namespace[\"APPS\"]]; assert pinned and pinned == sorted(pinned, reverse=True); namespace[\"Gtk\"].CssProvider().load_from_data(namespace[\"STYLE\"].encode(\"utf-8\"))"
               ./build-deb.sh
               mkdir -p apps
-              cp dist/linux-store_1.1.0_all.deb apps/linux-store_1.1.0_all.deb
-              dpkg-deb --info apps/linux-store_1.1.0_all.deb
-              dpkg-deb -f apps/linux-store_1.1.0_all.deb Depends | grep -q x-terminal-emulator
-              dpkg-deb -f apps/linux-store_1.1.0_all.deb Depends | grep -q "python3 (>= 3.6)"
-              dpkg-deb -f apps/linux-store_1.1.0_all.deb Depends | grep -q "gir1.2-gtk-3.0 (>= 3.12)"
-              dpkg-deb -f apps/linux-store_1.1.0_all.deb Depends | grep -q librsvg2-common
-              apt-get install -y --no-install-recommends ./apps/linux-store_1.1.0_all.deb
+              cp dist/linux-store_1.2.0_all.deb apps/linux-store_1.2.0_all.deb
+              dpkg-deb --info apps/linux-store_1.2.0_all.deb
+              dpkg-deb -f apps/linux-store_1.2.0_all.deb Version | grep -qx 1.2.0
+              dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q x-terminal-emulator
+              dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q "python3 (>= 3.6)"
+              dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q "gir1.2-gtk-3.0 (>= 3.12)"
+              dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q librsvg2-common
+              apt-get install -y --no-install-recommends ./apps/linux-store_1.2.0_all.deb
               python3 -c "import gi; gi.require_version(\"Gtk\", \"3.0\"); from gi.repository import Gtk; print(\"GTK\", Gtk.MAJOR_VERSION, Gtk.MINOR_VERSION)"
               if G_DEBUG=fatal-warnings timeout --signal=TERM 8s xvfb-run -a -s "-screen 0 800x600x24" /usr/bin/linux-store; then
                 echo "The app exited before the startup check timeout." >&2
@@ -61,18 +62,19 @@ jobs:
               groupadd --gid "$HOST_GID" builder
               useradd --uid "$HOST_UID" --gid "$HOST_GID" --create-home --shell /bin/bash builder
               runuser -u builder -- env HOME=/home/builder makepkg --config /tmp/makepkg.conf --cleanbuild --force --noconfirm --nodeps
-              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz
-              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q xterm
-              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q "gtk3>=3.12"
-              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q librsvg
-              test "$(stat -c%s apps/linux-store-1.1.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
+              pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz
+              pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q 1.2.0-1
+              pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q xterm
+              pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q "gtk3>=3.12"
+              pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q librsvg
+              test "$(stat -c%s apps/linux-store-1.2.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
             '
 
       - name: Upload Debian package
         uses: actions/upload-artifact@v4
         with:
           name: linux-store-deb
-          path: apps/linux-store_1.1.0_all.deb
+          path: apps/linux-store_1.2.0_all.deb
           if-no-files-found: error
           retention-days: 30
 
@@ -80,6 +82,6 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: linux-store-pkg
-          path: apps/linux-store-1.1.0-1-any.pkg.tar.gz
+          path: apps/linux-store-1.2.0-1-any.pkg.tar.gz
           if-no-files-found: error
           retention-days: 30

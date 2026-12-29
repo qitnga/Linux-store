@@ -1,8 +1,8 @@
 $ErrorActionPreference = "Stop"
 $sourceDir = $PSScriptRoot
 $outputDir = Join-Path $sourceDir "apps"
-$outputFile = Join-Path $outputDir "linux-store_1.1.0_all.deb"
-$archOutputFile = Join-Path $outputDir "linux-store-1.1.0-1-any.pkg.tar.gz"
+$outputFile = Join-Path $outputDir "linux-store_1.2.0_all.deb"
+$archOutputFile = Join-Path $outputDir "linux-store-1.2.0-1-any.pkg.tar.gz"
 
 function Set-TarField {
     param(
@@ -98,7 +98,7 @@ function New-ArMember {
 $control = [System.Text.Encoding]::UTF8.GetBytes(
 @"
 Package: linux-store
-Version: 1.1.0
+Version: 1.2.0
 Section: utils
 Priority: optional
 Architecture: all
@@ -167,7 +167,7 @@ if ($installedBytes -gt (200 * 1024 * 1024)) { throw "本地占用超过 200 MB"
 $packageInfoText = @"
 pkgname = linux-store
 pkgbase = linux-store
-pkgver = 1.1.0-1
+pkgver = 1.2.0-1
 pkgdesc = Linux desktop app store
 url = https://github.com/qitnga/Linux-store
 builddate = $([DateTimeOffset]::UtcNow.ToUnixTimeSeconds())

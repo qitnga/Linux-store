@@ -960,3 +960,12 @@ WPS Office [flatpak] com.wps.Office
 
 百度网盘 [flatpak] com.baidu.NetDisk
   flatpak install --user flathub com.baidu.NetDisk
+
+QQ 音乐 [flatpak] com.qq.QQmusic
+  flatpak install --user flathub com.qq.QQmusic
+
+腾讯会议 [flatpak] com.tencent.wemeet
+  flatpak install --user flathub com.tencent.wemeet
+
+WPS 365 [flatpak] cn.wps.wps_365
+  flatpak install --user flathub cn.wps.wps_365

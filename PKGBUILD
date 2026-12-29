@@ -1,5 +1,5 @@
 pkgname=linux-store
-pkgver=1.1.0
+pkgver=1.2.0
 pkgrel=1
 pkgdesc="Linux desktop app store"
 arch=('any')

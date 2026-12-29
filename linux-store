@@ -76,6 +76,8 @@ def _load_apps():
             raise ValueError(f"未知应用分类：{app['category']}")
         if app["source"] not in SOURCE_LABELS:
             raise ValueError(f"未知安装来源：{app['source']}")
+        if "pinned" in app and not isinstance(app["pinned"], bool):
+            raise ValueError(f"应用清单字段 pinned 无效：{app}")
         if not (ICON_ROOT / app["icon"]).is_file():
             raise FileNotFoundError(f"应用图标不存在：{ICON_ROOT / app['icon']}")
         key = f"{app['source']}:{app['package']}"
@@ -83,7 +85,7 @@ def _load_apps():
             raise ValueError(f"应用包标识重复：{key}")
         keys.add(key)
         app["key"] = key
-    return apps
+    return sorted(apps, key=lambda app: not app.get("pinned", False))
 
 
 APPS = _load_apps()

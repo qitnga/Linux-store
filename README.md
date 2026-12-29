@@ -6,8 +6,9 @@
 
 - 使用原生 GTK 桌面界面和应用菜单启动。
 - 浏览、搜索和筛选应用，显示本地应用图标。
-- 收录 319 款 Linux 应用，涵盖 AI 与聊天、浏览器、办公、开发、影音、游戏、系统工具和驱动；应用清单与图标取自 [Flathub](https://flathub.org/) 目录并包含各应用的真实 Flatpak ID。
-- 目录包含 QQ、微信、WPS Office、钉钉和百度网盘等中国软件；QQ、微信、钉钉和百度网盘的 Flathub 包由社区提供，并非对应厂商官方认证。百度网盘当前仅提供 x86_64 版本。
+- 收录 322 款 Linux 应用，涵盖 AI 与聊天、浏览器、办公、开发、影音、游戏、系统工具和驱动；应用清单与图标取自 [Flathub](https://flathub.org/) 目录并包含各应用的真实 Flatpak ID。
+- 收录 QQ、微信、QQ 音乐、腾讯会议、WPS Office、WPS 365、钉钉和百度网盘等可核实的中国厂商软件；这些 Flathub 包由社区提供，未获对应厂商认证。QQ 音乐、腾讯会议、WPS 365 和百度网盘当前仅提供 x86_64 版本。
+- 中国厂商应用默认显示在应用列表前部，不显示置顶标记。
 - 支持浅色/深色主题，深色模式下卡片悬停有深蓝色光效。
 - 点击“安装”后在终端运行该应用对应的系统软件源或 Flatpak 命令；终端会显示结果并等待按键后关闭。
 - 安装包会安装终端模拟器依赖，点击“安装”即可打开终端并自动下载、安装对应应用。
@@ -17,23 +18,20 @@
 - 安装包包含应用清单和图标，不捆绑第三方应用本体。
 - 部分应用图标来自 Papirus Icon Theme，许可证和固定版本来源见 `assets/icons/PAPIRUS-ATTRIBUTION.txt`。
 
-## 安装包（无需自行构建）
+## 安装包（GitHub Actions）
 
-`apps` 文件夹中提供可直接安装的包：
-
-- Ubuntu 及其衍生版：`linux-store_1.1.0_all.deb`
-- Manjaro 及其他 Arch 系发行版：`linux-store-1.1.0-1-any.pkg.tar.gz`
+在 [GitHub Actions](https://github.com/qitnga/Linux-store/actions/workflows/build-packages.yml) 最近一次成功的 **Build packages** 运行中，下载并解压 `linux-store-deb` 或 `linux-store-pkg`：
 
 Ubuntu 上双击 `.deb` 文件，或在终端运行：
 
 ```bash
-sudo apt install ./apps/linux-store_1.1.0_all.deb
+sudo apt install ./linux-store_1.2.0_all.deb
 ```
 
 Manjaro 上双击 `.pkg.tar.gz` 文件，或在终端运行：
 
 ```bash
-sudo pacman -U ./apps/linux-store-1.1.0-1-any.pkg.tar.gz
+sudo pacman -U ./linux-store-1.2.0-1-any.pkg.tar.gz
 ```
 
 安装后可从应用菜单打开“Linux Store”。首次安装 Flathub 应用时，程序会使用系统的 APT 或 Pacman 安装 Flatpak。Ubuntu 专用驱动推荐功能仅适用于 Ubuntu；Manjaro 上暂不支持的驱动或软件包会显示提示，不会执行不匹配的安装命令。

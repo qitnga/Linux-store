@@ -104,7 +104,8 @@
                      "category":  "ai_chat",
                      "icon":  "flathub-com.qq.QQ.png",
                      "developer":  "Tencent",
-                     "verified":  false
+                     "verified":  false,
+                     "pinned":  true
                  },
                  {
                      "name":  "微信",
@@ -114,7 +115,30 @@
                      "category":  "ai_chat",
                      "icon":  "flathub-com.tencent.WeChat.png",
                      "developer":  "Tencent",
-                     "verified":  false
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "QQ 音乐",
+                     "description":  "腾讯 QQ 音乐客户端（Flathub 社区打包，非腾讯官方认证；仅提供 x86_64 版本）。",
+                     "package":  "com.qq.QQmusic",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.qq.QQmusic.png",
+                     "developer":  "Tencent",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "腾讯会议",
+                     "description":  "腾讯会议中文版官方客户端（Flathub 社区打包，非腾讯官方认证；仅提供 x86_64 版本）。",
+                     "package":  "com.tencent.wemeet",
+                     "source":  "flatpak",
+                     "category":  "ai_chat",
+                     "icon":  "flathub-com.tencent.wemeet.png",
+                     "developer":  "Tencent",
+                     "verified":  false,
+                     "pinned":  true
                  },
                  {
                      "name":  "Thunderbird",
@@ -839,7 +863,19 @@
                      "category":  "office",
                      "icon":  "flathub-com.wps.Office.png",
                      "developer":  "Kingsoft Office Corporation",
-                     "verified":  false
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "WPS 365",
+                     "description":  "金山办公一站式办公平台（Flathub 社区打包，非金山办公官方认证；仅提供 x86_64 版本）。",
+                     "package":  "cn.wps.wps_365",
+                     "source":  "flatpak",
+                     "category":  "office",
+                     "icon":  "flathub-cn.wps.wps_365.png",
+                     "developer":  "Beijing Kingsoft Office Software, Inc.",
+                     "verified":  false,
+                     "pinned":  true
                  },
                  {
                      "name":  "钉钉",
@@ -849,7 +885,8 @@
                      "category":  "office",
                      "icon":  "flathub-com.dingtalk.DingTalk.png",
                      "developer":  "DingTalk Alibaba Inc",
-                     "verified":  false
+                     "verified":  false,
+                     "pinned":  true
                  },
                  {
                      "name":  "百度网盘",
@@ -859,7 +896,8 @@
                      "category":  "browsers",
                      "icon":  "flathub-com.baidu.NetDisk.png",
                      "developer":  "Baidu, Inc",
-                     "verified":  false
+                     "verified":  false,
+                     "pinned":  true
                  },
                  {
                      "name":  "Logseq",

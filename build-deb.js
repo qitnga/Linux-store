@@ -4,7 +4,7 @@ const zlib = require("zlib");
 
 const sourceDir = __dirname;
 const outputDir = path.join(sourceDir, "dist");
-const outputFile = path.join(outputDir, "linux-store_1.1.0_all.deb");
+const outputFile = path.join(outputDir, "linux-store_1.2.0_all.deb");
 
 function pad(value, length) {
   return value.toString().padEnd(length, " ");
@@ -60,7 +60,7 @@ function arMember(name, data, mode = "100644") {
 
 const control = Buffer.from(
   "Package: linux-store\n" +
-  "Version: 1.1.0\n" +
+  "Version: 1.2.0\n" +
   "Section: utils\n" +
   "Priority: optional\n" +
   "Architecture: all\n" +

@@ -22,7 +22,7 @@ install -m 0644 "$script_dir"/assets/icons/* "$root/usr/share/linux-store/icons/
 
 cat > "$root/DEBIAN/control" <<'EOF'
 Package: linux-store
-Version: 1.1.0
+Version: 1.2.0
 Section: utils
 Priority: optional
 Architecture: all
@@ -46,7 +46,7 @@ EOF
 chmod 0755 "$root/DEBIAN/postinst"
 
 mkdir -p "$script_dir/dist"
-output="$script_dir/dist/linux-store_1.1.0_all.deb"
+output="$script_dir/dist/linux-store_1.2.0_all.deb"
 dpkg-deb --build --root-owner-group "$root" "$output"
 
 package_bytes=$(stat -c%s "$output")

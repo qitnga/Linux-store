@@ -8,7 +8,7 @@ from pathlib import Path
 
 SOURCE_DIR = Path(__file__).resolve().parent
 OUTPUT_DIR = SOURCE_DIR / "dist"
-OUTPUT_FILE = OUTPUT_DIR / "linux-store_1.1.0_all.deb"
+OUTPUT_FILE = OUTPUT_DIR / "linux-store_1.2.0_all.deb"
 
 
 def ar_header(name: str, size: int, mode: str) -> bytes:
@@ -46,7 +46,7 @@ def tar_gz(entries: dict[str, tuple[int, bytes]]) -> bytes:
 
 control = (
     "Package: linux-store\n"
-    "Version: 1.1.0\n"
+    "Version: 1.2.0\n"
     "Section: utils\n"
     "Priority: optional\n"
     "Architecture: all\n"
