@@ -63,8 +63,8 @@ jobs:
               runuser -u builder -- env HOME=/home/builder makepkg --config /tmp/makepkg.conf --cleanbuild --force --noconfirm --nodeps
               pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz
               pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q xterm
-              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q 'gtk3>=3.12'
-              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q 'librsvg'
+              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q "gtk3>=3.12"
+              pacman -Qip apps/linux-store-1.1.0-1-any.pkg.tar.gz | grep -q librsvg
               test "$(stat -c%s apps/linux-store-1.1.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
             '
 
