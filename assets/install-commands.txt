@@ -993,3 +993,1584 @@ Apipost [flatpak] cn.apipost.apipost
 
 最终幻想 XIV 国服启动器 [flatpak] cn.ottercorp.xivlaunchercn
   flatpak install --user flathub cn.ottercorp.xivlaunchercn
+
+Ptyxis [flatpak] app.devsuite.Ptyxis
+  flatpak install --user flathub app.devsuite.Ptyxis
+
+Dialect [flatpak] app.drey.Dialect
+  flatpak install --user flathub app.drey.Dialect
+
+Ear Tag [flatpak] app.drey.EarTag
+  flatpak install --user flathub app.drey.EarTag
+
+Elastic [flatpak] app.drey.Elastic
+  flatpak install --user flathub app.drey.Elastic
+
+Key Rack [flatpak] app.drey.KeyRack
+  flatpak install --user flathub app.drey.KeyRack
+
+乘法猜数游戏 [flatpak] app.drey.MultiplicationPuzzle
+  flatpak install --user flathub app.drey.MultiplicationPuzzle
+
+Warp [flatpak] app.drey.Warp
+  flatpak install --user flathub app.drey.Warp
+
+Prelora [flatpak] app.prelora.Prelora
+  flatpak install --user flathub app.prelora.Prelora
+
+Rewamp [flatpak] app.rewamp.Rewamp
+  flatpak install --user flathub app.rewamp.Rewamp
+
+Cambalache [flatpak] ar.xjuan.Cambalache
+  flatpak install --user flathub ar.xjuan.Cambalache
+
+Bengal Download Manager [flatpak] bd.com.zihad.BengalDownloadManager
+  flatpak install --user flathub bd.com.zihad.BengalDownloadManager
+
+Dconf 编辑器 [flatpak] ca.desrt.dconf-editor
+  flatpak install --user flathub ca.desrt.dconf-editor
+
+Recordbox [flatpak] ca.edestcroix.Recordbox
+  flatpak install --user flathub ca.edestcroix.Recordbox
+
+ClassIn [flatpak] cn.eeo.ClassIn
+  flatpak install --user flathub cn.eeo.ClassIn
+
+飞书 [flatpak] cn.feishu.Feishu
+  flatpak install --user flathub cn.feishu.Feishu
+
+LX Music Desktop [flatpak] cn.toside.lxmusic.lx-music-desktop
+  flatpak install --user flathub cn.toside.lxmusic.lx-music-desktop
+
+兰译 [flatpak] cool.ldr.lfy
+  flatpak install --user flathub cool.ldr.lfy
+
+Gobby [flatpak] de._0x539.gobby
+  flatpak install --user flathub de._0x539.gobby
+
+桌球 [flatpak] de.billardgl.Billardgl
+  flatpak install --user flathub de.billardgl.Billardgl
+
+现场监视器 [flatpak] de.capypara.FieldMonitor
+  flatpak install --user flathub de.capypara.FieldMonitor
+
+Audio Sharing [flatpak] de.haeckerfelix.AudioSharing
+  flatpak install --user flathub de.haeckerfelix.AudioSharing
+
+Fragments [flatpak] de.haeckerfelix.Fragments
+  flatpak install --user flathub de.haeckerfelix.Fragments
+
+Clapgrep [flatpak] de.leopoldluley.Clapgrep
+  flatpak install --user flathub de.leopoldluley.Clapgrep
+
+Flare [flatpak] de.schmidhuberj.Flare
+  flatpak install --user flathub de.schmidhuberj.Flare
+
+Pipeline [flatpak] de.schmidhuberj.tubefeeder
+  flatpak install --user flathub de.schmidhuberj.tubefeeder
+
+今日图片 [flatpak] de.swsnr.pictureoftheday
+  flatpak install --user flathub de.swsnr.pictureoftheday
+
+Turn On [flatpak] de.swsnr.turnon
+  flatpak install --user flathub de.swsnr.turnon
+
+gta5view [flatpak] de.syping.gta5view
+  flatpak install --user flathub de.syping.gta5view
+
+Gitte [flatpak] de.wwwtech.gitte
+  flatpak install --user flathub de.wwwtech.gitte
+
+健康 [flatpak] dev.Cogitri.Health
+  flatpak install --user flathub dev.Cogitri.Health
+
+红心大战 [flatpak] dev.andy128k.Hearts
+  flatpak install --user flathub dev.andy128k.Hearts
+
+Fretboard [flatpak] dev.bragefuglseth.Fretboard
+  flatpak install --user flathub dev.bragefuglseth.Fretboard
+
+微调 [flatpak] dev.edfloreshz.CosmicTweaks
+  flatpak install --user flathub dev.edfloreshz.CosmicTweaks
+
+Archives [flatpak] dev.geopjr.Archives
+  flatpak install --user flathub dev.geopjr.Archives
+
+Calligraphy [flatpak] dev.geopjr.Calligraphy
+  flatpak install --user flathub dev.geopjr.Calligraphy
+
+Collision [flatpak] dev.geopjr.Collision
+  flatpak install --user flathub dev.geopjr.Collision
+
+Tuba [flatpak] dev.geopjr.Tuba
+  flatpak install --user flathub dev.geopjr.Tuba
+
+Turntable [flatpak] dev.geopjr.Turntable
+  flatpak install --user flathub dev.geopjr.Turntable
+
+Wordbook [flatpak] dev.mufeed.Wordbook
+  flatpak install --user flathub dev.mufeed.Wordbook
+
+Mimick [flatpak] dev.nicx.mimick
+  flatpak install --user flathub dev.nicx.mimick
+
+Add Water [flatpak] dev.qwery.AddWater
+  flatpak install --user flathub dev.qwery.AddWater
+
+Portfolio [flatpak] dev.tchx84.Portfolio
+  flatpak install --user flathub dev.tchx84.Portfolio
+
+Cartero [flatpak] es.danirod.Cartero
+  flatpak install --user flathub es.danirod.Cartero
+
+棋赛计时器 [flatpak] eu.fortysixandtwo.chessclock
+  flatpak install --user flathub eu.fortysixandtwo.chessclock
+
+Learn 6502 [flatpak] eu.jumplink.Learn6502
+  flatpak install --user flathub eu.jumplink.Learn6502
+
+VCMI - Open Heroes 3 [flatpak] eu.vcmi.VCMI
+  flatpak install --user flathub eu.vcmi.VCMI
+
+Dino [flatpak] im.dino.Dino
+  flatpak install --user flathub im.dino.Dino
+
+Kaidan [flatpak] im.kaidan.kaidan
+  flatpak install --user flathub im.kaidan.kaidan
+
+Pidgin [flatpak] im.pidgin.Pidgin
+  flatpak install --user flathub im.pidgin.Pidgin
+
+Srain [flatpak] im.srain.Srain
+  flatpak install --user flathub im.srain.Srain
+
+Revelation [flatpak] info.olasagasti.revelation.desktop
+  flatpak install --user flathub info.olasagasti.revelation.desktop
+
+EdiTidE [flatpak] io.frama.editide.editide
+  flatpak install --user flathub io.frama.editide.editide
+
+Carburetor [flatpak] io.frama.tractor.carburetor
+  flatpak install --user flathub io.frama.tractor.carburetor
+
+OpenTrace [flatpak] io.github.Archeb.opentrace
+  flatpak install --user flathub io.github.Archeb.opentrace
+
+AdwSteamGtk [flatpak] io.github.Foldex.AdwSteamGtk
+  flatpak install --user flathub io.github.Foldex.AdwSteamGtk
+
+Icalingua++ [flatpak] io.github.Icalingua.Icalingua
+  flatpak install --user flathub io.github.Icalingua.Icalingua
+
+玉兔远程控制 [flatpak] io.github.KangLin.RabbitRemoteControl
+  flatpak install --user flathub io.github.KangLin.RabbitRemoteControl
+
+串口助手 [flatpak] io.github.KangLin.SerialPortAssistant
+  flatpak install --user flathub io.github.KangLin.SerialPortAssistant
+
+Kazumi [flatpak] io.github.Predidit.Kazumi
+  flatpak install --user flathub io.github.Predidit.Kazumi
+
+Qalculate! (Qt UI) [flatpak] io.github.Qalculate.qalculate-qt
+  flatpak install --user flathub io.github.Qalculate.qalculate-qt
+
+Qalculate! (GTK UI) [flatpak] io.github.Qalculate
+  flatpak install --user flathub io.github.Qalculate
+
+Transmission 远程管理工具 [flatpak] io.github.TransmissionRemoteGtk
+  flatpak install --user flathub io.github.TransmissionRemoteGtk
+
+Mousam [flatpak] io.github.amit9838.mousam.desktop
+  flatpak install --user flathub io.github.amit9838.mousam.desktop
+
+CloudMusicPlayer [flatpak] io.github.b1ngggg.CloudMusicPlayer
+  flatpak install --user flathub io.github.b1ngggg.CloudMusicPlayer
+
+IMSProg [flatpak] io.github.bigbigmdm.imsprog
+  flatpak install --user flathub io.github.bigbigmdm.imsprog
+
+FSearch [flatpak] io.github.cboxdoerfer.FSearch
+  flatpak install --user flathub io.github.cboxdoerfer.FSearch
+
+回形针 [flatpak] io.github.diegoivan.pdf_metadata_editor
+  flatpak install --user flathub io.github.diegoivan.pdf_metadata_editor
+
+藥記 [flatpak] io.github.diegopvlk.Dosage.desktop
+  flatpak install --user flathub io.github.diegopvlk.Dosage.desktop
+
+Queue [flatpak] io.github.dprietob.queue
+  flatpak install --user flathub io.github.dprietob.queue
+
+Chronograph [flatpak] io.github.dzheremi2.lrcmake-gtk
+  flatpak install --user flathub io.github.dzheremi2.lrcmake-gtk
+
+TV Remote [flatpak] io.github.erenseymen.android-tv-remote
+  flatpak install --user flathub io.github.erenseymen.android-tv-remote
+
+Pins [flatpak] io.github.fabrialberio.pinapp
+  flatpak install --user flathub io.github.fabrialberio.pinapp
+
+Hieroglyphic [flatpak] io.github.finefindus.Hieroglyphic
+  flatpak install --user flathub io.github.finefindus.Hieroglyphic
+
+Binary [flatpak] io.github.fizzyizzy05.binary
+  flatpak install --user flathub io.github.fizzyizzy05.binary
+
+Ignition [flatpak] io.github.flattool.Ignition
+  flatpak install --user flathub io.github.flattool.Ignition
+
+Warehouse [flatpak] io.github.flattool.Warehouse.desktop
+  flatpak install --user flathub io.github.flattool.Warehouse.desktop
+
+胖喵拼音 [flatpak] io.github.fm_elpac.pmim_ibus
+  flatpak install --user flathub io.github.fm_elpac.pmim_ibus
+
+专注计时器 [flatpak] io.github.focustimerhq.FocusTimer
+  flatpak install --user flathub io.github.focustimerhq.FocusTimer
+
+QLog [flatpak] io.github.foldynl.QLog
+  flatpak install --user flathub io.github.foldynl.QLog
+
+فلاتسويب [flatpak] io.github.giantpinkrobots.flatsweep
+  flatpak install --user flathub io.github.giantpinkrobots.flatsweep
+
+Varia [flatpak] io.github.giantpinkrobots.varia
+  flatpak install --user flathub io.github.giantpinkrobots.varia
+
+FMIT [flatpak] io.github.gillesdegottex.FMIT
+  flatpak install --user flathub io.github.gillesdegottex.FMIT
+
+QRookie [flatpak] io.github.glaumar.QRookie
+  flatpak install --user flathub io.github.glaumar.QRookie
+
+系统监视中心 [flatpak] io.github.hakandundar34coding.system-monitoring-center
+  flatpak install --user flathub io.github.hakandundar34coding.system-monitoring-center
+
+Aerion [flatpak] io.github.hkdb.Aerion
+  flatpak install --user flathub io.github.hkdb.Aerion
+
+Valuta [flatpak] io.github.idevecore.Valuta
+  flatpak install --user flathub io.github.idevecore.Valuta
+
+信使(iptux) [flatpak] io.github.iptux_src.iptux
+  flatpak install --user flathub io.github.iptux_src.iptux
+
+Text Compare [flatpak] io.github.josephmawa.TextCompare
+  flatpak install --user flathub io.github.josephmawa.TextCompare
+
+Bouncer [flatpak] io.github.justinrdonnelly.bouncer
+  flatpak install --user flathub io.github.justinrdonnelly.bouncer
+
+Game Server Watcher [flatpak] io.github.lxndr.gswatcher
+  flatpak install --user flathub io.github.lxndr.gswatcher
+
+BudsLink [flatpak] io.github.maniacx.BudsLink
+  flatpak install --user flathub io.github.maniacx.BudsLink
+
+HiFi DVD Maker [flatpak] io.github.marcopcabrera.HiFiDvdMaker
+  flatpak install --user flathub io.github.marcopcabrera.HiFiDvdMaker
+
+SSH Pilot [flatpak] io.github.mfat.sshpilot
+  flatpak install --user flathub io.github.mfat.sshpilot
+
+Diffuse [flatpak] io.github.mightycreak.Diffuse
+  flatpak install --user flathub io.github.mightycreak.Diffuse
+
+Moose [flatpak] io.github.moooossee.Moose
+  flatpak install --user flathub io.github.moooossee.Moose
+
+Vaults [flatpak] io.github.mpobaschnig.Vaults
+  flatpak install --user flathub io.github.mpobaschnig.Vaults
+
+ASCII 绘画 [flatpak] io.github.nokse22.asciidraw
+  flatpak install --user flathub io.github.nokse22.asciidraw
+
+High Tide [flatpak] io.github.nokse22.high-tide
+  flatpak install --user flathub io.github.nokse22.high-tide
+
+Inspector [flatpak] io.github.nokse22.inspector.desktop
+  flatpak install --user flathub io.github.nokse22.inspector.desktop
+
+Keycord [flatpak] io.github.noobping.keycord
+  flatpak install --user flathub io.github.noobping.keycord
+
+Packet [flatpak] io.github.nozwock.Packet
+  flatpak install --user flathub io.github.nozwock.Packet
+
+OpenLF2 [flatpak] io.github.openlf2.OpenLF2
+  flatpak install --user flathub io.github.openlf2.OpenLF2
+
+Pantheon 优化 [flatpak] io.github.pantheon_tweaks.pantheon-tweaks
+  flatpak install --user flathub io.github.pantheon_tweaks.pantheon-tweaks
+
+SysD 管理器 [flatpak] io.github.plrigaux.sysd-manager
+  flatpak install --user flathub io.github.plrigaux.sysd-manager
+
+Pragha音乐播放器 [flatpak] io.github.pragha_music_player.pragha
+  flatpak install --user flathub io.github.pragha_music_player.pragha
+
+剪切板服务 [flatpak] io.github.q962.ClipboardServer
+  flatpak install --user flathub io.github.q962.ClipboardServer
+
+图窗 [flatpak] io.github.q962.PictureWindow
+  flatpak install --user flathub io.github.q962.PictureWindow
+
+YesPlayMusic [flatpak] io.github.qier222.YesPlayMusic
+  flatpak install --user flathub io.github.qier222.YesPlayMusic
+
+Ex Falso [flatpak] io.github.quodlibet.ExFalso
+  flatpak install --user flathub io.github.quodlibet.ExFalso
+
+Quod Libet [flatpak] io.github.quodlibet.QuodLibet
+  flatpak install --user flathub io.github.quodlibet.QuodLibet
+
+Newelle [flatpak] io.github.qwersyk.Newelle
+  flatpak install --user flathub io.github.qwersyk.Newelle
+
+GTasks [flatpak] io.github.rafatosta.gtasks
+  flatpak install --user flathub io.github.rafatosta.gtasks
+
+GDM 设置 [flatpak] io.github.realmazharhussain.GdmSettings
+  flatpak install --user flathub io.github.realmazharhussain.GdmSettings
+
+击鼓器 [flatpak] io.github.revisto.drum-machine
+  flatpak install --user flathub io.github.revisto.drum-machine
+
+Breathing [flatpak] io.github.seadve.Breathing
+  flatpak install --user flathub io.github.seadve.Breathing
+
+Kooha [flatpak] io.github.seadve.Kooha
+  flatpak install --user flathub io.github.seadve.Kooha
+
+Mousai [flatpak] io.github.seadve.Mousai
+  flatpak install --user flathub io.github.seadve.Mousai
+
+数独 [flatpak] io.github.sepehr_rs.Sudoku
+  flatpak install --user flathub io.github.sepehr_rs.Sudoku
+
+Rewaita [flatpak] io.github.swordpuffin.rewaita
+  flatpak install --user flathub io.github.swordpuffin.rewaita
+
+EasyKiConverter [flatpak] io.github.tangsangsimida.easykiconverter
+  flatpak install --user flathub io.github.tangsangsimida.easykiconverter
+
+Parla [flatpak] io.github.trufae.Parla
+  flatpak install --user flathub io.github.trufae.Parla
+
+Save Desktop [flatpak] io.github.vikdevelop.SaveDesktop
+  flatpak install --user flathub io.github.vikdevelop.SaveDesktop
+
+思绪思维导图 [flatpak] io.github.wanglin2.mind-map
+  flatpak install --user flathub io.github.wanglin2.mind-map
+
+Constrict [flatpak] io.github.wartybix.Constrict
+  flatpak install --user flathub io.github.wartybix.Constrict
+
+Webcamoid [flatpak] io.github.webcamoid.Webcamoid
+  flatpak install --user flathub io.github.webcamoid.Webcamoid
+
+SerialTest [flatpak] io.github.wh201906.serialtest
+  flatpak install --user flathub io.github.wh201906.serialtest
+
+Open Orpheus [flatpak] io.github.yucling.open-orpheus
+  flatpak install --user flathub io.github.yucling.open-orpheus
+
+哈希 [flatpak] io.github.zefr0x.hashes
+  flatpak install --user flathub io.github.zefr0x.hashes
+
+Goodvibes [flatpak] io.gitlab.Goodvibes
+  flatpak install --user flathub io.gitlab.Goodvibes
+
+Daikhan [flatpak] io.gitlab.daikhan.stable
+  flatpak install --user flathub io.gitlab.daikhan.stable
+
+Metadata Cleaner [flatpak] io.gitlab.metadatacleaner.metadatacleaner
+  flatpak install --user flathub io.gitlab.metadatacleaner.metadatacleaner
+
+Newsflash [flatpak] io.gitlab.news_flash.NewsFlash
+  flatpak install --user flathub io.gitlab.news_flash.NewsFlash
+
+mGBA [flatpak] io.mgba.mGBA
+  flatpak install --user flathub io.mgba.mGBA
+
+OpenRCT2 [flatpak] io.openrct2.OpenRCT2
+  flatpak install --user flathub io.openrct2.OpenRCT2
+
+Gaupol [flatpak] io.otsaloma.gaupol.desktop
+  flatpak install --user flathub io.otsaloma.gaupol.desktop
+
+NFO Viewer [flatpak] io.otsaloma.nfoview.desktop
+  flatpak install --user flathub io.otsaloma.nfoview.desktop
+
+Meron [flatpak] jp.nonbili.meron
+  flatpak install --user flathub jp.nonbili.meron
+
+ReText [flatpak] me.mitya57.ReText
+  flatpak install --user flathub me.mitya57.ReText
+
+Actioneer [flatpak] me.spaceinbox.actioneer
+  flatpak install --user flathub me.spaceinbox.actioneer
+
+Swifty Notes [flatpak] me.spaceinbox.swiftynotes
+  flatpak install --user flathub me.spaceinbox.swiftynotes
+
+Tsukimi [flatpak] moe.tsuna.tsukimi
+  flatpak install --user flathub moe.tsuna.tsukimi
+
+Pineapple Notepad [flatpak] net.blumia.pineapple-notepad
+  flatpak install --user flathub net.blumia.pineapple-notepad
+
+菠萝看图 [flatpak] net.blumia.pineapple-pictures
+  flatpak install --user flathub net.blumia.pineapple-pictures
+
+菠萝Steam录制导出工具 [flatpak] net.blumia.pineapple-steam-recording-exporter
+  flatpak install --user flathub net.blumia.pineapple-steam-recording-exporter
+
+Frigoligo [flatpak] net.casimirlab.frigoligo
+  flatpak install --user flathub net.casimirlab.frigoligo
+
+Web 应用 [flatpak] net.codelogistics.webapps
+  flatpak install --user flathub net.codelogistics.webapps
+
+Convey [flatpak] net.donnybeelo.Convey
+  flatpak install --user flathub net.donnybeelo.Convey
+
+通配符 [flatpak] net.ffkkinos.Wildcard
+  flatpak install --user flathub net.ffkkinos.Wildcard
+
+Jami [flatpak] net.jami.Jami
+  flatpak install --user flathub net.jami.Jami
+
+秋霜玉（引擎） [flatpak] net.nmlgc.rec98.sh01
+  flatpak install --user flathub net.nmlgc.rec98.sh01
+
+OpenHabitTracker [flatpak] net.openhabittracker.OpenHabitTracker
+  flatpak install --user flathub net.openhabittracker.OpenHabitTracker
+
+Liferea [flatpak] net.sourceforge.liferea
+  flatpak install --user flathub net.sourceforge.liferea
+
+Typesetter [flatpak] net.trowell.typesetter
+  flatpak install --user flathub net.trowell.typesetter
+
+Aegisub [flatpak] org.aegisub.Aegisub
+  flatpak install --user flathub org.aegisub.Aegisub
+
+Ardour [flatpak] org.ardour.Ardour
+  flatpak install --user flathub org.ardour.Ardour
+
+Enroll 指纹 [flatpak] org.cosmic_utils.enroll
+  flatpak install --user flathub org.cosmic_utils.enroll
+
+Setzer [flatpak] org.cvfosammmm.Setzer
+  flatpak install --user flathub org.cvfosammmm.Setzer
+
+Denemo [flatpak] org.denemo.Denemo
+  flatpak install --user flathub org.denemo.Denemo
+
+Deskflow [flatpak] org.deskflow.deskflow
+  flatpak install --user flathub org.deskflow.deskflow
+
+Entangle 相机控 [flatpak] org.entangle_photo.Manager
+  flatpak install --user flathub org.entangle_photo.Manager
+
+Tremotesf [flatpak] org.equeim.Tremotesf
+  flatpak install --user flathub org.equeim.Tremotesf
+
+Exaile [flatpak] org.exaile.Exaile
+  flatpak install --user flathub org.exaile.Exaile
+
+Fedora Media Writer [flatpak] org.fedoraproject.MediaWriter.desktop
+  flatpak install --user flathub org.fedoraproject.MediaWriter.desktop
+
+FontForge [flatpak] org.fontforge.FontForge
+  flatpak install --user flathub org.fontforge.FontForge
+
+Bustle [flatpak] org.freedesktop.Bustle
+  flatpak install --user flathub org.freedesktop.Bustle
+
+Piper [flatpak] org.freedesktop.Piper
+  flatpak install --user flathub org.freedesktop.Piper
+
+Gajim [flatpak] org.gajim.Gajim
+  flatpak install --user flathub org.gajim.Gajim
+
+Boxes [flatpak] org.gnome.Boxes.desktop
+  flatpak install --user flathub org.gnome.Boxes.desktop
+
+Brasero [flatpak] org.gnome.Brasero
+  flatpak install --user flathub org.gnome.Brasero
+
+休息定时器 [flatpak] org.gnome.BreakTimer
+  flatpak install --user flathub org.gnome.BreakTimer
+
+通话 [flatpak] org.gnome.Calls
+  flatpak install --user flathub org.gnome.Calls
+
+字符 [flatpak] org.gnome.Characters
+  flatpak install --user flathub org.gnome.Characters
+
+GNOME 国际象棋 [flatpak] org.gnome.Chess
+  flatpak install --user flathub org.gnome.Chess
+
+配置查看器 [flatpak] org.gnome.ColorViewer.desktop
+  flatpak install --user flathub org.gnome.ColorViewer.desktop
+
+连接 [flatpak] org.gnome.Connections
+  flatpak install --user flathub org.gnome.Connections
+
+填字谜编辑器 [flatpak] org.gnome.Crosswords.Editor
+  flatpak install --user flathub org.gnome.Crosswords.Editor
+
+填字谜 [flatpak] org.gnome.Crosswords
+  flatpak install --user flathub org.gnome.Crosswords
+
+Déjà Dup 备份 [flatpak] org.gnome.DejaDup
+  flatpak install --user flathub org.gnome.DejaDup
+
+EasyTAG 音訊標籤編輯器 [flatpak] org.gnome.EasyTAG
+  flatpak install --user flathub org.gnome.EasyTAG
+
+浏览器 [flatpak] org.gnome.Epiphany
+  flatpak install --user flathub org.gnome.Epiphany
+
+Evolution [flatpak] org.gnome.Evolution.desktop
+  flatpak install --user flathub org.gnome.Evolution.desktop
+
+扩展 [flatpak] org.gnome.Extensions
+  flatpak install --user flathub org.gnome.Extensions
+
+文件压缩器 [flatpak] org.gnome.FileRoller
+  flatpak install --user flathub org.gnome.FileRoller
+
+四子连线 [flatpak] org.gnome.Four-in-a-row
+  flatpak install --user flathub org.gnome.Four-in-a-row
+
+Fractal [flatpak] org.gnome.Fractal
+  flatpak install --user flathub org.gnome.Fractal
+
+GHex [flatpak] org.gnome.GHex
+  flatpak install --user flathub org.gnome.GHex
+
+Geary [flatpak] org.gnome.Geary
+  flatpak install --user flathub org.gnome.Geary
+
+Gnote [flatpak] org.gnome.Gnote
+  flatpak install --user flathub org.gnome.Gnote
+
+翻译编辑器 [flatpak] org.gnome.Gtranslator
+  flatpak install --user flathub org.gnome.Gtranslator
+
+数壹 [flatpak] org.gnome.Hitori
+  flatpak install --user flathub org.gnome.Hitori
+
+GNOME 华容道 [flatpak] org.gnome.Klotski
+  flatpak install --user flathub org.gnome.Klotski
+
+关灯 [flatpak] org.gnome.LightsOff
+  flatpak install --user flathub org.gnome.LightsOff
+
+Lollypop [flatpak] org.gnome.Lollypop
+  flatpak install --user flathub org.gnome.Lollypop
+
+对对碰 [flatpak] org.gnome.Mahjongg
+  flatpak install --user flathub org.gnome.Mahjongg
+
+手册 [flatpak] org.gnome.Manuals
+  flatpak install --user flathub org.gnome.Manuals
+
+地图 [flatpak] org.gnome.Maps
+  flatpak install --user flathub org.gnome.Maps
+
+扫雷 [flatpak] org.gnome.Mines
+  flatpak install --user flathub org.gnome.Mines
+
+音乐 [flatpak] org.gnome.Music
+  flatpak install --user flathub org.gnome.Music
+
+GNOME 网络显示器 [flatpak] org.gnome.NetworkDisplays.desktop
+  flatpak install --user flathub org.gnome.NetworkDisplays.desktop
+
+贪食蛇 [flatpak] org.gnome.Nibbles
+  flatpak install --user flathub org.gnome.Nibbles
+
+便笺 [flatpak] org.gnome.Notes
+  flatpak install --user flathub org.gnome.Notes
+
+OCRFeeder [flatpak] org.gnome.OCRFeeder
+  flatpak install --user flathub org.gnome.OCRFeeder
+
+办公跑者 [flatpak] org.gnome.OfficeRunner.desktop
+  flatpak install --user flathub org.gnome.OfficeRunner.desktop
+
+播客 [flatpak] org.gnome.Podcasts
+  flatpak install --user flathub org.gnome.Podcasts
+
+Polari [flatpak] org.gnome.Polari.desktop
+  flatpak install --user flathub org.gnome.Polari.desktop
+
+GNOME 电源统计 [flatpak] org.gnome.PowerStats.desktop
+  flatpak install --user flathub org.gnome.PowerStats.desktop
+
+俄罗斯方块 [flatpak] org.gnome.Quadrapassel
+  flatpak install --user flathub org.gnome.Quadrapassel
+
+黑白棋 [flatpak] org.gnome.Reversi
+  flatpak install --user flathub org.gnome.Reversi
+
+Rhythmbox [flatpak] org.gnome.Rhythmbox3.desktop
+  flatpak install --user flathub org.gnome.Rhythmbox3.desktop
+
+机器人 [flatpak] org.gnome.Robots
+  flatpak install --user flathub org.gnome.Robots
+
+番茄闹钟 [flatpak] org.gnome.Solanum
+  flatpak install --user flathub org.gnome.Solanum
+
+音乐榨汁机 [flatpak] org.gnome.SoundJuicer.desktop
+  flatpak install --user flathub org.gnome.SoundJuicer.desktop
+
+录音机 [flatpak] org.gnome.SoundRecorder.desktop
+  flatpak install --user flathub org.gnome.SoundRecorder.desktop
+
+GNOME 数独 [flatpak] org.gnome.Sudoku
+  flatpak install --user flathub org.gnome.Sudoku
+
+消色块 [flatpak] org.gnome.SwellFoop
+  flatpak install --user flathub org.gnome.SwellFoop
+
+掷骰子 [flatpak] org.gnome.Tali
+  flatpak install --user flathub org.gnome.Tali
+
+GNOME 推盘 [flatpak] org.gnome.Taquin
+  flatpak install --user flathub org.gnome.Taquin
+
+四邻 [flatpak] org.gnome.Tetravex
+  flatpak install --user flathub org.gnome.Tetravex
+
+Endeavour [flatpak] org.gnome.Todo
+  flatpak install --user flathub org.gnome.Todo
+
+视频 [flatpak] org.gnome.Totem.desktop
+  flatpak install --user flathub org.gnome.Totem.desktop
+
+2048 [flatpak] org.gnome.TwentyFortyEight
+  flatpak install --user flathub org.gnome.TwentyFortyEight
+
+天气 [flatpak] org.gnome.Weather
+  flatpak install --user flathub org.gnome.Weather
+
+引文 [flatpak] org.gnome.World.Citations
+  flatpak install --user flathub org.gnome.World.Citations
+
+Iotas [flatpak] org.gnome.World.Iotas
+  flatpak install --user flathub org.gnome.World.Iotas
+
+Pika 备份 [flatpak] org.gnome.World.PikaBackup
+  flatpak install --user flathub org.gnome.World.PikaBackup
+
+秘密 [flatpak] org.gnome.World.Secrets
+  flatpak install --user flathub org.gnome.World.Secrets
+
+原子结合 [flatpak] org.gnome.atomix
+  flatpak install --user flathub org.gnome.atomix
+
+时钟 [flatpak] org.gnome.clocks
+  flatpak install --user flathub org.gnome.clocks
+
+应用图标预览器 [flatpak] org.gnome.design.AppIconPreview
+  flatpak install --user flathub org.gnome.design.AppIconPreview
+
+对比度 [flatpak] org.gnome.design.Contrast
+  flatpak install --user flathub org.gnome.design.Contrast
+
+徽章 [flatpak] org.gnome.design.Emblem
+  flatpak install --user flathub org.gnome.design.Emblem
+
+图标库 [flatpak] org.gnome.design.IconLibrary
+  flatpak install --user flathub org.gnome.design.IconLibrary
+
+乱数假文 [flatpak] org.gnome.design.Lorem
+  flatpak install --user flathub org.gnome.design.Lorem
+
+调色板 [flatpak] org.gnome.design.Palette
+  flatpak install --user flathub org.gnome.design.Palette
+
+符号图标预览 [flatpak] org.gnome.design.SymbolicPreview
+  flatpak install --user flathub org.gnome.design.SymbolicPreview
+
+排版印刷 [flatpak] org.gnome.design.Typography
+  flatpak install --user flathub org.gnome.design.Typography
+
+D-Spy [flatpak] org.gnome.dspy
+  flatpak install --user flathub org.gnome.dspy
+
+GNOME 之眼 [flatpak] org.gnome.eog
+  flatpak install --user flathub org.gnome.eog
+
+连珠消球 [flatpak] org.gnome.five-or-more
+  flatpak install --user flathub org.gnome.five-or-more
+
+字体 [flatpak] org.gnome.font-viewer
+  flatpak install --user flathub org.gnome.font-viewer
+
+frogr [flatpak] org.gnome.frogr
+  flatpak install --user flathub org.gnome.frogr
+
+缩略图 [flatpak] org.gnome.gThumb
+  flatpak install --user flathub org.gnome.gThumb
+
+gedit [flatpak] org.gnome.gedit.desktop
+  flatpak install --user flathub org.gnome.gedit.desktop
+
+gitg [flatpak] org.gnome.gitg
+  flatpak install --user flathub org.gnome.gitg
+
+Era [flatpak] org.gnome.gitlab.TitouanReal.Era
+  flatpak install --user flathub org.gnome.gitlab.TitouanReal.Era
+
+识别 [flatpak] org.gnome.gitlab.YaLTeR.Identity
+  flatpak install --user flathub org.gnome.gitlab.YaLTeR.Identity
+
+纸牌接龙 [flatpak] org.gnome.gitlab.wwarner.Solitaire
+  flatpak install --user flathub org.gnome.gitlab.wwarner.Solitaire
+
+gLabels [flatpak] org.gnome.glabels-3
+  flatpak install --user flathub org.gnome.glabels-3
+
+moserial [flatpak] org.gnome.moserial
+  flatpak install --user flathub org.gnome.moserial
+
+密码和密钥 [flatpak] org.gnome.seahorse.Application
+  flatpak install --user flathub org.gnome.seahorse.Application
+
+GNU PSPP [flatpak] org.gnu.pspp
+  flatpak install --user flathub org.gnu.pspp
+
+GnuCash [flatpak] org.gnucash.GnuCash
+  flatpak install --user flathub org.gnucash.GnuCash
+
+Connectagram [flatpak] org.gottcode.Connectagram
+  flatpak install --user flathub org.gottcode.Connectagram
+
+CuteMaze [flatpak] org.gottcode.CuteMaze
+  flatpak install --user flathub org.gottcode.CuteMaze
+
+FocusWriter [flatpak] org.gottcode.FocusWriter
+  flatpak install --user flathub org.gottcode.FocusWriter
+
+Gottet [flatpak] org.gottcode.Gottet
+  flatpak install --user flathub org.gottcode.Gottet
+
+Hexalate [flatpak] org.gottcode.Hexalate
+  flatpak install --user flathub org.gottcode.Hexalate
+
+Peg-E [flatpak] org.gottcode.Peg-E
+  flatpak install --user flathub org.gottcode.Peg-E
+
+Simsu [flatpak] org.gottcode.Simsu
+  flatpak install --user flathub org.gottcode.Simsu
+
+Tetzle [flatpak] org.gottcode.Tetzle
+  flatpak install --user flathub org.gottcode.Tetzle
+
+Gramps [flatpak] org.gramps_project.Gramps
+  flatpak install --user flathub org.gramps_project.Gramps
+
+Grisbi [flatpak] org.grisbi.Grisbi
+  flatpak install --user flathub org.grisbi.Grisbi
+
+字体下载器 [flatpak] org.gustavoperedo.FontDownloader
+  flatpak install --user flathub org.gustavoperedo.FontDownloader
+
+Crow Translate [flatpak] org.kde.CrowTranslate
+  flatpak install --user flathub org.kde.CrowTranslate
+
+符号编辑器 [flatpak] org.kde.SymbolEditor.desktop
+  flatpak install --user flathub org.kde.SymbolEditor.desktop
+
+Akregator [flatpak] org.kde.akregator
+  flatpak install --user flathub org.kde.akregator
+
+Alligator [flatpak] org.kde.alligator
+  flatpak install --user flathub org.kde.alligator
+
+Amarok [flatpak] org.kde.amarok
+  flatpak install --user flathub org.kde.amarok
+
+Angelfish [flatpak] org.kde.angelfish
+  flatpak install --user flathub org.kde.angelfish
+
+Arianna [flatpak] org.kde.arianna
+  flatpak install --user flathub org.kde.arianna
+
+Ark 压缩文件管理工具 [flatpak] org.kde.ark.desktop
+  flatpak install --user flathub org.kde.ark.desktop
+
+Artikulate [flatpak] org.kde.artikulate.desktop
+  flatpak install --user flathub org.kde.artikulate.desktop
+
+Atlantik [flatpak] org.kde.atlantik
+  flatpak install --user flathub org.kde.atlantik
+
+Audex [flatpak] org.kde.audex
+  flatpak install --user flathub org.kde.audex
+
+AudioTube [flatpak] org.kde.audiotube
+  flatpak install --user flathub org.kde.audiotube
+
+Blinken [flatpak] org.kde.blinken.desktop
+  flatpak install --user flathub org.kde.blinken.desktop
+
+Bomber [flatpak] org.kde.bomber
+  flatpak install --user flathub org.kde.bomber
+
+Bovo [flatpak] org.kde.bovo
+  flatpak install --user flathub org.kde.bovo
+
+Calindori [flatpak] org.kde.calindori
+  flatpak install --user flathub org.kde.calindori
+
+Calligra [flatpak] org.kde.calligra
+  flatpak install --user flathub org.kde.calligra
+
+Cantor [flatpak] org.kde.cantor.desktop
+  flatpak install --user flathub org.kde.cantor.desktop
+
+Chessament [flatpak] org.kde.chessament
+  flatpak install --user flathub org.kde.chessament
+
+digiKam [flatpak] org.kde.digikam.desktop
+  flatpak install --user flathub org.kde.digikam.desktop
+
+Dolphin 文件管理器 [flatpak] org.kde.dolphin.desktop
+  flatpak install --user flathub org.kde.dolphin.desktop
+
+Dragon Player 视频播放器 [flatpak] org.kde.dragonplayer
+  flatpak install --user flathub org.kde.dragonplayer
+
+Drawy [flatpak] org.kde.drawy
+  flatpak install --user flathub org.kde.drawy
+
+Elisa 音乐播放器 [flatpak] org.kde.elisa.desktop
+  flatpak install --user flathub org.kde.elisa.desktop
+
+Falkon 浏览器 [flatpak] org.kde.falkon.desktop
+  flatpak install --user flathub org.kde.falkon.desktop
+
+Filelight 磁盘占用查看器 [flatpak] org.kde.filelight.desktop
+  flatpak install --user flathub org.kde.filelight.desktop
+
+Francis 番茄计时器 [flatpak] org.kde.francis
+  flatpak install --user flathub org.kde.francis
+
+ghostwriter [flatpak] org.kde.ghostwriter.desktop
+  flatpak install --user flathub org.kde.ghostwriter.desktop
+
+Glaxnimate [flatpak] org.kde.glaxnimate
+  flatpak install --user flathub org.kde.glaxnimate
+
+Granatier [flatpak] org.kde.granatier
+  flatpak install --user flathub org.kde.granatier
+
+Gwenview 图像查看器 [flatpak] org.kde.gwenview.desktop
+  flatpak install --user flathub org.kde.gwenview.desktop
+
+Hana 视频缩略图生成器 [flatpak] org.kde.hana
+  flatpak install --user flathub org.kde.hana
+
+图标浏览器 [flatpak] org.kde.iconexplorer
+  flatpak install --user flathub org.kde.iconexplorer
+
+Index [flatpak] org.kde.index
+  flatpak install --user flathub org.kde.index
+
+ISO 镜像文件写入器 [flatpak] org.kde.isoimagewriter.desktop
+  flatpak install --user flathub org.kde.isoimagewriter.desktop
+
+KDE Itinerary [flatpak] org.kde.itinerary
+  flatpak install --user flathub org.kde.itinerary
+
+JuK [flatpak] org.kde.juk.desktop
+  flatpak install --user flathub org.kde.juk.desktop
+
+Kaffeine [flatpak] org.kde.kaffeine.desktop
+  flatpak install --user flathub org.kde.kaffeine.desktop
+
+KAlgebra [flatpak] org.kde.kalgebra
+  flatpak install --user flathub org.kde.kalgebra
+
+计算器 [flatpak] org.kde.kalk
+  flatpak install --user flathub org.kde.kalk
+
+Kalm [flatpak] org.kde.kalm
+  flatpak install --user flathub org.kde.kalm
+
+Kalzium [flatpak] org.kde.kalzium.desktop
+  flatpak install --user flathub org.kde.kalzium.desktop
+
+Kamoso 摄像头 [flatpak] org.kde.kamoso
+  flatpak install --user flathub org.kde.kamoso
+
+Kanagram [flatpak] org.kde.kanagram.desktop
+  flatpak install --user flathub org.kde.kanagram.desktop
+
+Kapman [flatpak] org.kde.kapman
+  flatpak install --user flathub org.kde.kapman
+
+Kasts [flatpak] org.kde.kasts
+  flatpak install --user flathub org.kde.kasts
+
+Kate 文本编辑器 [flatpak] org.kde.kate.desktop
+  flatpak install --user flathub org.kde.kate.desktop
+
+KAtomic [flatpak] org.kde.katomic
+  flatpak install --user flathub org.kde.katomic
+
+KBackup [flatpak] org.kde.kbackup
+  flatpak install --user flathub org.kde.kbackup
+
+KBibTeX [flatpak] org.kde.kbibtex.desktop
+  flatpak install --user flathub org.kde.kbibtex.desktop
+
+KBlackbox [flatpak] org.kde.kblackbox
+  flatpak install --user flathub org.kde.kblackbox
+
+KBlocks [flatpak] org.kde.kblocks
+  flatpak install --user flathub org.kde.kblocks
+
+KBounce [flatpak] org.kde.kbounce
+  flatpak install --user flathub org.kde.kbounce
+
+KBreakOut [flatpak] org.kde.kbreakout
+  flatpak install --user flathub org.kde.kbreakout
+
+KBruch [flatpak] org.kde.kbruch.desktop
+  flatpak install --user flathub org.kde.kbruch.desktop
+
+KCachegrind [flatpak] org.kde.kcachegrind.desktop
+  flatpak install --user flathub org.kde.kcachegrind.desktop
+
+KCalc 计算器 [flatpak] org.kde.kcalc.desktop
+  flatpak install --user flathub org.kde.kcalc.desktop
+
+KCharSelect 字符选择器 [flatpak] org.kde.kcharselect
+  flatpak install --user flathub org.kde.kcharselect
+
+时钟 [flatpak] org.kde.kclock
+  flatpak install --user flathub org.kde.kclock
+
+KColorChooser 颜色选择工具 [flatpak] org.kde.kcolorchooser.desktop
+  flatpak install --user flathub org.kde.kcolorchooser.desktop
+
+Kdenlive [flatpak] org.kde.kdenlive.desktop
+  flatpak install --user flathub org.kde.kdenlive.desktop
+
+KDevelop [flatpak] org.kde.kdevelop.desktop
+  flatpak install --user flathub org.kde.kdevelop.desktop
+
+KDiskFree 磁盘占用查看器 [flatpak] org.kde.kdf
+  flatpak install --user flathub org.kde.kdf
+
+KDiamond [flatpak] org.kde.kdiamond
+  flatpak install --user flathub org.kde.kdiamond
+
+KDiff3 [flatpak] org.kde.kdiff3.desktop
+  flatpak install --user flathub org.kde.kdiff3.desktop
+
+KeepSecret 密码管理器 [flatpak] org.kde.keepsecret
+  flatpak install --user flathub org.kde.keepsecret
+
+Keysmith [flatpak] org.kde.keysmith
+  flatpak install --user flathub org.kde.keysmith
+
+KFind 文件查找工具 [flatpak] org.kde.kfind
+  flatpak install --user flathub org.kde.kfind
+
+KFourInLine [flatpak] org.kde.kfourinline
+  flatpak install --user flathub org.kde.kfourinline
+
+KGeography [flatpak] org.kde.kgeography.desktop
+  flatpak install --user flathub org.kde.kgeography.desktop
+
+KGeoTag [flatpak] org.kde.kgeotag
+  flatpak install --user flathub org.kde.kgeotag
+
+KGet [flatpak] org.kde.kget
+  flatpak install --user flathub org.kde.kget
+
+KGoldrunner [flatpak] org.kde.kgoldrunner
+  flatpak install --user flathub org.kde.kgoldrunner
+
+KGraphViewer [flatpak] org.kde.kgraphviewer.desktop
+  flatpak install --user flathub org.kde.kgraphviewer.desktop
+
+KHangMan [flatpak] org.kde.khangman.desktop
+  flatpak install --user flathub org.kde.khangman.desktop
+
+Kid3 [flatpak] org.kde.kid3
+  flatpak install --user flathub org.kde.kid3
+
+Kig [flatpak] org.kde.kig.desktop
+  flatpak install --user flathub org.kde.kig.desktop
+
+Kigo [flatpak] org.kde.kigo
+  flatpak install --user flathub org.kde.kigo
+
+Kile [flatpak] org.kde.kile
+  flatpak install --user flathub org.kde.kile
+
+Killbots [flatpak] org.kde.killbots
+  flatpak install --user flathub org.kde.killbots
+
+KImageMapEditor [flatpak] org.kde.kimagemapeditor.desktop
+  flatpak install --user flathub org.kde.kimagemapeditor.desktop
+
+Kiriki [flatpak] org.kde.kiriki
+  flatpak install --user flathub org.kde.kiriki
+
+Kiten [flatpak] org.kde.kiten.desktop
+  flatpak install --user flathub org.kde.kiten.desktop
+
+Journald 浏览器 [flatpak] org.kde.kjournaldbrowser
+  flatpak install --user flathub org.kde.kjournaldbrowser
+
+KJumpingCube [flatpak] org.kde.kjumpingcube
+  flatpak install --user flathub org.kde.kjumpingcube
+
+Kleopatra [flatpak] org.kde.kleopatra
+  flatpak install --user flathub org.kde.kleopatra
+
+KLettres [flatpak] org.kde.klettres.desktop
+  flatpak install --user flathub org.kde.klettres.desktop
+
+KleverNotes [flatpak] org.kde.klevernotes
+  flatpak install --user flathub org.kde.klevernotes
+
+Klickety [flatpak] org.kde.klickety
+  flatpak install --user flathub org.kde.klickety
+
+Kolor Lines [flatpak] org.kde.klines
+  flatpak install --user flathub org.kde.klines
+
+KMahjongg [flatpak] org.kde.kmahjongg
+  flatpak install --user flathub org.kde.kmahjongg
+
+KMines [flatpak] org.kde.kmines
+  flatpak install --user flathub org.kde.kmines
+
+KmPlot [flatpak] org.kde.kmplot.desktop
+  flatpak install --user flathub org.kde.kmplot.desktop
+
+KMyMoney [flatpak] org.kde.kmymoney.desktop
+  flatpak install --user flathub org.kde.kmymoney.desktop
+
+Naval Battle [flatpak] org.kde.knavalbattle
+  flatpak install --user flathub org.kde.knavalbattle
+
+KNetWalk [flatpak] org.kde.knetwalk
+  flatpak install --user flathub org.kde.knetwalk
+
+KNights [flatpak] org.kde.knights
+  flatpak install --user flathub org.kde.knights
+
+Kodaskanna [flatpak] org.kde.kodaskanna
+  flatpak install --user flathub org.kde.kodaskanna
+
+Koko [flatpak] org.kde.koko.desktop
+  flatpak install --user flathub org.kde.koko.desktop
+
+Kolf [flatpak] org.kde.kolf
+  flatpak install --user flathub org.kde.kolf
+
+Kollision [flatpak] org.kde.kollision
+  flatpak install --user flathub org.kde.kollision
+
+KolourPaint 画图工具 [flatpak] org.kde.kolourpaint.desktop
+  flatpak install --user flathub org.kde.kolourpaint.desktop
+
+Kommit [flatpak] org.kde.kommit.desktop
+  flatpak install --user flathub org.kde.kommit.desktop
+
+KomoDo [flatpak] org.kde.komodo
+  flatpak install --user flathub org.kde.komodo
+
+Kompare [flatpak] org.kde.kompare.desktop
+  flatpak install --user flathub org.kde.kompare.desktop
+
+Kongress [flatpak] org.kde.kongress.desktop
+  flatpak install --user flathub org.kde.kongress.desktop
+
+Konquest [flatpak] org.kde.konquest
+  flatpak install --user flathub org.kde.konquest
+
+Konsole 命令行终端 [flatpak] org.kde.konsole.desktop
+  flatpak install --user flathub org.kde.konsole.desktop
+
+Kontact [flatpak] org.kde.kontact
+  flatpak install --user flathub org.kde.kontact
+
+Kontrast [flatpak] org.kde.kontrast
+  flatpak install --user flathub org.kde.kontrast
+
+Konversation [flatpak] org.kde.konversation.desktop
+  flatpak install --user flathub org.kde.konversation.desktop
+
+KPhotoAlbum [flatpak] org.kde.kphotoalbum
+  flatpak install --user flathub org.kde.kphotoalbum
+
+KRDC [flatpak] org.kde.krdc.desktop
+  flatpak install --user flathub org.kde.krdc.desktop
+
+录音机 [flatpak] org.kde.krecorder
+  flatpak install --user flathub org.kde.krecorder
+
+Krename [flatpak] org.kde.krename
+  flatpak install --user flathub org.kde.krename
+
+KReversi [flatpak] org.kde.kreversi
+  flatpak install --user flathub org.kde.kreversi
+
+Kronometer 计时器 [flatpak] org.kde.kronometer
+  flatpak install --user flathub org.kde.kronometer
+
+KRuler 屏幕标尺 [flatpak] org.kde.kruler.desktop
+  flatpak install --user flathub org.kde.kruler.desktop
+
+KShisen [flatpak] org.kde.kshisen
+  flatpak install --user flathub org.kde.kshisen
+
+KsirK [flatpak] org.kde.ksirk
+  flatpak install --user flathub org.kde.ksirk
+
+KSnakeDuel [flatpak] org.kde.ksnakeduel
+  flatpak install --user flathub org.kde.ksnakeduel
+
+KSquares [flatpak] org.kde.ksquares
+  flatpak install --user flathub org.kde.ksquares
+
+KStars [flatpak] org.kde.kstars.desktop
+  flatpak install --user flathub org.kde.kstars.desktop
+
+KSudoku [flatpak] org.kde.ksudoku
+  flatpak install --user flathub org.kde.ksudoku
+
+KTeaTime [flatpak] org.kde.kteatime.desktop
+  flatpak install --user flathub org.kde.kteatime.desktop
+
+KTimeTracker [flatpak] org.kde.ktimetracker
+  flatpak install --user flathub org.kde.ktimetracker
+
+KTorrent [flatpak] org.kde.ktorrent.desktop
+  flatpak install --user flathub org.kde.ktorrent.desktop
+
+KTouch [flatpak] org.kde.ktouch.desktop
+  flatpak install --user flathub org.kde.ktouch.desktop
+
+KTrip [flatpak] org.kde.ktrip
+  flatpak install --user flathub org.kde.ktrip
+
+KTuberling [flatpak] org.kde.ktuberling
+  flatpak install --user flathub org.kde.ktuberling
+
+KTurtle [flatpak] org.kde.kturtle.desktop
+  flatpak install --user flathub org.kde.kturtle.desktop
+
+Kubrick [flatpak] org.kde.kubrick
+  flatpak install --user flathub org.kde.kubrick
+
+KUIViewer [flatpak] org.kde.kuiviewer
+  flatpak install --user flathub org.kde.kuiviewer
+
+KWalletManager 密码库管理器 [flatpak] org.kde.kwalletmanager
+  flatpak install --user flathub org.kde.kwalletmanager
+
+Kwave [flatpak] org.kde.kwave
+  flatpak install --user flathub org.kde.kwave
+
+天气 [flatpak] org.kde.kweather
+  flatpak install --user flathub org.kde.kweather
+
+Kwi [flatpak] org.kde.kwi
+  flatpak install --user flathub org.kde.kwi
+
+單字測驗 [flatpak] org.kde.kwordquiz.desktop
+  flatpak install --user flathub org.kde.kwordquiz.desktop
+
+KWrite 记事本 [flatpak] org.kde.kwrite.desktop
+  flatpak install --user flathub org.kde.kwrite.desktop
+
+KXStitch [flatpak] org.kde.kxstitch
+  flatpak install --user flathub org.kde.kxstitch
+
+LabPlot [flatpak] org.kde.labplot
+  flatpak install --user flathub org.kde.labplot
+
+Lokalize [flatpak] org.kde.lokalize
+  flatpak install --user flathub org.kde.lokalize
+
+LSkat [flatpak] org.kde.lskat
+  flatpak install --user flathub org.kde.lskat
+
+Marble 虚拟地球仪 [flatpak] org.kde.marble.desktop
+  flatpak install --user flathub org.kde.marble.desktop
+
+Massif-Visualizer [flatpak] org.kde.massif-visualizer
+  flatpak install --user flathub org.kde.massif-visualizer
+
+Merkuro [flatpak] org.kde.merkuro
+  flatpak install --user flathub org.kde.merkuro
+
+Minuet [flatpak] org.kde.minuet.desktop
+  flatpak install --user flathub org.kde.minuet.desktop
+
+NeoChat [flatpak] org.kde.neochat
+  flatpak install --user flathub org.kde.neochat
+
+Okteta [flatpak] org.kde.okteta.desktop
+  flatpak install --user flathub org.kde.okteta.desktop
+
+Okular 文档查看器手机版 [flatpak] org.kde.okular.kirigami
+  flatpak install --user flathub org.kde.okular.kirigami
+
+Okular 文档查看器 [flatpak] org.kde.okular.desktop
+  flatpak install --user flathub org.kde.okular.desktop
+
+OptiImage 图像压缩工具 [flatpak] org.kde.optiimage
+  flatpak install --user flathub org.kde.optiimage
+
+Palapeli [flatpak] org.kde.palapeli
+  flatpak install --user flathub org.kde.palapeli
+
+Parley [flatpak] org.kde.parley.desktop
+  flatpak install --user flathub org.kde.parley.desktop
+
+Peruse [flatpak] org.kde.peruse.desktop
+  flatpak install --user flathub org.kde.peruse.desktop
+
+Picmi [flatpak] org.kde.picmi
+  flatpak install --user flathub org.kde.picmi
+
+Pix [flatpak] org.kde.pix.desktop
+  flatpak install --user flathub org.kde.pix.desktop
+
+PlasmaTube [flatpak] org.kde.plasmatube
+  flatpak install --user flathub org.kde.plasmatube
+
+QMLKonsole [flatpak] org.kde.qmlkonsole
+  flatpak install --user flathub org.kde.qmlkonsole
+
+Qrca [flatpak] org.kde.qrca
+  flatpak install --user flathub org.kde.qrca
+
+Rocs [flatpak] org.kde.rocs.desktop
+  flatpak install --user flathub org.kde.rocs.desktop
+
+Ruqola [flatpak] org.kde.ruqola
+  flatpak install --user flathub org.kde.ruqola
+
+Skanlite 扫描工具 [flatpak] org.kde.skanlite.desktop
+  flatpak install --user flathub org.kde.skanlite.desktop
+
+Skanpage 扫描工具 [flatpak] org.kde.skanpage.desktop
+  flatpak install --user flathub org.kde.skanpage.desktop
+
+Skrooge [flatpak] org.kde.skrooge
+  flatpak install --user flathub org.kde.skrooge
+
+Subtitle Composer [flatpak] org.kde.subtitlecomposer
+  flatpak install --user flathub org.kde.subtitlecomposer
+
+Tellico [flatpak] org.kde.tellico.desktop
+  flatpak install --user flathub org.kde.tellico.desktop
+
+Telly Skout [flatpak] org.kde.telly-skout
+  flatpak install --user flathub org.kde.telly-skout
+
+Tokodon [flatpak] org.kde.tokodon
+  flatpak install --user flathub org.kde.tokodon
+
+Umbrello [flatpak] org.kde.umbrello.desktop
+  flatpak install --user flathub org.kde.umbrello.desktop
+
+Vvave [flatpak] org.kde.vvave.desktop
+  flatpak install --user flathub org.kde.vvave.desktop
+
+Yakuake 下拉式终端 [flatpak] org.kde.yakuake.desktop
+  flatpak install --user flathub org.kde.yakuake.desktop
+
+KiCad [flatpak] org.kicad.KiCad
+  flatpak install --user flathub org.kicad.KiCad
+
+Hurry Curry! [flatpak] org.metamuffin.hurrycurry.client
+  flatpak install --user flathub org.metamuffin.hurrycurry.client
+
+MMEX资金经理 [flatpak] org.moneymanagerex.MMEX
+  flatpak install --user flathub org.moneymanagerex.MMEX
+
+Mozilla VPN [flatpak] org.mozilla.vpn
+  flatpak install --user flathub org.mozilla.vpn
+
+Nicotine+ [flatpak] org.nicotine_plus.Nicotine
+  flatpak install --user flathub org.nicotine_plus.Nicotine
+
+GNU Octave [flatpak] org.octave.Octave
+  flatpak install --user flathub org.octave.Octave
+
+Pitivi [flatpak] org.pitivi.Pitivi
+  flatpak install --user flathub org.pitivi.Pitivi
+
+音量控制 [flatpak] org.pulseaudio.pavucontrol
+  flatpak install --user flathub org.pulseaudio.pavucontrol
+
+Zathura [flatpak] org.pwmt.zathura
+  flatpak install --user flathub org.pwmt.zathura
+
+Rayforge [flatpak] org.rayforge.rayforge
+  flatpak install --user flathub org.rayforge.rayforge
+
+Scratchmark [flatpak] org.scratchmark.Scratchmark
+  flatpak install --user flathub org.scratchmark.Scratchmark
+
+Siril [flatpak] org.siril.Siril
+  flatpak install --user flathub org.siril.Siril
+
+SpeedCrunch [flatpak] org.speedcrunch.SpeedCrunch
+  flatpak install --user flathub org.speedcrunch.SpeedCrunch
+
+TeXworks [flatpak] org.tug.texworks
+  flatpak install --user flathub org.tug.texworks
+
+虚拟系统管理器 [flatpak] org.virt_manager.virt-manager
+  flatpak install --user flathub org.virt_manager.virt-manager
+
+Widelands [flatpak] org.widelands.Widelands
+  flatpak install --user flathub org.widelands.Widelands
+
+Warpinator [flatpak] org.x.Warpinator
+  flatpak install --user flathub org.x.Warpinator
+
+Mousepad [flatpak] org.xfce.mousepad
+  flatpak install --user flathub org.xfce.mousepad
+
+Ristretto [flatpak] org.xfce.ristretto
+  flatpak install --user flathub org.xfce.ristretto
+
+Xiphos [flatpak] org.xiphos.Xiphos
+  flatpak install --user flathub org.xiphos.Xiphos
+
+Imaginer [flatpak] page.codeberg.Imaginer.Imaginer.desktop
+  flatpak install --user flathub page.codeberg.Imaginer.Imaginer.desktop
+
+jdAppStreamEdit [flatpak] page.codeberg.JakobDev.jdAppStreamEdit
+  flatpak install --user flathub page.codeberg.JakobDev.jdAppStreamEdit
+
+jdDesktopEntryEdit [flatpak] page.codeberg.JakobDev.jdDesktopEntryEdit
+  flatpak install --user flathub page.codeberg.JakobDev.jdDesktopEntryEdit
+
+jdPermissionStoreEdit [flatpak] page.codeberg.JakobDev.jdPermissionStoreEdit
+  flatpak install --user flathub page.codeberg.JakobDev.jdPermissionStoreEdit
+
+jdSimpleAutostart [flatpak] page.codeberg.JakobDev.jdSimpleAutostart
+  flatpak install --user flathub page.codeberg.JakobDev.jdSimpleAutostart
+
+Filmbook [flatpak] page.codeberg.bjawebos.Filmbook
+  flatpak install --user flathub page.codeberg.bjawebos.Filmbook
+
+Censor [flatpak] page.codeberg.censor.Censor
+  flatpak install --user flathub page.codeberg.censor.Censor
+
+YouTube 下载器 [flatpak] page.codeberg.impromptux.ytdl-gui
+  flatpak install --user flathub page.codeberg.impromptux.ytdl-gui
+
+主菜单 [flatpak] page.codeberg.libre_menu_editor.LibreMenuEditor
+  flatpak install --user flathub page.codeberg.libre_menu_editor.LibreMenuEditor
+
+Coronet [flatpak] page.codeberg.petsoi.coronet
+  flatpak install --user flathub page.codeberg.petsoi.coronet
+
+Griddle [flatpak] page.codeberg.petsoi.griddle
+  flatpak install --user flathub page.codeberg.petsoi.griddle
+
+Pully [flatpak] page.codeberg.petsoi.pully
+  flatpak install --user flathub page.codeberg.petsoi.pully
+
+Scribble [flatpak] page.codeberg.petsoi.scribble
+  flatpak install --user flathub page.codeberg.petsoi.scribble
+
+Refine [flatpak] page.tesk.Refine
+  flatpak install --user flathub page.tesk.Refine
+
+Atoms [flatpak] pm.mirko.Atoms
+  flatpak install --user flathub pm.mirko.Atoms
+
+Commit [flatpak] re.sonny.Commit
+  flatpak install --user flathub re.sonny.Commit
+
+七巧板 [flatpak] re.sonny.Tangram
+  flatpak install --user flathub re.sonny.Tangram
+
+Ruffle [flatpak] rs.ruffle.Ruffle
+  flatpak install --user flathub rs.ruffle.Ruffle
+
+Graphs [flatpak] se.sjoerd.Graphs
+  flatpak install --user flathub se.sjoerd.Graphs
+
+聊天 [flatpak] sm.puri.Chatty
+  flatpak install --user flathub sm.puri.Chatty
+
+Cassette [flatpak] space.rirusha.Cassette
+  flatpak install --user flathub space.rirusha.Cassette
+
+Akizip [flatpak] top.akizip.akizip
+  flatpak install --user flathub top.akizip.akizip
+
+q4wine [flatpak] ua.org.brezblock.q4wine
+  flatpak install --user flathub ua.org.brezblock.q4wine
+
+بارلاتايب [flatpak] xyz.parlatype.Parlatype
+  flatpak install --user flathub xyz.parlatype.Parlatype
+
+Exercise Timer [flatpak] xyz.safeworlds.hiit
+  flatpak install --user flathub xyz.safeworlds.hiit
+
+Jogger [flatpak] xyz.slothlife.Jogger.desktop
+  flatpak install --user flathub xyz.slothlife.Jogger.desktop
+
+Saber [flatpak] com.adilhanney.saber
+  flatpak install --user flathub com.adilhanney.saber
+
+节拍器 [flatpak] com.adrienplazas.Metronome
+  flatpak install --user flathub com.adrienplazas.Metronome
+
+Karambola [flatpak] com.agatanawrot.karambola
+  flatpak install --user flathub com.agatanawrot.karambola
+
+Keyguard [flatpak] com.artemchep.keyguard
+  flatpak install --user flathub com.artemchep.keyguard
+
+验证器 [flatpak] com.belmoussaoui.Authenticator
+  flatpak install --user flathub com.belmoussaoui.Authenticator
+
+解码器 [flatpak] com.belmoussaoui.Decoder
+  flatpak install --user flathub com.belmoussaoui.Decoder
+
+Obfuscate [flatpak] com.belmoussaoui.Obfuscate
+  flatpak install --user flathub com.belmoussaoui.Obfuscate
+
+稍后阅读 [flatpak] com.belmoussaoui.ReadItLater
+  flatpak install --user flathub com.belmoussaoui.ReadItLater
+
+Better Stickies [flatpak] com.betterstickies.BetterStickies
+  flatpak install --user flathub com.betterstickies.BetterStickies
+
+Boxy SVG [flatpak] com.boxy_svg.BoxySVG
+  flatpak install --user flathub com.boxy_svg.BoxySVG
+
+Clairvoyant [flatpak] com.cassidyjames.clairvoyant
+  flatpak install --user flathub com.cassidyjames.clairvoyant
+
+Cinecred [flatpak] com.cinecred.cinecred
+  flatpak install --user flathub com.cinecred.cinecred
+
+CloudOTP [flatpak] com.cloudchewie.cloudotp
+  flatpak install --user flathub com.cloudchewie.cloudotp
+
+Dropbox [flatpak] com.dropbox.Client.desktop
+  flatpak install --user flathub com.dropbox.Client.desktop
+
+FaFa Runner [flatpak] com.fafarunner.FaFaRunner
+  flatpak install --user flathub com.fafarunner.FaFaRunner
+
+Boatswain [flatpak] com.feaneron.Boatswain
+  flatpak install --user flathub com.feaneron.Boatswain
+
+Fog Panther [flatpak] com.fogpanther.FogPanther
+  flatpak install --user flathub com.fogpanther.FogPanther
+
+文件粉碎机 [flatpak] com.github.ADBeveridge.Raider
+  flatpak install --user flathub com.github.ADBeveridge.Raider
+
+Melodiya [flatpak] com.github.artemanufrij.playmymusic
+  flatpak install --user flathub com.github.artemanufrij.playmymusic
+
+Wike [flatpak] com.github.hugolabe.Wike
+  flatpak install --user flathub com.github.hugolabe.Wike
+
+Curtail [flatpak] com.github.huluti.Curtail
+  flatpak install --user flathub com.github.huluti.Curtail
+
+PDF Tricks [flatpak] com.github.muriloventuroso.pdftricks
+  flatpak install --user flathub com.github.muriloventuroso.pdftricks
+
+无暇 [flatpak] com.github.neithern.g4music
+  flatpak install --user flathub com.github.neithern.g4music
+
+Ciano [flatpak] com.github.robertsanseries.ciano
+  flatpak install --user flathub com.github.robertsanseries.ciano
+
+生命游戏 [flatpak] com.github.sixpounder.GameOfLife
+  flatpak install --user flathub com.github.sixpounder.GameOfLife
+
+Frog [flatpak] com.github.tenderowl.frog
+  flatpak install --user flathub com.github.tenderowl.frog
+
+Gopeed [flatpak] com.gopeed.Gopeed
+  flatpak install --user flathub com.gopeed.Gopeed
+
+FinalShell [flatpak] com.hostbuf.FinalShell
+  flatpak install --user flathub com.hostbuf.FinalShell
+
+Nocturne [flatpak] com.jeffser.Nocturne
+  flatpak install --user flathub com.jeffser.Nocturne
+
+PicGuard [flatpak] com.kjxbyz.PicGuard
+  flatpak install --user flathub com.kjxbyz.PicGuard
+
+PicGuard Pro [flatpak] com.kjxbyz.PicGuardPro
+  flatpak install --user flathub com.kjxbyz.PicGuardPro
+
+Lock [flatpak] com.konstantintutsch.Lock
+  flatpak install --user flathub com.konstantintutsch.Lock
+
+GX52 [flatpak] com.leinardi.gx52
+  flatpak install --user flathub com.leinardi.gx52
+
+Forge Sparks [flatpak] com.mardojai.ForgeSparks
+  flatpak install --user flathub com.mardojai.ForgeSparks
+
+Sessions [flatpak] com.pojtinger.felicitas.Sessions
+  flatpak install --user flathub com.pojtinger.felicitas.Sessions
+
+Aria for Misskey [flatpak] com.poppingmoon.aria
+  flatpak install --user flathub com.poppingmoon.aria
+
+分享预览 [flatpak] com.rafaelmardojai.SharePreview
+  flatpak install --user flathub com.rafaelmardojai.SharePreview
+
+Webfont Bundler [flatpak] com.rafaelmardojai.WebfontKitGenerator
+  flatpak install --user flathub com.rafaelmardojai.WebfontKitGenerator
+
+Diarium [flatpak] com.timopartl.diarium
+  flatpak install --user flathub com.timopartl.diarium
+
+WorkingHours [flatpak] com.timopartl.workinghours
+  flatpak install --user flathub com.timopartl.workinghours
+
+妙笔 [flatpak] com.tominlab.wonderpen
+  flatpak install --user flathub com.tominlab.wonderpen
+
+Folio [flatpak] com.toolstack.Folio
+  flatpak install --user flathub com.toolstack.Folio
+
+Transmission [flatpak] com.transmissionbt.Transmission
+  flatpak install --user flathub com.transmissionbt.Transmission
+
+TREESY Planter [flatpak] com.treesy.planter
+  flatpak install --user flathub com.treesy.planter
+
+便笺 [flatpak] com.vixalien.sticky
+  flatpak install --user flathub com.vixalien.sticky
+
+Qmmp [flatpak] com.ylsoftware.qmmp.Qmmp
+  flatpak install --user flathub com.ylsoftware.qmmp.Qmmp
