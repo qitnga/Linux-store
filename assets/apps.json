@@ -900,6 +900,94 @@
                      "pinned":  true
                  },
                  {
+                     "name":  "网易云音乐",
+                     "description":  "网易云音乐 Linux 桌面客户端（社区维护的 GTK 版本，非网易官方客户端）。",
+                     "package":  "com.github.gmg137.netease-cloud-music-gtk",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.github.gmg137.netease-cloud-music-gtk.png",
+                     "developer":  "gmg137",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "Listen 1",
+                     "description":  "聚合网易云音乐、QQ 音乐、酷狗、酷我、哔哩哔哩等平台的音乐客户端。",
+                     "package":  "io.github.listen1.Listen1",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-io.github.listen1.Listen1.png",
+                     "developer":  "Listen 1",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "哔哩哔哩",
+                     "description":  "开源哔哩哔哩客户端，支持视频、番剧和直播（非哔哩哔哩官方客户端）。",
+                     "package":  "cn.xfangfang.wiliwili",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-cn.xfangfang.wiliwili.png",
+                     "developer":  "xfangfang and the wiliwili contributors",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "直播姬",
+                     "description":  "观看虎牙、斗鱼、哔哩哔哩和抖音直播的简体中文客户端。",
+                     "package":  "com.xiaoyaocz.simple_live",
+                     "source":  "flatpak",
+                     "category":  "media",
+                     "icon":  "flathub-com.xiaoyaocz.simple_live.png",
+                     "developer":  "xiaoyaocz",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "欧路词典",
+                     "description":  "面向中文用户的英汉词典和英语学习客户端（Flathub 社区打包，非欧路官方认证）。",
+                     "package":  "net.eudic.dict",
+                     "source":  "flatpak",
+                     "category":  "education",
+                     "icon":  "flathub-net.eudic.dict.png",
+                     "developer":  "QianYan",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "Apipost",
+                     "description":  "中文 API 设计、调试、自动化测试和接口文档协作工具。",
+                     "package":  "cn.apipost.apipost",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-cn.apipost.apipost.png",
+                     "developer":  "apipost developers",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "嘉立创 EDA 专业版",
+                     "description":  "嘉立创 EDA 专业版 PCB 设计工具（Flathub 打包的桌面客户端）。",
+                     "package":  "cn.lceda.LCEDAPro",
+                     "source":  "flatpak",
+                     "category":  "development",
+                     "icon":  "flathub-cn.lceda.LCEDAPro.png",
+                     "developer":  "LCEDA",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
+                     "name":  "最终幻想 XIV 国服启动器",
+                     "description":  "最终幻想 XIV 中国服务器专用启动器，仅适用于国服账号。",
+                     "package":  "cn.ottercorp.xivlaunchercn",
+                     "source":  "flatpak",
+                     "category":  "games",
+                     "icon":  "flathub-cn.ottercorp.xivlaunchercn.png",
+                     "developer":  "XIVLauncherCN Contributors",
+                     "verified":  false,
+                     "pinned":  true
+                 },
+                 {
                      "name":  "Logseq",
                      "description":  "Connect your notes and knowledge",
                      "package":  "com.logseq.Logseq",

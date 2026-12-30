@@ -969,3 +969,27 @@ QQ 音乐 [flatpak] com.qq.QQmusic
 
 WPS 365 [flatpak] cn.wps.wps_365
   flatpak install --user flathub cn.wps.wps_365
+
+网易云音乐 [flatpak] com.github.gmg137.netease-cloud-music-gtk
+  flatpak install --user flathub com.github.gmg137.netease-cloud-music-gtk
+
+Listen 1 [flatpak] io.github.listen1.Listen1
+  flatpak install --user flathub io.github.listen1.Listen1
+
+哔哩哔哩 [flatpak] cn.xfangfang.wiliwili
+  flatpak install --user flathub cn.xfangfang.wiliwili
+
+直播姬 [flatpak] com.xiaoyaocz.simple_live
+  flatpak install --user flathub com.xiaoyaocz.simple_live
+
+欧路词典 [flatpak] net.eudic.dict
+  flatpak install --user flathub net.eudic.dict
+
+Apipost [flatpak] cn.apipost.apipost
+  flatpak install --user flathub cn.apipost.apipost
+
+嘉立创 EDA 专业版 [flatpak] cn.lceda.LCEDAPro
+  flatpak install --user flathub cn.lceda.LCEDAPro
+
+最终幻想 XIV 国服启动器 [flatpak] cn.ottercorp.xivlaunchercn
+  flatpak install --user flathub cn.ottercorp.xivlaunchercn
