@@ -128,7 +128,7 @@ jobs:
               rpm -qlp "$rpm_file" | grep -qx /usr/bin/linux-store
               rpm -qlp "$rpm_file" | grep -qx /usr/share/linux-store/apps.json
               test "$(stat -c%s "$rpm_file")" -le "$((20 * 1024 * 1024))"
-              zypper --non-interactive install "$rpm_file"
+              zypper --non-interactive --no-gpg-checks install "$rpm_file"
               python3 -c "import gi; gi.require_version(\"Gtk\", \"3.0\"); from gi.repository import Gtk; print(Gtk.MAJOR_VERSION, Gtk.MINOR_VERSION)"
               install -D "$rpm_file" apps/linux-store-opensuse-1.0.0-1.noarch.rpm
             '
