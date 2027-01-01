@@ -107,6 +107,7 @@ jobs:
             --workdir /workspace \
             opensuse/tumbleweed \
             bash -euc '
+              sed -i "s|http://|https://|g" /etc/zypp/repos.d/*.repo
               zypper --non-interactive refresh
               zypper --non-interactive install --no-recommends \
                 rpm-build tar python3-gobject libgtk-3-0 typelib-1_0-Gtk-3_0 \
