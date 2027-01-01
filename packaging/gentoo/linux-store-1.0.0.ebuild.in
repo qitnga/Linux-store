@@ -1,0 +1,37 @@
+EAPI=8
+
+DESCRIPTION="GTK desktop application store for Linux"
+HOMEPAGE="https://github.com/qitnga/Linux-store"
+LINUX_STORE_COMMIT="@LINUX_STORE_COMMIT@"
+SRC_URI="https://codeload.github.com/qitnga/Linux-store/tar.gz/${LINUX_STORE_COMMIT} -> ${P}.tar.gz"
+S="@WORKDIR@/@SOURCE_ROOT@"
+
+LICENSE="all-rights-reserved"
+SLOT="0"
+KEYWORDS="~amd64 ~arm64"
+
+RDEPEND="
+	dev-lang/python
+	dev-python/pygobject
+	gnome-base/librsvg
+	net-misc/curl
+	x11-libs/gtk+:3
+	x11-terms/xterm
+"
+DEPEND="${RDEPEND}"
+
+src_install() {
+	dobin linux-store
+
+	insinto /usr/share/applications
+	doins linux-store.desktop
+
+	insinto /usr/share/icons/hicolor/scalable/apps
+	doins linux-store.svg
+
+	insinto /usr/share/linux-store
+	doins assets/apps.json assets/install-commands.txt
+
+	insinto /usr/share/linux-store/icons
+	doins assets/icons/*
+}

@@ -26,13 +26,14 @@ jobs:
               apt-get update
               apt-get install -y --no-install-recommends coreutils mawk dpkg-dev python3-gi gir1.2-gtk-3.0 xterm xvfb xauth
               chmod +x linux-store build-deb.sh
-              G_DEBUG=fatal-warnings python3 -c "namespace = {\"__name__\": \"css_check\", \"__file__\": \"linux-store\"}; exec(compile(open(\"linux-store\", encoding=\"utf-8\").read(), \"linux-store\", \"exec\"), namespace); pinned = [app.get(\"pinned\", False) for app in namespace[\"APPS\"]]; assert len(pinned) == 857; assert pinned == sorted(pinned, reverse=True); namespace[\"Gtk\"].CssProvider().load_from_data(namespace[\"STYLE\"].encode(\"utf-8\"))"
+              G_DEBUG=fatal-warnings python3 -c "namespace = {\"__name__\": \"css_check\", \"__file__\": \"linux-store\"}; exec(compile(open(\"linux-store\", encoding=\"utf-8\").read(), \"linux-store\", \"exec\"), namespace); pinned = [app.get(\"pinned\", False) for app in namespace[\"APPS\"]]; assert len(pinned) == 943; assert pinned == sorted(pinned, reverse=True); namespace[\"Gtk\"].CssProvider().load_from_data(namespace[\"STYLE\"].encode(\"utf-8\"))"
               ./build-deb.sh
               mkdir -p apps
               cp dist/linux-store_1.2.0_all.deb apps/linux-store_1.2.0_all.deb
               dpkg-deb --info apps/linux-store_1.2.0_all.deb
               dpkg-deb -f apps/linux-store_1.2.0_all.deb Version | grep -qx 1.2.0
               dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q x-terminal-emulator
+              dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q curl
               dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q "python3 (>= 3.6)"
               dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q "gir1.2-gtk-3.0 (>= 3.12)"
               dpkg-deb -f apps/linux-store_1.2.0_all.deb Depends | grep -q librsvg2-common
@@ -65,10 +66,110 @@ jobs:
               pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz
               pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q 1.2.0-1
               pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q xterm
+              pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q curl
               pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q "gtk3>=3.12"
               pacman -Qip apps/linux-store-1.2.0-1-any.pkg.tar.gz | grep -q librsvg
               test "$(stat -c%s apps/linux-store-1.2.0-1-any.pkg.tar.gz)" -le "$((20 * 1024 * 1024))"
             '
+
+      - name: Build Fedora RPM
+        run: |
+          docker run --rm \
+            --volume "$GITHUB_WORKSPACE:/workspace" \
+            --workdir /workspace \
+            fedora:latest \
+            bash -euc '
+              dnf install -y rpm-build tar python3-gobject gtk3 librsvg2 xterm curl
+              topdir=/tmp/rpmbuild
+              mkdir -p "$topdir"/{BUILD,BUILDROOT,RPMS,SOURCES,SPECS,SRPMS}
+              tar -czf "$topdir/SOURCES/linux-store-1.0.0.tar.gz" \
+                --transform="s,^,linux-store-1.0.0/," \
+                linux-store linux-store.desktop linux-store.svg assets/apps.json \
+                assets/install-commands.txt assets/icons
+              rpmbuild -bb packaging/rpm/linux-store.spec --define "_topdir $topdir"
+              rpm_file="$topdir/RPMS/noarch/linux-store-1.0.0-1.noarch.rpm"
+              test "$(rpm -qp --qf "%{VERSION}" "$rpm_file")" = 1.0.0
+              for requirement in bash curl python3 python3-gobject gtk3 librsvg2 xterm; do
+                rpm -qp --requires "$rpm_file" | grep -qx "$requirement"
+              done
+              rpm -qlp "$rpm_file" | grep -qx /usr/bin/linux-store
+              rpm -qlp "$rpm_file" | grep -qx /usr/share/linux-store/apps.json
+              test "$(stat -c%s "$rpm_file")" -le "$((20 * 1024 * 1024))"
+              dnf install -y "$rpm_file"
+              python3 -c "import gi; gi.require_version(\"Gtk\", \"3.0\"); from gi.repository import Gtk; print(Gtk.MAJOR_VERSION, Gtk.MINOR_VERSION)"
+              install -D "$rpm_file" apps/linux-store-fedora-1.0.0-1.noarch.rpm
+            '
+
+      - name: Build openSUSE RPM
+        run: |
+          docker run --rm \
+            --volume "$GITHUB_WORKSPACE:/workspace" \
+            --workdir /workspace \
+            opensuse/tumbleweed \
+            bash -euc '
+              zypper --non-interactive refresh
+              zypper --non-interactive install --no-recommends \
+                rpm-build tar python3-gobject libgtk-3-0 typelib-1_0-Gtk-3_0 \
+                librsvg-2-2 xterm curl
+              topdir=/tmp/rpmbuild
+              mkdir -p "$topdir"/{BUILD,BUILDROOT,RPMS,SOURCES,SPECS,SRPMS}
+              tar -czf "$topdir/SOURCES/linux-store-1.0.0.tar.gz" \
+                --transform="s,^,linux-store-1.0.0/," \
+                linux-store linux-store.desktop linux-store.svg assets/apps.json \
+                assets/install-commands.txt assets/icons
+              rpmbuild -bb packaging/rpm/linux-store.spec --define "_topdir $topdir"
+              rpm_file="$topdir/RPMS/noarch/linux-store-1.0.0-1.noarch.rpm"
+              test "$(rpm -qp --qf "%{VERSION}" "$rpm_file")" = 1.0.0
+              for requirement in bash curl python3 python3-gobject libgtk-3-0 \
+                typelib-1_0-Gtk-3_0 librsvg-2-2 xterm; do
+                rpm -qp --requires "$rpm_file" | grep -qx "$requirement"
+              done
+              rpm -qlp "$rpm_file" | grep -qx /usr/bin/linux-store
+              rpm -qlp "$rpm_file" | grep -qx /usr/share/linux-store/apps.json
+              test "$(stat -c%s "$rpm_file")" -le "$((20 * 1024 * 1024))"
+              zypper --non-interactive install "$rpm_file"
+              python3 -c "import gi; gi.require_version(\"Gtk\", \"3.0\"); from gi.repository import Gtk; print(Gtk.MAJOR_VERSION, Gtk.MINOR_VERSION)"
+              install -D "$rpm_file" apps/linux-store-opensuse-1.0.0-1.noarch.rpm
+            '
+
+      - name: Build Gentoo overlay
+        env:
+          LINUX_STORE_COMMIT: ${{ github.sha }}
+        run: |
+          set -euo pipefail
+          overlay="$RUNNER_TEMP/gentoo-overlay/app-misc/linux-store"
+          mkdir -p "$overlay" apps
+          archive="$RUNNER_TEMP/linux-store-1.0.0.tar.gz"
+          curl --fail --location --silent --show-error \
+            "https://codeload.github.com/qitnga/Linux-store/tar.gz/$LINUX_STORE_COMMIT" \
+            --output "$archive"
+          source_root="$(tar -tzf "$archive" | sed -n '1s,/.*,,p')"
+          test -n "$source_root"
+          sed \
+            -e "s/@LINUX_STORE_COMMIT@/$LINUX_STORE_COMMIT/g" \
+            -e "s|@WORKDIR@|\${WORKDIR}|g" \
+            -e "s|@SOURCE_ROOT@|$source_root|g" \
+            packaging/gentoo/linux-store-1.0.0.ebuild.in \
+            > "$overlay/linux-store-1.0.0.ebuild"
+          bash -n "$overlay/linux-store-1.0.0.ebuild"
+          if grep -q '@[A-Z_]*@' "$overlay/linux-store-1.0.0.ebuild"; then
+            echo "The generated Gentoo ebuild still contains template tokens." >&2
+            exit 1
+          fi
+          archive_size="$(stat -c%s "$archive")"
+          archive_sha512="$(sha512sum "$archive" | cut -d' ' -f1)"
+          archive_blake2b="$(b2sum "$archive" | cut -d' ' -f1)"
+          ebuild_size="$(stat -c%s "$overlay/linux-store-1.0.0.ebuild")"
+          ebuild_sha512="$(sha512sum "$overlay/linux-store-1.0.0.ebuild" | cut -d' ' -f1)"
+          ebuild_blake2b="$(b2sum "$overlay/linux-store-1.0.0.ebuild" | cut -d' ' -f1)"
+          printf 'DIST linux-store-1.0.0.tar.gz %s SHA512 %s BLAKE2B %s\n' \
+            "$archive_size" "$archive_sha512" "$archive_blake2b" > "$overlay/Manifest"
+          printf 'EBUILD linux-store-1.0.0.ebuild %s SHA512 %s BLAKE2B %s\n' \
+            "$ebuild_size" "$ebuild_sha512" "$ebuild_blake2b" >> "$overlay/Manifest"
+          tar -czf apps/linux-store-gentoo-1.0.0-overlay.tar.gz \
+            -C "$RUNNER_TEMP/gentoo-overlay" app-misc/linux-store
+          tar -tzf apps/linux-store-gentoo-1.0.0-overlay.tar.gz \
+            | grep -q 'app-misc/linux-store/Manifest'
 
       - name: Upload Debian package
         uses: actions/upload-artifact@v4
@@ -83,5 +184,29 @@ jobs:
         with:
           name: linux-store-pkg
           path: apps/linux-store-1.2.0-1-any.pkg.tar.gz
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload Fedora RPM
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-store-fedora-rpm
+          path: apps/linux-store-fedora-1.0.0-1.noarch.rpm
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload openSUSE RPM
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-store-opensuse-rpm
+          path: apps/linux-store-opensuse-1.0.0-1.noarch.rpm
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Upload Gentoo overlay
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-store-gentoo-ebuild
+          path: apps/linux-store-gentoo-1.0.0-overlay.tar.gz
           if-no-files-found: error
           retention-days: 30

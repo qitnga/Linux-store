@@ -952,9 +952,6 @@ QQ [flatpak] com.qq.QQ
 微信 [flatpak] com.tencent.WeChat
   flatpak install --user flathub com.tencent.WeChat
 
-WPS Office [flatpak] com.wps.Office
-  flatpak install --user flathub com.wps.Office
-
 钉钉 [flatpak] com.dingtalk.DingTalk
   flatpak install --user flathub com.dingtalk.DingTalk
 
@@ -1144,8 +1141,8 @@ Pidgin [flatpak] im.pidgin.Pidgin
 Srain [flatpak] im.srain.Srain
   flatpak install --user flathub im.srain.Srain
 
-Revelation [flatpak] info.olasagasti.revelation.desktop
-  flatpak install --user flathub info.olasagasti.revelation.desktop
+Revelation [flatpak] info.olasagasti.revelation
+  flatpak install --user flathub info.olasagasti.revelation
 
 EdiTidE [flatpak] io.frama.editide.editide
   flatpak install --user flathub io.frama.editide.editide
@@ -1180,8 +1177,8 @@ Qalculate! (GTK UI) [flatpak] io.github.Qalculate
 Transmission 远程管理工具 [flatpak] io.github.TransmissionRemoteGtk
   flatpak install --user flathub io.github.TransmissionRemoteGtk
 
-Mousam [flatpak] io.github.amit9838.mousam.desktop
-  flatpak install --user flathub io.github.amit9838.mousam.desktop
+Mousam [flatpak] io.github.amit9838.mousam
+  flatpak install --user flathub io.github.amit9838.mousam
 
 CloudMusicPlayer [flatpak] io.github.b1ngggg.CloudMusicPlayer
   flatpak install --user flathub io.github.b1ngggg.CloudMusicPlayer
@@ -1195,8 +1192,8 @@ FSearch [flatpak] io.github.cboxdoerfer.FSearch
 回形针 [flatpak] io.github.diegoivan.pdf_metadata_editor
   flatpak install --user flathub io.github.diegoivan.pdf_metadata_editor
 
-藥記 [flatpak] io.github.diegopvlk.Dosage.desktop
-  flatpak install --user flathub io.github.diegopvlk.Dosage.desktop
+藥記 [flatpak] io.github.diegopvlk.Dosage
+  flatpak install --user flathub io.github.diegopvlk.Dosage
 
 Queue [flatpak] io.github.dprietob.queue
   flatpak install --user flathub io.github.dprietob.queue
@@ -1218,9 +1215,6 @@ Binary [flatpak] io.github.fizzyizzy05.binary
 
 Ignition [flatpak] io.github.flattool.Ignition
   flatpak install --user flathub io.github.flattool.Ignition
-
-Warehouse [flatpak] io.github.flattool.Warehouse.desktop
-  flatpak install --user flathub io.github.flattool.Warehouse.desktop
 
 胖喵拼音 [flatpak] io.github.fm_elpac.pmim_ibus
   flatpak install --user flathub io.github.fm_elpac.pmim_ibus
@@ -1288,8 +1282,8 @@ ASCII 绘画 [flatpak] io.github.nokse22.asciidraw
 High Tide [flatpak] io.github.nokse22.high-tide
   flatpak install --user flathub io.github.nokse22.high-tide
 
-Inspector [flatpak] io.github.nokse22.inspector.desktop
-  flatpak install --user flathub io.github.nokse22.inspector.desktop
+Inspector [flatpak] io.github.nokse22.inspector
+  flatpak install --user flathub io.github.nokse22.inspector
 
 Keycord [flatpak] io.github.noobping.keycord
   flatpak install --user flathub io.github.noobping.keycord
@@ -1396,11 +1390,11 @@ mGBA [flatpak] io.mgba.mGBA
 OpenRCT2 [flatpak] io.openrct2.OpenRCT2
   flatpak install --user flathub io.openrct2.OpenRCT2
 
-Gaupol [flatpak] io.otsaloma.gaupol.desktop
-  flatpak install --user flathub io.otsaloma.gaupol.desktop
+Gaupol [flatpak] io.otsaloma.gaupol
+  flatpak install --user flathub io.otsaloma.gaupol
 
-NFO Viewer [flatpak] io.otsaloma.nfoview.desktop
-  flatpak install --user flathub io.otsaloma.nfoview.desktop
+NFO Viewer [flatpak] io.otsaloma.nfoview
+  flatpak install --user flathub io.otsaloma.nfoview
 
 Meron [flatpak] jp.nonbili.meron
   flatpak install --user flathub jp.nonbili.meron
@@ -1480,9 +1474,6 @@ Tremotesf [flatpak] org.equeim.Tremotesf
 Exaile [flatpak] org.exaile.Exaile
   flatpak install --user flathub org.exaile.Exaile
 
-Fedora Media Writer [flatpak] org.fedoraproject.MediaWriter.desktop
-  flatpak install --user flathub org.fedoraproject.MediaWriter.desktop
-
 FontForge [flatpak] org.fontforge.FontForge
   flatpak install --user flathub org.fontforge.FontForge
 
@@ -1494,9 +1485,6 @@ Piper [flatpak] org.freedesktop.Piper
 
 Gajim [flatpak] org.gajim.Gajim
   flatpak install --user flathub org.gajim.Gajim
-
-Boxes [flatpak] org.gnome.Boxes.desktop
-  flatpak install --user flathub org.gnome.Boxes.desktop
 
 Brasero [flatpak] org.gnome.Brasero
   flatpak install --user flathub org.gnome.Brasero
@@ -1513,8 +1501,8 @@ Brasero [flatpak] org.gnome.Brasero
 GNOME 国际象棋 [flatpak] org.gnome.Chess
   flatpak install --user flathub org.gnome.Chess
 
-配置查看器 [flatpak] org.gnome.ColorViewer.desktop
-  flatpak install --user flathub org.gnome.ColorViewer.desktop
+配置查看器 [flatpak] org.gnome.ColorViewer
+  flatpak install --user flathub org.gnome.ColorViewer
 
 连接 [flatpak] org.gnome.Connections
   flatpak install --user flathub org.gnome.Connections
@@ -1533,9 +1521,6 @@ EasyTAG 音訊標籤編輯器 [flatpak] org.gnome.EasyTAG
 
 浏览器 [flatpak] org.gnome.Epiphany
   flatpak install --user flathub org.gnome.Epiphany
-
-Evolution [flatpak] org.gnome.Evolution.desktop
-  flatpak install --user flathub org.gnome.Evolution.desktop
 
 扩展 [flatpak] org.gnome.Extensions
   flatpak install --user flathub org.gnome.Extensions
@@ -1588,9 +1573,6 @@ Lollypop [flatpak] org.gnome.Lollypop
 音乐 [flatpak] org.gnome.Music
   flatpak install --user flathub org.gnome.Music
 
-GNOME 网络显示器 [flatpak] org.gnome.NetworkDisplays.desktop
-  flatpak install --user flathub org.gnome.NetworkDisplays.desktop
-
 贪食蛇 [flatpak] org.gnome.Nibbles
   flatpak install --user flathub org.gnome.Nibbles
 
@@ -1600,17 +1582,17 @@ GNOME 网络显示器 [flatpak] org.gnome.NetworkDisplays.desktop
 OCRFeeder [flatpak] org.gnome.OCRFeeder
   flatpak install --user flathub org.gnome.OCRFeeder
 
-办公跑者 [flatpak] org.gnome.OfficeRunner.desktop
-  flatpak install --user flathub org.gnome.OfficeRunner.desktop
+办公跑者 [flatpak] org.gnome.OfficeRunner
+  flatpak install --user flathub org.gnome.OfficeRunner
 
 播客 [flatpak] org.gnome.Podcasts
   flatpak install --user flathub org.gnome.Podcasts
 
-Polari [flatpak] org.gnome.Polari.desktop
-  flatpak install --user flathub org.gnome.Polari.desktop
+Polari [flatpak] org.gnome.Polari
+  flatpak install --user flathub org.gnome.Polari
 
-GNOME 电源统计 [flatpak] org.gnome.PowerStats.desktop
-  flatpak install --user flathub org.gnome.PowerStats.desktop
+GNOME 电源统计 [flatpak] org.gnome.PowerStats
+  flatpak install --user flathub org.gnome.PowerStats
 
 俄罗斯方块 [flatpak] org.gnome.Quadrapassel
   flatpak install --user flathub org.gnome.Quadrapassel
@@ -1618,8 +1600,8 @@ GNOME 电源统计 [flatpak] org.gnome.PowerStats.desktop
 黑白棋 [flatpak] org.gnome.Reversi
   flatpak install --user flathub org.gnome.Reversi
 
-Rhythmbox [flatpak] org.gnome.Rhythmbox3.desktop
-  flatpak install --user flathub org.gnome.Rhythmbox3.desktop
+Rhythmbox [flatpak] org.gnome.Rhythmbox3
+  flatpak install --user flathub org.gnome.Rhythmbox3
 
 机器人 [flatpak] org.gnome.Robots
   flatpak install --user flathub org.gnome.Robots
@@ -1627,11 +1609,11 @@ Rhythmbox [flatpak] org.gnome.Rhythmbox3.desktop
 番茄闹钟 [flatpak] org.gnome.Solanum
   flatpak install --user flathub org.gnome.Solanum
 
-音乐榨汁机 [flatpak] org.gnome.SoundJuicer.desktop
-  flatpak install --user flathub org.gnome.SoundJuicer.desktop
+音乐榨汁机 [flatpak] org.gnome.SoundJuicer
+  flatpak install --user flathub org.gnome.SoundJuicer
 
-录音机 [flatpak] org.gnome.SoundRecorder.desktop
-  flatpak install --user flathub org.gnome.SoundRecorder.desktop
+录音机 [flatpak] org.gnome.SoundRecorder
+  flatpak install --user flathub org.gnome.SoundRecorder
 
 GNOME 数独 [flatpak] org.gnome.Sudoku
   flatpak install --user flathub org.gnome.Sudoku
@@ -1651,8 +1633,8 @@ GNOME 推盘 [flatpak] org.gnome.Taquin
 Endeavour [flatpak] org.gnome.Todo
   flatpak install --user flathub org.gnome.Todo
 
-视频 [flatpak] org.gnome.Totem.desktop
-  flatpak install --user flathub org.gnome.Totem.desktop
+视频 [flatpak] org.gnome.Totem
+  flatpak install --user flathub org.gnome.Totem
 
 2048 [flatpak] org.gnome.TwentyFortyEight
   flatpak install --user flathub org.gnome.TwentyFortyEight
@@ -1720,8 +1702,8 @@ frogr [flatpak] org.gnome.frogr
 缩略图 [flatpak] org.gnome.gThumb
   flatpak install --user flathub org.gnome.gThumb
 
-gedit [flatpak] org.gnome.gedit.desktop
-  flatpak install --user flathub org.gnome.gedit.desktop
+gedit [flatpak] org.gnome.gedit
+  flatpak install --user flathub org.gnome.gedit
 
 gitg [flatpak] org.gnome.gitg
   flatpak install --user flathub org.gnome.gitg
@@ -1786,8 +1768,8 @@ Grisbi [flatpak] org.grisbi.Grisbi
 Crow Translate [flatpak] org.kde.CrowTranslate
   flatpak install --user flathub org.kde.CrowTranslate
 
-符号编辑器 [flatpak] org.kde.SymbolEditor.desktop
-  flatpak install --user flathub org.kde.SymbolEditor.desktop
+符号编辑器 [flatpak] org.kde.SymbolEditor
+  flatpak install --user flathub org.kde.SymbolEditor
 
 Akregator [flatpak] org.kde.akregator
   flatpak install --user flathub org.kde.akregator
@@ -1804,11 +1786,11 @@ Angelfish [flatpak] org.kde.angelfish
 Arianna [flatpak] org.kde.arianna
   flatpak install --user flathub org.kde.arianna
 
-Ark 压缩文件管理工具 [flatpak] org.kde.ark.desktop
-  flatpak install --user flathub org.kde.ark.desktop
+Ark 压缩文件管理工具 [flatpak] org.kde.ark
+  flatpak install --user flathub org.kde.ark
 
-Artikulate [flatpak] org.kde.artikulate.desktop
-  flatpak install --user flathub org.kde.artikulate.desktop
+Artikulate [flatpak] org.kde.artikulate
+  flatpak install --user flathub org.kde.artikulate
 
 Atlantik [flatpak] org.kde.atlantik
   flatpak install --user flathub org.kde.atlantik
@@ -1819,8 +1801,8 @@ Audex [flatpak] org.kde.audex
 AudioTube [flatpak] org.kde.audiotube
   flatpak install --user flathub org.kde.audiotube
 
-Blinken [flatpak] org.kde.blinken.desktop
-  flatpak install --user flathub org.kde.blinken.desktop
+Blinken [flatpak] org.kde.blinken
+  flatpak install --user flathub org.kde.blinken
 
 Bomber [flatpak] org.kde.bomber
   flatpak install --user flathub org.kde.bomber
@@ -1834,17 +1816,14 @@ Calindori [flatpak] org.kde.calindori
 Calligra [flatpak] org.kde.calligra
   flatpak install --user flathub org.kde.calligra
 
-Cantor [flatpak] org.kde.cantor.desktop
-  flatpak install --user flathub org.kde.cantor.desktop
+Cantor [flatpak] org.kde.cantor
+  flatpak install --user flathub org.kde.cantor
 
 Chessament [flatpak] org.kde.chessament
   flatpak install --user flathub org.kde.chessament
 
-digiKam [flatpak] org.kde.digikam.desktop
-  flatpak install --user flathub org.kde.digikam.desktop
-
-Dolphin 文件管理器 [flatpak] org.kde.dolphin.desktop
-  flatpak install --user flathub org.kde.dolphin.desktop
+Dolphin 文件管理器 [flatpak] org.kde.dolphin
+  flatpak install --user flathub org.kde.dolphin
 
 Dragon Player 视频播放器 [flatpak] org.kde.dragonplayer
   flatpak install --user flathub org.kde.dragonplayer
@@ -1852,29 +1831,26 @@ Dragon Player 视频播放器 [flatpak] org.kde.dragonplayer
 Drawy [flatpak] org.kde.drawy
   flatpak install --user flathub org.kde.drawy
 
-Elisa 音乐播放器 [flatpak] org.kde.elisa.desktop
-  flatpak install --user flathub org.kde.elisa.desktop
+Elisa 音乐播放器 [flatpak] org.kde.elisa
+  flatpak install --user flathub org.kde.elisa
 
-Falkon 浏览器 [flatpak] org.kde.falkon.desktop
-  flatpak install --user flathub org.kde.falkon.desktop
+Falkon 浏览器 [flatpak] org.kde.falkon
+  flatpak install --user flathub org.kde.falkon
 
-Filelight 磁盘占用查看器 [flatpak] org.kde.filelight.desktop
-  flatpak install --user flathub org.kde.filelight.desktop
+Filelight 磁盘占用查看器 [flatpak] org.kde.filelight
+  flatpak install --user flathub org.kde.filelight
 
 Francis 番茄计时器 [flatpak] org.kde.francis
   flatpak install --user flathub org.kde.francis
 
-ghostwriter [flatpak] org.kde.ghostwriter.desktop
-  flatpak install --user flathub org.kde.ghostwriter.desktop
+ghostwriter [flatpak] org.kde.ghostwriter
+  flatpak install --user flathub org.kde.ghostwriter
 
 Glaxnimate [flatpak] org.kde.glaxnimate
   flatpak install --user flathub org.kde.glaxnimate
 
 Granatier [flatpak] org.kde.granatier
   flatpak install --user flathub org.kde.granatier
-
-Gwenview 图像查看器 [flatpak] org.kde.gwenview.desktop
-  flatpak install --user flathub org.kde.gwenview.desktop
 
 Hana 视频缩略图生成器 [flatpak] org.kde.hana
   flatpak install --user flathub org.kde.hana
@@ -1885,17 +1861,17 @@ Hana 视频缩略图生成器 [flatpak] org.kde.hana
 Index [flatpak] org.kde.index
   flatpak install --user flathub org.kde.index
 
-ISO 镜像文件写入器 [flatpak] org.kde.isoimagewriter.desktop
-  flatpak install --user flathub org.kde.isoimagewriter.desktop
+ISO 镜像文件写入器 [flatpak] org.kde.isoimagewriter
+  flatpak install --user flathub org.kde.isoimagewriter
 
 KDE Itinerary [flatpak] org.kde.itinerary
   flatpak install --user flathub org.kde.itinerary
 
-JuK [flatpak] org.kde.juk.desktop
-  flatpak install --user flathub org.kde.juk.desktop
+JuK [flatpak] org.kde.juk
+  flatpak install --user flathub org.kde.juk
 
-Kaffeine [flatpak] org.kde.kaffeine.desktop
-  flatpak install --user flathub org.kde.kaffeine.desktop
+Kaffeine [flatpak] org.kde.kaffeine
+  flatpak install --user flathub org.kde.kaffeine
 
 KAlgebra [flatpak] org.kde.kalgebra
   flatpak install --user flathub org.kde.kalgebra
@@ -1906,14 +1882,14 @@ KAlgebra [flatpak] org.kde.kalgebra
 Kalm [flatpak] org.kde.kalm
   flatpak install --user flathub org.kde.kalm
 
-Kalzium [flatpak] org.kde.kalzium.desktop
-  flatpak install --user flathub org.kde.kalzium.desktop
+Kalzium [flatpak] org.kde.kalzium
+  flatpak install --user flathub org.kde.kalzium
 
 Kamoso 摄像头 [flatpak] org.kde.kamoso
   flatpak install --user flathub org.kde.kamoso
 
-Kanagram [flatpak] org.kde.kanagram.desktop
-  flatpak install --user flathub org.kde.kanagram.desktop
+Kanagram [flatpak] org.kde.kanagram
+  flatpak install --user flathub org.kde.kanagram
 
 Kapman [flatpak] org.kde.kapman
   flatpak install --user flathub org.kde.kapman
@@ -1921,17 +1897,14 @@ Kapman [flatpak] org.kde.kapman
 Kasts [flatpak] org.kde.kasts
   flatpak install --user flathub org.kde.kasts
 
-Kate 文本编辑器 [flatpak] org.kde.kate.desktop
-  flatpak install --user flathub org.kde.kate.desktop
-
 KAtomic [flatpak] org.kde.katomic
   flatpak install --user flathub org.kde.katomic
 
 KBackup [flatpak] org.kde.kbackup
   flatpak install --user flathub org.kde.kbackup
 
-KBibTeX [flatpak] org.kde.kbibtex.desktop
-  flatpak install --user flathub org.kde.kbibtex.desktop
+KBibTeX [flatpak] org.kde.kbibtex
+  flatpak install --user flathub org.kde.kbibtex
 
 KBlackbox [flatpak] org.kde.kblackbox
   flatpak install --user flathub org.kde.kblackbox
@@ -1945,14 +1918,14 @@ KBounce [flatpak] org.kde.kbounce
 KBreakOut [flatpak] org.kde.kbreakout
   flatpak install --user flathub org.kde.kbreakout
 
-KBruch [flatpak] org.kde.kbruch.desktop
-  flatpak install --user flathub org.kde.kbruch.desktop
+KBruch [flatpak] org.kde.kbruch
+  flatpak install --user flathub org.kde.kbruch
 
-KCachegrind [flatpak] org.kde.kcachegrind.desktop
-  flatpak install --user flathub org.kde.kcachegrind.desktop
+KCachegrind [flatpak] org.kde.kcachegrind
+  flatpak install --user flathub org.kde.kcachegrind
 
-KCalc 计算器 [flatpak] org.kde.kcalc.desktop
-  flatpak install --user flathub org.kde.kcalc.desktop
+KCalc 计算器 [flatpak] org.kde.kcalc
+  flatpak install --user flathub org.kde.kcalc
 
 KCharSelect 字符选择器 [flatpak] org.kde.kcharselect
   flatpak install --user flathub org.kde.kcharselect
@@ -1960,14 +1933,11 @@ KCharSelect 字符选择器 [flatpak] org.kde.kcharselect
 时钟 [flatpak] org.kde.kclock
   flatpak install --user flathub org.kde.kclock
 
-KColorChooser 颜色选择工具 [flatpak] org.kde.kcolorchooser.desktop
-  flatpak install --user flathub org.kde.kcolorchooser.desktop
+KColorChooser 颜色选择工具 [flatpak] org.kde.kcolorchooser
+  flatpak install --user flathub org.kde.kcolorchooser
 
-Kdenlive [flatpak] org.kde.kdenlive.desktop
-  flatpak install --user flathub org.kde.kdenlive.desktop
-
-KDevelop [flatpak] org.kde.kdevelop.desktop
-  flatpak install --user flathub org.kde.kdevelop.desktop
+KDevelop [flatpak] org.kde.kdevelop
+  flatpak install --user flathub org.kde.kdevelop
 
 KDiskFree 磁盘占用查看器 [flatpak] org.kde.kdf
   flatpak install --user flathub org.kde.kdf
@@ -1975,8 +1945,8 @@ KDiskFree 磁盘占用查看器 [flatpak] org.kde.kdf
 KDiamond [flatpak] org.kde.kdiamond
   flatpak install --user flathub org.kde.kdiamond
 
-KDiff3 [flatpak] org.kde.kdiff3.desktop
-  flatpak install --user flathub org.kde.kdiff3.desktop
+KDiff3 [flatpak] org.kde.kdiff3
+  flatpak install --user flathub org.kde.kdiff3
 
 KeepSecret 密码管理器 [flatpak] org.kde.keepsecret
   flatpak install --user flathub org.kde.keepsecret
@@ -1990,8 +1960,8 @@ KFind 文件查找工具 [flatpak] org.kde.kfind
 KFourInLine [flatpak] org.kde.kfourinline
   flatpak install --user flathub org.kde.kfourinline
 
-KGeography [flatpak] org.kde.kgeography.desktop
-  flatpak install --user flathub org.kde.kgeography.desktop
+KGeography [flatpak] org.kde.kgeography
+  flatpak install --user flathub org.kde.kgeography
 
 KGeoTag [flatpak] org.kde.kgeotag
   flatpak install --user flathub org.kde.kgeotag
@@ -2002,17 +1972,17 @@ KGet [flatpak] org.kde.kget
 KGoldrunner [flatpak] org.kde.kgoldrunner
   flatpak install --user flathub org.kde.kgoldrunner
 
-KGraphViewer [flatpak] org.kde.kgraphviewer.desktop
-  flatpak install --user flathub org.kde.kgraphviewer.desktop
+KGraphViewer [flatpak] org.kde.kgraphviewer
+  flatpak install --user flathub org.kde.kgraphviewer
 
-KHangMan [flatpak] org.kde.khangman.desktop
-  flatpak install --user flathub org.kde.khangman.desktop
+KHangMan [flatpak] org.kde.khangman
+  flatpak install --user flathub org.kde.khangman
 
 Kid3 [flatpak] org.kde.kid3
   flatpak install --user flathub org.kde.kid3
 
-Kig [flatpak] org.kde.kig.desktop
-  flatpak install --user flathub org.kde.kig.desktop
+Kig [flatpak] org.kde.kig
+  flatpak install --user flathub org.kde.kig
 
 Kigo [flatpak] org.kde.kigo
   flatpak install --user flathub org.kde.kigo
@@ -2023,14 +1993,14 @@ Kile [flatpak] org.kde.kile
 Killbots [flatpak] org.kde.killbots
   flatpak install --user flathub org.kde.killbots
 
-KImageMapEditor [flatpak] org.kde.kimagemapeditor.desktop
-  flatpak install --user flathub org.kde.kimagemapeditor.desktop
+KImageMapEditor [flatpak] org.kde.kimagemapeditor
+  flatpak install --user flathub org.kde.kimagemapeditor
 
 Kiriki [flatpak] org.kde.kiriki
   flatpak install --user flathub org.kde.kiriki
 
-Kiten [flatpak] org.kde.kiten.desktop
-  flatpak install --user flathub org.kde.kiten.desktop
+Kiten [flatpak] org.kde.kiten
+  flatpak install --user flathub org.kde.kiten
 
 Journald 浏览器 [flatpak] org.kde.kjournaldbrowser
   flatpak install --user flathub org.kde.kjournaldbrowser
@@ -2041,8 +2011,8 @@ KJumpingCube [flatpak] org.kde.kjumpingcube
 Kleopatra [flatpak] org.kde.kleopatra
   flatpak install --user flathub org.kde.kleopatra
 
-KLettres [flatpak] org.kde.klettres.desktop
-  flatpak install --user flathub org.kde.klettres.desktop
+KLettres [flatpak] org.kde.klettres
+  flatpak install --user flathub org.kde.klettres
 
 KleverNotes [flatpak] org.kde.klevernotes
   flatpak install --user flathub org.kde.klevernotes
@@ -2059,11 +2029,11 @@ KMahjongg [flatpak] org.kde.kmahjongg
 KMines [flatpak] org.kde.kmines
   flatpak install --user flathub org.kde.kmines
 
-KmPlot [flatpak] org.kde.kmplot.desktop
-  flatpak install --user flathub org.kde.kmplot.desktop
+KmPlot [flatpak] org.kde.kmplot
+  flatpak install --user flathub org.kde.kmplot
 
-KMyMoney [flatpak] org.kde.kmymoney.desktop
-  flatpak install --user flathub org.kde.kmymoney.desktop
+KMyMoney [flatpak] org.kde.kmymoney
+  flatpak install --user flathub org.kde.kmymoney
 
 Naval Battle [flatpak] org.kde.knavalbattle
   flatpak install --user flathub org.kde.knavalbattle
@@ -2077,8 +2047,8 @@ KNights [flatpak] org.kde.knights
 Kodaskanna [flatpak] org.kde.kodaskanna
   flatpak install --user flathub org.kde.kodaskanna
 
-Koko [flatpak] org.kde.koko.desktop
-  flatpak install --user flathub org.kde.koko.desktop
+Koko [flatpak] org.kde.koko
+  flatpak install --user flathub org.kde.koko
 
 Kolf [flatpak] org.kde.kolf
   flatpak install --user flathub org.kde.kolf
@@ -2086,26 +2056,23 @@ Kolf [flatpak] org.kde.kolf
 Kollision [flatpak] org.kde.kollision
   flatpak install --user flathub org.kde.kollision
 
-KolourPaint 画图工具 [flatpak] org.kde.kolourpaint.desktop
-  flatpak install --user flathub org.kde.kolourpaint.desktop
-
-Kommit [flatpak] org.kde.kommit.desktop
-  flatpak install --user flathub org.kde.kommit.desktop
+Kommit [flatpak] org.kde.kommit
+  flatpak install --user flathub org.kde.kommit
 
 KomoDo [flatpak] org.kde.komodo
   flatpak install --user flathub org.kde.komodo
 
-Kompare [flatpak] org.kde.kompare.desktop
-  flatpak install --user flathub org.kde.kompare.desktop
+Kompare [flatpak] org.kde.kompare
+  flatpak install --user flathub org.kde.kompare
 
-Kongress [flatpak] org.kde.kongress.desktop
-  flatpak install --user flathub org.kde.kongress.desktop
+Kongress [flatpak] org.kde.kongress
+  flatpak install --user flathub org.kde.kongress
 
 Konquest [flatpak] org.kde.konquest
   flatpak install --user flathub org.kde.konquest
 
-Konsole 命令行终端 [flatpak] org.kde.konsole.desktop
-  flatpak install --user flathub org.kde.konsole.desktop
+Konsole 命令行终端 [flatpak] org.kde.konsole
+  flatpak install --user flathub org.kde.konsole
 
 Kontact [flatpak] org.kde.kontact
   flatpak install --user flathub org.kde.kontact
@@ -2113,14 +2080,14 @@ Kontact [flatpak] org.kde.kontact
 Kontrast [flatpak] org.kde.kontrast
   flatpak install --user flathub org.kde.kontrast
 
-Konversation [flatpak] org.kde.konversation.desktop
-  flatpak install --user flathub org.kde.konversation.desktop
+Konversation [flatpak] org.kde.konversation
+  flatpak install --user flathub org.kde.konversation
 
 KPhotoAlbum [flatpak] org.kde.kphotoalbum
   flatpak install --user flathub org.kde.kphotoalbum
 
-KRDC [flatpak] org.kde.krdc.desktop
-  flatpak install --user flathub org.kde.krdc.desktop
+KRDC [flatpak] org.kde.krdc
+  flatpak install --user flathub org.kde.krdc
 
 录音机 [flatpak] org.kde.krecorder
   flatpak install --user flathub org.kde.krecorder
@@ -2134,8 +2101,8 @@ KReversi [flatpak] org.kde.kreversi
 Kronometer 计时器 [flatpak] org.kde.kronometer
   flatpak install --user flathub org.kde.kronometer
 
-KRuler 屏幕标尺 [flatpak] org.kde.kruler.desktop
-  flatpak install --user flathub org.kde.kruler.desktop
+KRuler 屏幕标尺 [flatpak] org.kde.kruler
+  flatpak install --user flathub org.kde.kruler
 
 KShisen [flatpak] org.kde.kshisen
   flatpak install --user flathub org.kde.kshisen
@@ -2149,23 +2116,20 @@ KSnakeDuel [flatpak] org.kde.ksnakeduel
 KSquares [flatpak] org.kde.ksquares
   flatpak install --user flathub org.kde.ksquares
 
-KStars [flatpak] org.kde.kstars.desktop
-  flatpak install --user flathub org.kde.kstars.desktop
-
 KSudoku [flatpak] org.kde.ksudoku
   flatpak install --user flathub org.kde.ksudoku
 
-KTeaTime [flatpak] org.kde.kteatime.desktop
-  flatpak install --user flathub org.kde.kteatime.desktop
+KTeaTime [flatpak] org.kde.kteatime
+  flatpak install --user flathub org.kde.kteatime
 
 KTimeTracker [flatpak] org.kde.ktimetracker
   flatpak install --user flathub org.kde.ktimetracker
 
-KTorrent [flatpak] org.kde.ktorrent.desktop
-  flatpak install --user flathub org.kde.ktorrent.desktop
+KTorrent [flatpak] org.kde.ktorrent
+  flatpak install --user flathub org.kde.ktorrent
 
-KTouch [flatpak] org.kde.ktouch.desktop
-  flatpak install --user flathub org.kde.ktouch.desktop
+KTouch [flatpak] org.kde.ktouch
+  flatpak install --user flathub org.kde.ktouch
 
 KTrip [flatpak] org.kde.ktrip
   flatpak install --user flathub org.kde.ktrip
@@ -2173,8 +2137,8 @@ KTrip [flatpak] org.kde.ktrip
 KTuberling [flatpak] org.kde.ktuberling
   flatpak install --user flathub org.kde.ktuberling
 
-KTurtle [flatpak] org.kde.kturtle.desktop
-  flatpak install --user flathub org.kde.kturtle.desktop
+KTurtle [flatpak] org.kde.kturtle
+  flatpak install --user flathub org.kde.kturtle
 
 Kubrick [flatpak] org.kde.kubrick
   flatpak install --user flathub org.kde.kubrick
@@ -2194,11 +2158,11 @@ Kwave [flatpak] org.kde.kwave
 Kwi [flatpak] org.kde.kwi
   flatpak install --user flathub org.kde.kwi
 
-單字測驗 [flatpak] org.kde.kwordquiz.desktop
-  flatpak install --user flathub org.kde.kwordquiz.desktop
+單字測驗 [flatpak] org.kde.kwordquiz
+  flatpak install --user flathub org.kde.kwordquiz
 
-KWrite 记事本 [flatpak] org.kde.kwrite.desktop
-  flatpak install --user flathub org.kde.kwrite.desktop
+KWrite 记事本 [flatpak] org.kde.kwrite
+  flatpak install --user flathub org.kde.kwrite
 
 KXStitch [flatpak] org.kde.kxstitch
   flatpak install --user flathub org.kde.kxstitch
@@ -2212,8 +2176,8 @@ Lokalize [flatpak] org.kde.lokalize
 LSkat [flatpak] org.kde.lskat
   flatpak install --user flathub org.kde.lskat
 
-Marble 虚拟地球仪 [flatpak] org.kde.marble.desktop
-  flatpak install --user flathub org.kde.marble.desktop
+Marble 虚拟地球仪 [flatpak] org.kde.marble
+  flatpak install --user flathub org.kde.marble
 
 Massif-Visualizer [flatpak] org.kde.massif-visualizer
   flatpak install --user flathub org.kde.massif-visualizer
@@ -2221,20 +2185,14 @@ Massif-Visualizer [flatpak] org.kde.massif-visualizer
 Merkuro [flatpak] org.kde.merkuro
   flatpak install --user flathub org.kde.merkuro
 
-Minuet [flatpak] org.kde.minuet.desktop
-  flatpak install --user flathub org.kde.minuet.desktop
-
 NeoChat [flatpak] org.kde.neochat
   flatpak install --user flathub org.kde.neochat
 
-Okteta [flatpak] org.kde.okteta.desktop
-  flatpak install --user flathub org.kde.okteta.desktop
+Okteta [flatpak] org.kde.okteta
+  flatpak install --user flathub org.kde.okteta
 
 Okular 文档查看器手机版 [flatpak] org.kde.okular.kirigami
   flatpak install --user flathub org.kde.okular.kirigami
-
-Okular 文档查看器 [flatpak] org.kde.okular.desktop
-  flatpak install --user flathub org.kde.okular.desktop
 
 OptiImage 图像压缩工具 [flatpak] org.kde.optiimage
   flatpak install --user flathub org.kde.optiimage
@@ -2242,17 +2200,17 @@ OptiImage 图像压缩工具 [flatpak] org.kde.optiimage
 Palapeli [flatpak] org.kde.palapeli
   flatpak install --user flathub org.kde.palapeli
 
-Parley [flatpak] org.kde.parley.desktop
-  flatpak install --user flathub org.kde.parley.desktop
+Parley [flatpak] org.kde.parley
+  flatpak install --user flathub org.kde.parley
 
-Peruse [flatpak] org.kde.peruse.desktop
-  flatpak install --user flathub org.kde.peruse.desktop
+Peruse [flatpak] org.kde.peruse
+  flatpak install --user flathub org.kde.peruse
 
 Picmi [flatpak] org.kde.picmi
   flatpak install --user flathub org.kde.picmi
 
-Pix [flatpak] org.kde.pix.desktop
-  flatpak install --user flathub org.kde.pix.desktop
+Pix [flatpak] org.kde.pix
+  flatpak install --user flathub org.kde.pix
 
 PlasmaTube [flatpak] org.kde.plasmatube
   flatpak install --user flathub org.kde.plasmatube
@@ -2263,17 +2221,14 @@ QMLKonsole [flatpak] org.kde.qmlkonsole
 Qrca [flatpak] org.kde.qrca
   flatpak install --user flathub org.kde.qrca
 
-Rocs [flatpak] org.kde.rocs.desktop
-  flatpak install --user flathub org.kde.rocs.desktop
+Rocs [flatpak] org.kde.rocs
+  flatpak install --user flathub org.kde.rocs
 
 Ruqola [flatpak] org.kde.ruqola
   flatpak install --user flathub org.kde.ruqola
 
-Skanlite 扫描工具 [flatpak] org.kde.skanlite.desktop
-  flatpak install --user flathub org.kde.skanlite.desktop
-
-Skanpage 扫描工具 [flatpak] org.kde.skanpage.desktop
-  flatpak install --user flathub org.kde.skanpage.desktop
+Skanlite 扫描工具 [flatpak] org.kde.skanlite
+  flatpak install --user flathub org.kde.skanlite
 
 Skrooge [flatpak] org.kde.skrooge
   flatpak install --user flathub org.kde.skrooge
@@ -2281,8 +2236,8 @@ Skrooge [flatpak] org.kde.skrooge
 Subtitle Composer [flatpak] org.kde.subtitlecomposer
   flatpak install --user flathub org.kde.subtitlecomposer
 
-Tellico [flatpak] org.kde.tellico.desktop
-  flatpak install --user flathub org.kde.tellico.desktop
+Tellico [flatpak] org.kde.tellico
+  flatpak install --user flathub org.kde.tellico
 
 Telly Skout [flatpak] org.kde.telly-skout
   flatpak install --user flathub org.kde.telly-skout
@@ -2290,14 +2245,14 @@ Telly Skout [flatpak] org.kde.telly-skout
 Tokodon [flatpak] org.kde.tokodon
   flatpak install --user flathub org.kde.tokodon
 
-Umbrello [flatpak] org.kde.umbrello.desktop
-  flatpak install --user flathub org.kde.umbrello.desktop
+Umbrello [flatpak] org.kde.umbrello
+  flatpak install --user flathub org.kde.umbrello
 
-Vvave [flatpak] org.kde.vvave.desktop
-  flatpak install --user flathub org.kde.vvave.desktop
+Vvave [flatpak] org.kde.vvave
+  flatpak install --user flathub org.kde.vvave
 
-Yakuake 下拉式终端 [flatpak] org.kde.yakuake.desktop
-  flatpak install --user flathub org.kde.yakuake.desktop
+Yakuake 下拉式终端 [flatpak] org.kde.yakuake
+  flatpak install --user flathub org.kde.yakuake
 
 KiCad [flatpak] org.kicad.KiCad
   flatpak install --user flathub org.kicad.KiCad
@@ -2359,8 +2314,8 @@ Ristretto [flatpak] org.xfce.ristretto
 Xiphos [flatpak] org.xiphos.Xiphos
   flatpak install --user flathub org.xiphos.Xiphos
 
-Imaginer [flatpak] page.codeberg.Imaginer.Imaginer.desktop
-  flatpak install --user flathub page.codeberg.Imaginer.Imaginer.desktop
+Imaginer [flatpak] page.codeberg.Imaginer.Imaginer
+  flatpak install --user flathub page.codeberg.Imaginer.Imaginer
 
 jdAppStreamEdit [flatpak] page.codeberg.JakobDev.jdAppStreamEdit
   flatpak install --user flathub page.codeberg.JakobDev.jdAppStreamEdit
@@ -2434,8 +2389,8 @@ q4wine [flatpak] ua.org.brezblock.q4wine
 Exercise Timer [flatpak] xyz.safeworlds.hiit
   flatpak install --user flathub xyz.safeworlds.hiit
 
-Jogger [flatpak] xyz.slothlife.Jogger.desktop
-  flatpak install --user flathub xyz.slothlife.Jogger.desktop
+Jogger [flatpak] xyz.slothlife.Jogger
+  flatpak install --user flathub xyz.slothlife.Jogger
 
 Saber [flatpak] com.adilhanney.saber
   flatpak install --user flathub com.adilhanney.saber
@@ -2476,8 +2431,8 @@ Cinecred [flatpak] com.cinecred.cinecred
 CloudOTP [flatpak] com.cloudchewie.cloudotp
   flatpak install --user flathub com.cloudchewie.cloudotp
 
-Dropbox [flatpak] com.dropbox.Client.desktop
-  flatpak install --user flathub com.dropbox.Client.desktop
+Dropbox [flatpak] com.dropbox.Client
+  flatpak install --user flathub com.dropbox.Client
 
 FaFa Runner [flatpak] com.fafarunner.FaFaRunner
   flatpak install --user flathub com.fafarunner.FaFaRunner
@@ -2574,3 +2529,303 @@ TREESY Planter [flatpak] com.treesy.planter
 
 Qmmp [flatpak] com.ylsoftware.qmmp.Qmmp
   flatpak install --user flathub com.ylsoftware.qmmp.Qmmp
+
+Loomfy [flatpak] ai.loomfy.Loomfy
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ai.loomfy.Loomfy
+
+Cherry Studio [flatpak] com.cherry_ai.CherryStudio
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.cherry_ai.CherryStudio
+
+GPT4ALL [flatpak] io.gpt4all.gpt4all
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gpt4all.gpt4all
+
+Hetairos AI [flatpak] io.github.N3kosempai.hetairos-ai
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.N3kosempai.hetairos-ai
+
+klia transcription [flatpak] io.github.N3kosempai.klia-transcribe
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.N3kosempai.klia-transcribe
+
+ChatQT [flatpak] org.koderoots.chatqt
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.koderoots.chatqt
+
+AuthPass [flatpak] app.authpass.AuthPass
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.authpass.AuthPass
+
+Cantara [flatpak] app.cantara.Cantara
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.cantara.Cantara
+
+Biblioteca [flatpak] app.drey.Biblioteca
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.drey.Biblioteca
+
+Blurble [flatpak] app.drey.Blurble
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.drey.Blurble
+
+Damask [flatpak] app.drey.Damask
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.drey.Damask
+
+Haystack [flatpak] app.drey.Haystack
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.drey.Haystack
+
+geteduroam [flatpak] app.eduroam.geteduroam
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.eduroam.geteduroam
+
+FeedDeck [flatpak] app.feeddeck.feeddeck
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.feeddeck.feeddeck
+
+Felrax [flatpak] app.felrax.Felrax
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.felrax.Felrax
+
+Fotema [flatpak] app.fotema.Fotema
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.fotema.Fotema
+
+Freelens [flatpak] app.freelens.Freelens
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.freelens.Freelens
+
+Space [flatpak] app.getspace.Space
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.getspace.Space
+
+gMTP [flatpak] app.gmtp.gMTP
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.gmtp.gMTP
+
+Grayjay [flatpak] app.grayjay.Grayjay
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.grayjay.Grayjay
+
+Gummi [flatpak] app.gummi.gummi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.gummi.gummi
+
+Inkdrop [flatpak] app.inkdrop.Inkdrop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.inkdrop.Inkdrop
+
+Irori [flatpak] app.irori.Irori
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.irori.Irori
+
+Katvan [flatpak] app.katvan.Katvan
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.katvan.Katvan
+
+Kreya [flatpak] app.kreya.Kreya
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.kreya.Kreya
+
+Lepse [flatpak] app.lepse.Lepse
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.lepse.Lepse
+
+Lith [flatpak] app.lith.Lith
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.lith.Lith
+
+Moosync [flatpak] app.moosync.moosync
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.moosync.moosync
+
+Nestful [flatpak] app.nestful.Nestful
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.nestful.Nestful
+
+OpenBubbles [flatpak] app.openbubbles.OpenBubbles
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.openbubbles.OpenBubbles
+
+OpenComic [flatpak] app.opencomic.OpenComic
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.opencomic.OpenComic
+
+Paperjungle [flatpak] app.paperjungle.paperjungle
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.paperjungle.paperjungle
+
+RedNotebook [flatpak] app.rednotebook.RedNotebook
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.rednotebook.RedNotebook
+
+Sharefi [flatpak] app.sharefi.Sharefi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.sharefi.Sharefi
+
+PianoCheetah [flatpak] app.shaz.pianocheetah
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.shaz.pianocheetah
+
+Shizumu [flatpak] app.shizumu.Shizumu
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.shizumu.Shizumu
+
+Tintero [flatpak] app.tintero.Tintero
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.tintero.Tintero
+
+TowDow [flatpak] app.towdow.TowDow
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.towdow.TowDow
+
+Tsumiru [flatpak] app.tsumiru.Tsumiru
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.tsumiru.Tsumiru
+
+Tuneline [flatpak] app.tuneline.Tuneline
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.tuneline.Tuneline
+
+Twintail Launcher [flatpak] app.twintaillauncher.ttl
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.twintaillauncher.ttl
+
+Voyager [flatpak] app.vger.voyager
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.vger.voyager
+
+X Minecraft Launcher [flatpak] app.xmcl.voxelum
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.xmcl.voxelum
+
+YTMDesktop [flatpak] app.ytmdesktop.ytmdesktop
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.ytmdesktop.ytmdesktop
+
+Pilas Engine [flatpak] ar.com.pilas_engine.App
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ar.com.pilas_engine.App
+
+TuxGuitar [flatpak] ar.com.tuxguitar.TuxGuitar
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ar.com.tuxguitar.TuxGuitar
+
+Darkly [flatpak] art.darkly.Darkly
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub art.darkly.Darkly
+
+Piccolo [flatpak] art.fatdawlf.Piccolo
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub art.fatdawlf.Piccolo
+
+ConfClerk [flatpak] at.priv.toastfreeware.ConfClerk
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub at.priv.toastfreeware.ConfClerk
+
+Yet Another Framework Interface [flatpak] au.stevetech.yafi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub au.stevetech.yafi
+
+Startup Configuration [flatpak] best.ellie.StartupConfiguration
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub best.ellie.StartupConfiguration
+
+AAT [flatpak] ch.bailu.aat
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub ch.bailu.aat
+
+Unit Bargain Hunter [flatpak] codes.merritt.bargain
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub codes.merritt.bargain
+
+Airtame [flatpak] com.airtame.Client
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.airtame.Client
+
+Chatterino [flatpak] com.chatterino.chatterino
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.chatterino.chatterino
+
+ScanTailor Advanced [flatpak] com.github._4lex4.ScanTailor-Advanced
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github._4lex4.ScanTailor-Advanced
+
+Paint Spill [flatpak] com.github.avojak.paint-spill
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.avojak.paint-spill
+
+Julius [flatpak] com.github.bvschaik.julius
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.bvschaik.julius
+
+Kibi [flatpak] com.github.ilai_deutel.kibi
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.ilai_deutel.kibi
+
+Litteris [flatpak] com.github.raibtoffoletto.litteris
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.raibtoffoletto.litteris
+
+Avvie [flatpak] com.github.taiko2k.avvie
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.taiko2k.avvie
+
+ElectronMail [flatpak] com.github.vladimiry.ElectronMail
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.github.vladimiry.ElectronMail
+
+Gai [flatpak] com.iche2.gai
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.iche2.gai
+
+Infinipaint [flatpak] com.infinipaint.infinipaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.infinipaint.infinipaint
+
+Invoice Ninja [flatpak] com.invoiceninja.InvoiceNinja
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.invoiceninja.InvoiceNinja
+
+Telsis language translator [flatpak] com.maplerain.telsis_translator_flutter
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.maplerain.telsis_translator_flutter
+
+Diccionario de la Lengua [flatpak] com.mardojai.DiccionarioLengua
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.mardojai.DiccionarioLengua
+
+pwvucontrol [flatpak] com.saivert.pwvucontrol
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.saivert.pwvucontrol
+
+Cfait [flatpak] com.trougnouf.Cfait
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.trougnouf.Cfait
+
+Voxel Paint [flatpak] com.voxdsp.VoxelPaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.voxdsp.VoxelPaint
+
+Voxel Paint Pro [flatpak] com.voxdsp.VoxelPaintPro
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.voxdsp.VoxelPaintPro
+
+AI Generated Game [flatpak] com.voxdsp.aigeneratedgame
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub com.voxdsp.aigeneratedgame
+
+Window Painter [flatpak] dev.jamiethalacker.window_painter
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub dev.jamiethalacker.window_painter
+
+Talanoa [flatpak] email.talanoa.Talanoa
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub email.talanoa.Talanoa
+
+Sane Break [flatpak] io.github.AllanChain.sane-break
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.AllanChain.sane-break
+
+Kontainer [flatpak] io.github.DenysMb.Kontainer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.DenysMb.Kontainer
+
+Klia Kompress [flatpak] io.github.N3kosempai.klia-kompress
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.N3kosempai.klia-kompress
+
+Klia Scaler Player [flatpak] io.github.N3kosempai.klia-scaler-player
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.N3kosempai.klia-scaler-player
+
+Klia Store [flatpak] io.github.N3kosempai.klia-store
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.N3kosempai.klia-store
+
+MailViewer [flatpak] io.github.alescdb.mailviewer
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.alescdb.mailviewer
+
+SSPlot [flatpak] io.github.babaissarkar.ssplot
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.babaissarkar.ssplot
+
+LazPaint [flatpak] io.github.bgrabitmap.LazPaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.bgrabitmap.LazPaint
+
+FerrumPix [flatpak] io.github.bitpainter75.ferrumpix
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.bitpainter75.ferrumpix
+
+Facteur [flatpak] io.github.brainstormtrooper.facteur
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.brainstormtrooper.facteur
+
+EmptyEpsilon [flatpak] io.github.daid.EmptyEpsilon
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.daid.EmptyEpsilon
+
+CBconvert [flatpak] io.github.gen2brain.cbconvert
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.gen2brain.cbconvert
+
+Tur [flatpak] io.github.greykaizen.tur
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.greykaizen.tur
+
+JChemPaint [flatpak] io.github.jchempaint.JChemPaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.jchempaint.JChemPaint
+
+aTrain [flatpak] io.github.juergenfleiss.aTrain
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.juergenfleiss.aTrain
+
+Time Warp [flatpak] io.github.kaii_lb.hgui
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.kaii_lb.hgui
+
+Kasasa [flatpak] io.github.kelvinnovais.Kasasa
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.kelvinnovais.Kasasa
+
+Naikari: Eye of Chaos [flatpak] io.github.naikari.Naikari
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.naikari.Naikari
+
+Key Cutter [flatpak] io.github.unicornyrainbow.secrets
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.unicornyrainbow.secrets
+
+Fingerpaint [flatpak] io.github.wazzaps.Fingerpaint
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.github.wazzaps.Fingerpaint
+
+Aim Train [flatpak] io.gitlab.aimtrain.aimtrain
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gitlab.aimtrain.aimtrain
+
+VoiceGen [flatpak] io.gitlab.persiangolf.voicegen
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub io.gitlab.persiangolf.voicegen
+
+Whisper [flatpak] it.mijorus.whisper
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub it.mijorus.whisper
+
+Tailor [flatpak] org.altlinux.Tailor
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub org.altlinux.Tailor
+
+Curo Calculator [flatpak] app.curocalc.calculator
+  if ! command -v flatpak >/dev/null 2>&1; then sudo apt update && sudo apt install -y flatpak; fi && flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo && flatpak install --user -y flathub app.curocalc.calculator
+
+Ollama [ollama] ollama
+  if ! command -v curl >/dev/null 2>&1; then sudo apt update && sudo apt install -y curl; fi && set -o pipefail && curl -fsSL https://ollama.com/install.sh | sh

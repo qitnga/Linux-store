@@ -26,10 +26,10 @@ Version: 1.2.0
 Section: utils
 Priority: optional
 Architecture: all
-Depends: bash, apt, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12), librsvg2-common
+Depends: bash, apt, curl, x-terminal-emulator, python3 (>= 3.6), python3-gi, gir1.2-gtk-3.0 (>= 3.12), librsvg2-common
 Maintainer: Linux Store
 Description: Linux desktop app store
- Native GTK interface for installing applications from system repositories and Flathub.
+ Native GTK interface for installing applications from system repositories, Flathub, and Ollama.
 EOF
 
 cat > "$root/DEBIAN/postinst" <<'EOF'

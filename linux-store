@@ -33,6 +33,7 @@ SOURCE_LABELS = {
     "apt": "系统软件源",
     "flatpak": "Flathub",
     "snap": "Snap",
+    "ollama": "Ollama 官方安装程序",
     "ubuntu-drivers": "Ubuntu 驱动",
 }
 ARCH_PACKAGES = {
@@ -76,6 +77,8 @@ def _load_apps():
             raise ValueError(f"未知应用分类：{app['category']}")
         if app["source"] not in SOURCE_LABELS:
             raise ValueError(f"未知安装来源：{app['source']}")
+        if app["source"] == "ollama" and app["package"] != "ollama":
+            raise ValueError(f"无效的 Ollama 包名：{app['package']}")
         if "pinned" in app and not isinstance(app["pinned"], bool):
             raise ValueError(f"应用清单字段 pinned 无效：{app}")
         if not (ICON_ROOT / app["icon"]).is_file():
@@ -131,7 +134,8 @@ flowbox, flowbox > flowboxchild { background-color: transparent; }
   border: 1px solid #e4e9f1;
   border-radius: 12px;
 }
-.app-card:hover {
+.app-card:hover,
+.app-card.pointer-over {
   border-color: #9bbbf1;
   box-shadow: 0 8px 22px rgba(37, 84, 150, 0.15);
 }
@@ -173,11 +177,13 @@ window.dark .app-card {
   background-color: #0e1a2c;
   border-color: #20324b;
 }
-window.dark .app-card:hover {
+window.dark .app-card:hover,
+window.dark .app-card.pointer-over {
   background-color: #10203a;
-  border-color: #4385ed;
-  box-shadow: 0 0 0 1px rgba(52, 126, 255, 0.65),
-              0 0 24px rgba(25, 99, 255, 0.48);
+  border-color: #65a1ff;
+  box-shadow: 0 0 0 1px rgba(82, 146, 255, 0.82),
+              0 0 20px rgba(29, 112, 255, 0.68),
+              0 12px 34px rgba(6, 29, 74, 0.58);
 }
 window.dark .install-button {
   background-color: #142d50;
@@ -287,7 +293,7 @@ class LinuxStore(Gtk.Window):
         note = Gtk.Label()
         note.set_markup(
             "<b>Linux 一键安装</b>\n"
-            "点击后会打开终端，通过系统软件源或 Flathub 安装。"
+            "点击后会打开终端，通过系统软件源、Flathub 或 Ollama 官方安装程序安装。"
         )
         note.set_line_wrap(True)
         note.set_xalign(0)
@@ -356,6 +362,11 @@ class LinuxStore(Gtk.Window):
         icon_file = app["icon"]
         card = Gtk.EventBox()
         card.set_visible_window(True)
+        card.add_events(
+            Gdk.EventMask.ENTER_NOTIFY_MASK | Gdk.EventMask.LEAVE_NOTIFY_MASK
+        )
+        card.connect("enter-notify-event", self._on_card_enter)
+        card.connect("leave-notify-event", self._on_card_leave)
         card.set_name(app["key"])
         card.set_size_request(220, 168)
         developer = app.get("developer", "")
@@ -364,7 +375,7 @@ class LinuxStore(Gtk.Window):
             if app.get("verified")
             else "开发者未验证"
             if app["source"] == "flatpak"
-            else "系统软件源"
+            else SOURCE_LABELS[app["source"]]
         )
         card.set_tooltip_text(
             f"{name}\n安装包：{package}\n来源：{SOURCE_LABELS[app['source']]}"
@@ -470,6 +481,18 @@ class LinuxStore(Gtk.Window):
             and self.search_text in searchable
         )
 
+    @staticmethod
+    def _on_card_enter(card, event):
+        if event.detail != Gdk.NotifyType.INFERIOR:
+            card.get_style_context().add_class("pointer-over")
+        return False
+
+    @staticmethod
+    def _on_card_leave(card, event):
+        if event.detail != Gdk.NotifyType.INFERIOR:
+            card.get_style_context().remove_class("pointer-over")
+        return False
+
     def _update_count(self):
         visible = sum(
             1 for app in APPS
@@ -513,6 +536,15 @@ class LinuxStore(Gtk.Window):
                     f"sudo pacman -S --needed --noconfirm {shlex.quote(arch_package)}"
                 )
                 manual_command = f"sudo pacman -S {shlex.quote(arch_package)}"
+            elif package == "thunderbird" and package_manager == "dnf":
+                install_command = "sudo dnf install -y thunderbird"
+                manual_command = "sudo dnf install thunderbird"
+            elif package == "thunderbird" and package_manager == "zypper":
+                install_command = "sudo zypper --non-interactive install MozillaThunderbird"
+                manual_command = "sudo zypper install MozillaThunderbird"
+            elif package == "thunderbird" and package_manager == "emerge":
+                install_command = "sudo emerge --ask=n mail-client/thunderbird"
+                manual_command = "sudo emerge mail-client/thunderbird"
             else:
                 self._show_error(
                     "此应用暂不支持当前发行版。",
@@ -526,6 +558,14 @@ class LinuxStore(Gtk.Window):
                 )
             elif package_manager == "pacman":
                 flatpak_install = "sudo pacman -S --needed --noconfirm flatpak"
+            elif package_manager == "dnf":
+                flatpak_install = "sudo dnf install -y flatpak"
+            elif package_manager == "zypper":
+                flatpak_install = (
+                    "sudo zypper --non-interactive install flatpak"
+                )
+            elif package_manager == "emerge":
+                flatpak_install = "sudo emerge --ask=n sys-apps/flatpak"
             else:
                 flatpak_install = None
             if flatpak_install is None and not shutil.which("flatpak"):
@@ -550,17 +590,61 @@ class LinuxStore(Gtk.Window):
             if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", package):
                 raise ValueError(f"无效的 Snap 包名：{package}")
             classic = " --classic" if app.get("classic") else ""
+            if package_manager == "apt":
+                snap_install = "sudo apt update && sudo apt install -y snapd"
+            elif package_manager == "dnf":
+                snap_install = (
+                    "sudo dnf install -y snapd && "
+                    "sudo systemctl enable --now snapd.socket && "
+                    "if [ ! -e /snap ] && [ ! -L /snap ]; then "
+                    "sudo ln -s /var/lib/snapd/snap /snap; fi"
+                )
+            else:
+                snap_install = None
+            if snap_install is None and not shutil.which("snap"):
+                self._show_error(
+                    "无法安装 Snap 应用。",
+                    "请先按当前发行版的说明安装并启用 snapd，再重新尝试。",
+                )
+                return
+            if snap_install is None:
+                snap_install = ":"
             install_command = (
                 "if ! command -v snap >/dev/null 2>&1; then "
-                "sudo apt update && sudo apt install -y snapd; fi && "
+                f"{snap_install}; fi && "
                 f"sudo snap install{classic} {shlex.quote(package)}"
             )
             manual_command = f"sudo snap install{classic} {shlex.quote(package)}"
+        elif source == "ollama":
+            if package_manager == "apt":
+                curl_install = "sudo apt update && sudo apt install -y curl"
+            elif package_manager == "pacman":
+                curl_install = "sudo pacman -S --needed --noconfirm curl"
+            elif package_manager == "dnf":
+                curl_install = "sudo dnf install -y curl"
+            elif package_manager == "zypper":
+                curl_install = "sudo zypper --non-interactive install curl"
+            elif package_manager == "emerge":
+                curl_install = "sudo emerge --ask=n net-misc/curl"
+            elif shutil.which("curl"):
+                curl_install = ":"
+            else:
+                self._show_error(
+                    "无法安装 Ollama。",
+                    "当前发行版不支持自动安装 curl。请先安装 curl，再重新尝试。",
+                )
+                return
+            install_command = (
+                "if ! command -v curl >/dev/null 2>&1; then "
+                f"{curl_install}; fi && "
+                "set -o pipefail && curl -fsSL https://ollama.com/install.sh | sh"
+            )
+            manual_command = install_command
         elif source == "ubuntu-drivers":
             if package_manager != "apt":
                 self._show_error(
                     "此驱动安装项仅支持 Ubuntu。",
-                    "Manjaro 等发行版请使用发行版提供的硬件驱动管理工具。",
+                    "其他发行版请使用发行版提供的硬件驱动管理工具。",
                 )
                 return
             install_command = (
@@ -600,6 +684,12 @@ class LinuxStore(Gtk.Window):
             return "pacman"
         if shutil.which("apt"):
             return "apt"
+        if shutil.which("dnf"):
+            return "dnf"
+        if shutil.which("zypper"):
+            return "zypper"
+        if shutil.which("emerge"):
+            return "emerge"
         return None
 
     @staticmethod

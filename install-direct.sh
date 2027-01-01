@@ -10,7 +10,7 @@ if ! command -v sudo >/dev/null 2>&1; then
 fi
 
 sudo apt update
-sudo apt install -y bash python3 python3-gi gir1.2-gtk-3.0
+sudo apt install -y bash curl python3 python3-gi gir1.2-gtk-3.0 xterm librsvg2-common
 sudo install -m 0755 "$script_dir/linux-store" /usr/bin/linux-store
 sudo install -m 0644 "$script_dir/linux-store.desktop" /usr/share/applications/linux-store.desktop
 sudo install -m 0644 "$script_dir/linux-store.svg" /usr/share/icons/hicolor/scalable/apps/linux-store.svg
